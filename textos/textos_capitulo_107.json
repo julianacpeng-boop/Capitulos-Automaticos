@@ -1,0 +1,556 @@
+{
+  "capitulo": 107,
+  "execucao": "46244355932",
+  "cenas": {
+    "cena_01": {
+      "titulo": "Uma brincadeira de atuação abre o capítulo e deixa dúvida no ar 🎭",
+      "pergunta": "Você teria entendido a brincadeira de primeira?",
+      "legenda": "O trecho abre com uma reação surpresa e uma explicação: era só atuação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Atuacao",
+        "#Novela"
+      ]
+    },
+    "cena_02": {
+      "titulo": "Rebeca tenta entender por que todo mundo via algo diferente nas obras",
+      "pergunta": "Você já se emocionou com uma obra sem entender bem o porquê?",
+      "legenda": "A visita vira uma conversa sobre talento e sobre como cada pessoa percebe a arte de um jeito.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Rebeca",
+        "#Arte"
+      ]
+    },
+    "cena_03": {
+      "titulo": "Otávio sugere o Rio como próximo destino e o condomínio vive um susto 😮",
+      "pergunta": "Qual desses momentos pegou você de surpresa?",
+      "legenda": "A ideia de uma nova viagem anima Otávio. No condomínio, uma abordagem suspeita muda o clima.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Otavio",
+        "#Condominio"
+      ]
+    },
+    "cena_04": {
+      "titulo": "Meire transforma o suposto assalto em uma queixa contra a segurança",
+      "pergunta": "Por que será que Meire prefere deixar a polícia para depois?",
+      "legenda": "Depois de entregar o celular, Meire evita registrar a ocorrência e passa a questionar a segurança do prédio.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Meire",
+        "#Alicia"
+      ]
+    },
+    "cena_05": {
+      "titulo": "Meire culpa Alícia pelo assalto e questiona a gestão da síndica 😠",
+      "pergunta": "Você acha justa a cobrança de Meire?",
+      "legenda": "Alícia tenta explicar que a situação era imprevisível, mas Meire insiste em responsabilizá-la pelo ocorrido.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Meire",
+        "#Condominio"
+      ]
+    },
+    "cena_06": {
+      "titulo": "Omar exibe o quadriciclo novo e faz Sabrina esperar pelo convite",
+      "pergunta": "Você teria pedido para dar uma volta?",
+      "legenda": "Omar mostra o presente a Sabrina e faz questão de arrancar dela um pedido antes do passeio.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Omar",
+        "#Sabrina"
+      ]
+    },
+    "cena_07": {
+      "titulo": "Antonella teme que revelar a verdade coloque as irmãs em perigo 🤫",
+      "pergunta": "Você contaria tudo ou tentaria ganhar tempo?",
+      "legenda": "Antonella pesa os riscos de falar, inclusive para a segurança das meninas e a herança de Isabela.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Antonella",
+        "#Isabela"
+      ]
+    },
+    "cena_08": {
+      "titulo": "Antonella decide tentar convencer as crianças a desistir do show",
+      "pergunta": "A turma vai dar ouvidos a Antonella?",
+      "legenda": "Preocupada com um possível reconhecimento, Antonella tenta ganhar tempo desencorajando a ida das crianças ao show.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Antonella",
+        "#ShowDaBanda"
+      ]
+    },
+    "cena_09": {
+      "titulo": "Flávia procura Joel para conversar sobre o comportamento de Omar 💬",
+      "pergunta": "Como você reagiria à sugestão de acompanhamento psicológico?",
+      "legenda": "Joel culpa a mãe de Omar pela educação do menino e recebe com resistência a sugestão de procurar ajuda profissional.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Flavia",
+        "#Omar"
+      ]
+    },
+    "cena_10": {
+      "titulo": "Flávia tenta impedir que Joel responda à agressividade com punição",
+      "pergunta": "O que você achou da maneira como Flávia conduziu a conversa?",
+      "legenda": "Quando Joel reage com raiva, Flávia explica que está buscando apoio para Omar e apresenta a ideia de uma peça de teatro.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Flavia",
+        "#Joel"
+      ]
+    },
+    "cena_11": {
+      "titulo": "Flávia aposta no teatro para aproximar Omar das crianças do vilarejo 🎭",
+      "pergunta": "Você acha que Omar vai topar fazer o teste?",
+      "legenda": "Flávia pede a ajuda de Joel para convencer Omar. Ela acredita que a peça pode aproximá-lo das outras crianças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Omar",
+        "#Teatro"
+      ]
+    },
+    "cena_12": {
+      "titulo": "Dinho e Meire comemoram que os moradores acreditaram no assalto",
+      "pergunta": "Qual detalhe pode entregar a armação dos dois?",
+      "legenda": "Dinho fica aliviado por não ter sido reconhecido, enquanto Meire conta com a reação dos moradores para pressionar Alícia.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Dinho",
+        "#Meire"
+      ]
+    },
+    "cena_13": {
+      "titulo": "Meire recupera o celular e manda Dinho se livrar da fantasia 🕵️",
+      "pergunta": "Você acha que a fantasia ainda vai complicar a vida dos dois?",
+      "legenda": "Com o celular de volta, Meire imagina os moradores pedindo que ela reassuma o cargo de síndica.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Meire",
+        "#Dinho"
+      ]
+    },
+    "cena_14": {
+      "titulo": "Alícia desabafa sobre os problemas que se acumulam no condomínio",
+      "pergunta": "A sequência de problemas também parece estranha para você?",
+      "legenda": "Entre lixo espalhado, falta de gás e um suposto assalto, Alícia conta como está difícil administrar o prédio.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Alicia",
+        "#Condominio"
+      ]
+    },
+    "cena_15": {
+      "titulo": "Alícia começa a duvidar de si mesma e recebe apoio das crianças 💛",
+      "pergunta": "Qual foi a melhor resposta das crianças ao desabafo de Alícia?",
+      "legenda": "Alícia se pergunta se dá conta de tudo. A turma lembra que confia nela e começa a desconfiar da sequência de incidentes.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Alicia",
+        "#Familia"
+      ]
+    },
+    "cena_16": {
+      "titulo": "A turma decide investigar o que anda acontecendo no condomínio",
+      "pergunta": "Qual pista você investigaria primeiro?",
+      "legenda": "A conversa passa pelo antigo controle de Meire sobre o prédio, e as crianças decidem que precisam apurar o caso.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Investigacao",
+        "#Condominio"
+      ]
+    },
+    "cena_17": {
+      "titulo": "A viagem da banda pode servir de disfarce para outro destino 🤔",
+      "pergunta": "Você entendeu o plano antes de terminarem de explicar?",
+      "legenda": "O grupo explica como a viagem anunciada pode encobrir um destino diferente e despistar quem estiver acompanhando seus passos.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Banda",
+        "#Segredo"
+      ]
+    },
+    "cena_18": {
+      "titulo": "Isabela precisa conquistar a confiança de Regina para o plano avançar",
+      "pergunta": "Qual é a parte mais difícil do plano para Isabela?",
+      "legenda": "A viagem pode levar a turma ao vilarejo, mas qualquer descuido pode chamar a atenção de Regina para o destino.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Isabela",
+        "#Regina"
+      ]
+    },
+    "cena_19": {
+      "titulo": "Rebeca e Otávio conversam sobre o segredo dos casais de longa data 💕",
+      "pergunta": "O que você acha que faz um casal durar?",
+      "legenda": "Ao observar um casal, os dois conversam sobre relacionamentos e brincam com as suposições um do outro.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Rebeca",
+        "#Romance"
+      ]
+    },
+    "cena_20": {
+      "titulo": "Otávio e Rebeca concordam sobre o que faz um amor durar",
+      "pergunta": "Você concorda com a forma como os dois enxergam o amor?",
+      "legenda": "Os dois falam sobre cuidar da felicidade um do outro e decidem continuar o passeio pelo Jardim Botânico.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Otavio",
+        "#JardimBotanico"
+      ]
+    },
+    "cena_21": {
+      "titulo": "Joel exige que Omar faça o teste da peça mesmo contra a vontade 😤",
+      "pergunta": "Você acha que a pressão de Joel vai ajudar Omar?",
+      "legenda": "Joel quer cumprir o que prometeu a Flávia. Omar rejeita a ideia e deixa claro que continua revoltado com a vida no vilarejo.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Joel",
+        "#Omar"
+      ]
+    },
+    "cena_22": {
+      "titulo": "Luiz admite que o medo de Dóris mexeu muito com ele",
+      "pergunta": "Como você acolheria Luiz nessa conversa?",
+      "legenda": "Depois de colocar as crianças para dormir, Clara conversa com Luiz sobre o impacto que a ideia da partida teve na família.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Luiz",
+        "#Clara"
+      ]
+    },
+    "cena_23": {
+      "titulo": "Luiz revela que ainda pensa em ir para a cidade procurar trabalho ☕",
+      "pergunta": "Adiar a viagem ajuda a família a lidar com a notícia?",
+      "legenda": "Mesmo tocado pela reação dos filhos, Luiz ainda considera partir e pensa em esperar até que eles compreendam a situação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Luiz",
+        "#Familia"
+      ]
+    },
+    "cena_24": {
+      "titulo": "Mateus sonha que o pai foi embora sem se despedir",
+      "pergunta": "Qual promessa de Luiz pode tranquilizar Mateus?",
+      "legenda": "Luiz e Clara conversam sobre formas de lidar com as despesas até que Mateus aparece assustado com um sonho.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Mateus",
+        "#Familia"
+      ]
+    },
+    "cena_25": {
+      "titulo": "Meire aparece com o celular que disse ter perdido no assalto 📱",
+      "pergunta": "Você acha que esse é o mesmo aparelho que ela entregou?",
+      "legenda": "A turma estranha ver Meire ao telefone logo depois do suposto assalto e começa a juntar as peças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Meire",
+        "#Investigacao"
+      ]
+    },
+    "cena_26": {
+      "titulo": "Priscila conta sobre a viagem da banda e percebe a reação do avô",
+      "pergunta": "Por que você acha que Fortunato ficou sério?",
+      "legenda": "Priscila comemora o presente da gravadora com a família, mas a expressão de Fortunato já mostra que ele tem reservas.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Priscila",
+        "#Fortunato"
+      ]
+    },
+    "cena_27": {
+      "titulo": "Fortunato veta a viagem de Priscila e a turma muda de plano 🚫",
+      "pergunta": "Priscila vai aceitar a decisão do avô?",
+      "legenda": "Enquanto Priscila enfrenta a proibição, as crianças veem Dinho com uma sacola e resolvem mudar de estratégia.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Priscila",
+        "#Dinho"
+      ]
+    },
+    "cena_28": {
+      "titulo": "A turma segue Dinho e vê a sacola suspeita parar no lixo",
+      "pergunta": "Você teria coragem de abrir a sacola?",
+      "legenda": "Em vez de entrar no apartamento de Meire, as crianças seguem Dinho e tentam descobrir o que ele jogou fora.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Dinho",
+        "#Misterio"
+      ]
+    },
+    "cena_29": {
+      "titulo": "Uma máscara no lixo faz a turma desconfiar do suposto assalto 🔎",
+      "pergunta": "O que você faria com a fantasia como prova?",
+      "legenda": "As crianças encontram roupas e uma máscara. A descoberta liga Dinho ao suposto ladrão que levou o celular de Meire.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Investigacao",
+        "#Meire"
+      ]
+    },
+    "cena_30": {
+      "titulo": "Alícia descobre que pode haver provas da armação contra ela",
+      "pergunta": "As gravações serão suficientes para convencer os moradores?",
+      "legenda": "A turma leva a descoberta a Alícia e lembra que as câmeras do condomínio podem ajudar a confirmar a história.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Alicia",
+        "#Investigacao"
+      ]
+    },
+    "cena_31": {
+      "titulo": "A fantasia e as câmeras ajudam a ligar Dinho ao falso assalto 📹",
+      "pergunta": "Qual dessas provas você mostraria primeiro?",
+      "legenda": "Alícia reconhece a roupa usada no assalto. A turma aproxima a descoberta no lixo do que aparece nas imagens de segurança.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Dinho",
+        "#Alicia"
+      ]
+    },
+    "cena_32": {
+      "titulo": "Meire já se imagina de volta ao cargo quando Alícia aparece",
+      "pergunta": "Como Meire vai reagir quando descobrir o que Alícia sabe?",
+      "legenda": "Meire sonha em recuperar o posto de síndica, enquanto Alícia e as crianças se preparam para confrontá-la.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Meire",
+        "#Alicia"
+      ]
+    },
+    "cena_33": {
+      "titulo": "Alícia bate à porta de Meire e expõe a armação do condomínio 😳",
+      "pergunta": "Você teria confrontado Meire pessoalmente?",
+      "legenda": "Meire nega as acusações. Alícia cita a fantasia jogada no lixo e revela que as crianças encontraram imagens das câmeras.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Alicia",
+        "#Meire"
+      ]
+    },
+    "cena_34": {
+      "titulo": "Alícia dá um ultimato a Meire e Dinho após descobrir a armação",
+      "pergunta": "Você mostraria as provas para todos os moradores?",
+      "legenda": "Alícia avisa que pode divulgar as imagens caso as armações continuem. Meire pede que ela poupe sua reputação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Alicia",
+        "#Condominio"
+      ]
+    },
+    "cena_35": {
+      "titulo": "Regina interrompe a leitura e quer discutir o futuro de Manuela na banda 📖",
+      "pergunta": "Por que a exposição da banda preocupa tanto Regina?",
+      "legenda": "Manuela quer notícias de Isabela e Marina, mas Regina muda o assunto para o risco de o rosto da menina aparecer em público.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Regina",
+        "#Manuela"
+      ]
+    },
+    "cena_36": {
+      "titulo": "Regina exige que Manuela diga a todos que é filha dela",
+      "pergunta": "Como Manuela pode escapar dessa pressão antes do show?",
+      "legenda": "Regina usa os documentos de Isabela e a possibilidade de um teste de DNA para intimidar Manuela e sustentar a mentira.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Manuela",
+        "#Regina"
+      ]
+    },
+    "cena_37": {
+      "titulo": "Dona Nina insiste no convite e Pedro brinca antes de aceitar 🍽️",
+      "pergunta": "Você também aceitaria ficar para o jantar?",
+      "legenda": "Pedro diz que não pode ficar, brinca com a reação da mãe e depois aceita o convite de dona Nina.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#DonaNina",
+        "#Pedro"
+      ]
+    },
+    "cena_38": {
+      "titulo": "Rebeca liga para dona Nina e conta onde está com Otávio",
+      "pergunta": "Qual foi a melhor parte da reação de dona Nina?",
+      "legenda": "A saudade dá lugar à surpresa quando Rebeca revela que está em Curitiba e dona Nina relembra uma viagem ao Rio.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Rebeca",
+        "#DonaNina"
+      ]
+    },
+    "cena_39": {
+      "titulo": "Dona Nina brinca com Otávio depois de saber dos quartos separados 😄",
+      "pergunta": "Você também riu da brincadeira sobre as panelas?",
+      "legenda": "Otávio tranquiliza dona Nina sobre a reserva do hotel e aproveita a ligação para elogiar o sorriso de Rebeca.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Otavio",
+        "#DonaNina"
+      ]
+    },
+    "cena_40": {
+      "titulo": "Manuela sugere procurar a avó, mas Isabela teme pela herança",
+      "pergunta": "Você procuraria dona Nina para pedir ajuda?",
+      "legenda": "Manuela tenta encontrar um jeito de envolver a família sem colocar ninguém em risco. Isabela teme deixar para Regina o que recebeu do pai.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Manuela",
+        "#Isabela"
+      ]
+    },
+    "cena_41": {
+      "titulo": "Isabela explica por que desmascarar Regina pode custar sua fortuna 💭",
+      "pergunta": "Qual saída você sugeriria para as irmãs?",
+      "legenda": "Isabela teme perder a herança se a verdade vier à tona. No vilarejo, Téo leva a Omar e Sabrina a informação sobre o show.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Isabela",
+        "#Teo"
+      ]
+    },
+    "cena_42": {
+      "titulo": "Omar dispensa Téo e Fortunato tenta justificar o veto à viagem",
+      "pergunta": "Qual reação incomodou mais você nesse trecho?",
+      "legenda": "Omar corta a conversa quando Téo sugere irem juntos ao show. Aurora questiona o rigor de Fortunato com a neta.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Omar",
+        "#Fortunato"
+      ]
+    },
+    "cena_43": {
+      "titulo": "Aurora confronta Fortunato sobre a proteção excessiva com Priscila 🗣️",
+      "pergunta": "Aurora tem razão ao dizer que Priscila precisa de mais liberdade?",
+      "legenda": "Fortunato teme que a neta passe pelo que aconteceu com Safira. Aurora tenta mostrar que cada uma tem a própria história.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Aurora",
+        "#Priscila"
+      ]
+    },
+    "cena_44": {
+      "titulo": "Laura perde a paciência com os seguranças da mansão",
+      "pergunta": "Você ficaria irritado se trabalhasse no lugar de Laura?",
+      "legenda": "Laura reclama das interrupções e da quantidade de trabalho que sobra para ela na casa de Regina.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Laura",
+        "#Mansao"
+      ]
+    },
+    "cena_45": {
+      "titulo": "Isabela quer retomar seu lugar e Manuela teme ser descoberta 😰",
+      "pergunta": "Você acha que Regina vai perceber a troca?",
+      "legenda": "As irmãs acertam os detalhes para trocar de lugar. Isabela confia na imitação, mas Manuela teme que Regina note a diferença.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Isabela",
+        "#Manuela"
+      ]
+    },
+    "cena_46": {
+      "titulo": "Sandro mostra uma foto com Laura e provoca o ciúme de Navarro",
+      "pergunta": "O que você achou dessa disputa pela atenção de Laura?",
+      "legenda": "Os dois discutem sobre quem tem o interesse de Laura, e Sandro mostra uma foto para tentar provar o que diz.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Sandro",
+        "#Navarro"
+      ]
+    },
+    "cena_47": {
+      "titulo": "O celular de Sandro vai parar na piscina e Regina perde a paciência 💦",
+      "pergunta": "Quem mais passou vergonha nessa confusão?",
+      "legenda": "Sandro se desespera com o celular que ganhou da mãe. Regina aparece e manda que ele saia da piscina.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Sandro",
+        "#Regina"
+      ]
+    },
+    "cena_48": {
+      "titulo": "A saída de Victor deixa a equipe com trabalho dobrado no ateliê",
+      "pergunta": "Quem deveria assumir o estoque depois da saída de Victor?",
+      "legenda": "Com peças atrasadas e pedidos para adiantar, a equipe descobre que também precisa reorganizar o trabalho do estoque.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Atelie",
+        "#Berta"
+      ]
+    },
+    "cena_49": {
+      "titulo": "A pressão no ateliê aumenta com os figurinos da peça do vilarejo 🧵",
+      "pergunta": "Como você dividiria as tarefas dessa equipe?",
+      "legenda": "A saída de Victor pesa na rotina, e a discussão cresce quando a equipe precisa dar conta também dos figurinos das crianças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Atelie",
+        "#Figurinos"
+      ]
+    },
+    "cena_50": {
+      "titulo": "Mateus ganha o papel de Davi e Omar chega para fazer o teste",
+      "pergunta": "Você acha que Omar pode acabar interpretando Golias?",
+      "legenda": "Mateus comemora a escolha para viver Davi. Quando Joel chega com Omar, os organizadores aproveitam para testar os dois juntos.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Capitulo107",
+        "#Mateus",
+        "#Teatro"
+      ]
+    }
+  }
+}
