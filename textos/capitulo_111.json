@@ -1,0 +1,534 @@
+{
+  "capitulo": 111,
+  "execucao": "46842872205",
+  "cenas": {
+    "cena_01": {
+      "titulo": "Meire inventa o brinco perdido e Rebeca e Otávio voltam à casa do avô 😮",
+      "pergunta": "A visita inesperada vai trazer uma boa surpresa?",
+      "legenda": "CAPA_SEGUNDOS=30\n\nMeire inventa o brinco perdido e Rebeca e Otávio voltam à casa do avô.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Rebeca",
+        "#Otávio"
+      ]
+    },
+    "cena_02": {
+      "titulo": "Rebeca se oferece para cozinhar e o avô de Otávio quer abrir um vinho especial",
+      "pergunta": "Você gostou da recepção do avô?",
+      "legenda": "CAPA_SEGUNDOS=11\n\nRebeca se oferece para cozinhar e o avô de Otávio quer abrir um vinho especial.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Jantar",
+        "#Avô"
+      ]
+    },
+    "cena_03": {
+      "titulo": "Meire transforma mapas e bússolas em suspeita de um plano perigoso das crianças 🤨",
+      "pergunta": "A imaginação de Meire foi longe demais?",
+      "legenda": "CAPA_SEGUNDOS=22\n\nMeire transforma mapas e bússolas em suspeita de um plano perigoso das crianças.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Mapas",
+        "#Desconfiança"
+      ]
+    },
+    "cena_04": {
+      "titulo": "Meire acredita que os vizinhos escondem algo e promete não perder os amigos de vista",
+      "pergunta": "Ela vai atrapalhar a saída do grupo?",
+      "legenda": "CAPA_SEGUNDOS=9\n\nMeire acredita que os vizinhos escondem algo e promete não perder os amigos de vista.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Crianças",
+        "#Vigilância"
+      ]
+    },
+    "cena_05": {
+      "titulo": "Otávio confessa ao avô que nunca amou alguém como ama Rebeca 🥹",
+      "pergunta": "Você gostou do conselho que o avô deu?",
+      "legenda": "CAPA_SEGUNDOS=35\n\nOtávio confessa ao avô que nunca amou alguém como ama Rebeca.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otávio",
+        "#Rebeca",
+        "#Amor"
+      ]
+    },
+    "cena_06": {
+      "titulo": "O avô entrega uma joia de família para Otávio presentear Rebeca",
+      "pergunta": "Esse presente torna o momento ainda mais especial?",
+      "legenda": "CAPA_SEGUNDOS=14\n\nO avô entrega uma joia de família para Otávio presentear Rebeca.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otávio",
+        "#Joia",
+        "#Família"
+      ]
+    },
+    "cena_07": {
+      "titulo": "Manuela teme cantar para a multidão e Regina ensaia com ela uma história falsa 😰",
+      "pergunta": "Manuela vai conseguir esconder seu nervosismo?",
+      "legenda": "CAPA_SEGUNDOS=34\n\nManuela teme cantar para a multidão e Regina ensaia com ela uma história falsa.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Regina",
+        "#Show"
+      ]
+    },
+    "cena_08": {
+      "titulo": "Regina elogia a obediência de Manuela enquanto Geraldo deixa ordens aos capangas",
+      "pergunta": "Os capangas vão conseguir seguir as ordens?",
+      "legenda": "CAPA_SEGUNDOS=12\n\nRegina elogia a obediência de Manuela enquanto Geraldo deixa ordens aos capangas.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Capangas"
+      ]
+    },
+    "cena_09": {
+      "titulo": "Geraldo planeja um tumulto na entrada do show para capturar as crianças 🚨",
+      "pergunta": "Os amigos vão escapar dessa armadilha?",
+      "legenda": "CAPA_SEGUNDOS=20\n\nGeraldo planeja um tumulto na entrada do show para capturar as crianças.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Geraldo",
+        "#Capangas",
+        "#Sequestro"
+      ]
+    },
+    "cena_10": {
+      "titulo": "Os capangas perguntam como vão vigiar a mansão e o galpão ao mesmo tempo",
+      "pergunta": "Essa divisão pode abrir uma oportunidade de fuga?",
+      "legenda": "CAPA_SEGUNDOS=16\n\nOs capangas perguntam como vão vigiar a mansão e o galpão ao mesmo tempo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Capangas",
+        "#Mansão",
+        "#Galpão"
+      ]
+    },
+    "cena_11": {
+      "titulo": "A preparação de Doris para o passeio segue em um trecho com poucas falas 🎤",
+      "pergunta": "Como você imagina a reação da família ao visual?",
+      "legenda": "CAPA_SEGUNDOS=4\n\nA preparação de Doris para o passeio segue em um trecho com poucas falas.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Doris",
+        "#Preparação",
+        "#Show"
+      ]
+    },
+    "cena_12": {
+      "titulo": "Doris e Mateus mostram o visual para o show e recebem comentários da família",
+      "pergunta": "Você usaria esse estilo no show?",
+      "legenda": "CAPA_SEGUNDOS=24\n\nDoris e Mateus mostram o visual para o show e recebem comentários da família.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Doris",
+        "#Mateus",
+        "#Figurino"
+      ]
+    },
+    "cena_13": {
+      "titulo": "Fiorina se surpreende com a transformação de Téo e critica a dica de Omar 😳",
+      "pergunta": "Omar está fazendo os amigos passarem vergonha?",
+      "legenda": "CAPA_SEGUNDOS=25\n\nFiorina se surpreende com a transformação de Téo e critica a dica de Omar.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Téo",
+        "#Omar"
+      ]
+    },
+    "cena_14": {
+      "titulo": "Téo lembra que a roupa não muda quem ele é e tenta tranquilizar a mãe",
+      "pergunta": "Você concorda com o que Téo disse?",
+      "legenda": "CAPA_SEGUNDOS=13\n\nTéo lembra que a roupa não muda quem ele é e tenta tranquilizar a mãe.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Téo",
+        "#Fiorina",
+        "#Identidade"
+      ]
+    },
+    "cena_15": {
+      "titulo": "Os amigos elogiam o visual de Téo, mas Mateus acha que ficaram ridículos 😬",
+      "pergunta": "Eles deveriam se preocupar tanto com a roupa?",
+      "legenda": "CAPA_SEGUNDOS=6\n\nOs amigos elogiam o visual de Téo, mas Mateus acha que ficaram ridículos.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Téo",
+        "#Mateus",
+        "#Visual"
+      ]
+    },
+    "cena_16": {
+      "titulo": "Omar aparece vestido de outro jeito e a turma percebe que pode ter sido enganada",
+      "pergunta": "Omar fez isso só para rir deles?",
+      "legenda": "CAPA_SEGUNDOS=19\n\nOmar aparece vestido de outro jeito e a turma percebe que pode ter sido enganada.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Amigos",
+        "#Show"
+      ]
+    },
+    "cena_17": {
+      "titulo": "A despedida para o passeio traz mais um cuidado antes da viagem 👋",
+      "pergunta": "Qual cuidado você teria antes de sair?",
+      "legenda": "CAPA_SEGUNDOS=5\n\nA despedida para o passeio traz mais um cuidado antes da viagem.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Família",
+        "#Despedida",
+        "#Viagem"
+      ]
+    },
+    "cena_18": {
+      "titulo": "Marina teme não conseguir avisar sobre o perigo enquanto a banda comemora a casa cheia",
+      "pergunta": "Marina ainda tem como ajudar as crianças?",
+      "legenda": "CAPA_SEGUNDOS=21\n\nMarina teme não conseguir avisar sobre o perigo enquanto a banda comemora a casa cheia.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Marina",
+        "#Banda",
+        "#Show"
+      ]
+    },
+    "cena_19": {
+      "titulo": "Geraldo recebe o aviso de que a armadilha está preparada para o show 🚨",
+      "pergunta": "Alguém vai perceber o plano antes que aconteça?",
+      "legenda": "CAPA_SEGUNDOS=19\n\nGeraldo recebe o aviso de que a armadilha está preparada para o show.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Geraldo",
+        "#Show",
+        "#Armadilha"
+      ]
+    },
+    "cena_20": {
+      "titulo": "Os amigos veem o público com roupas comuns e entendem a peça de Omar",
+      "pergunta": "Você também ficaria irritado com essa brincadeira?",
+      "legenda": "CAPA_SEGUNDOS=29\n\nOs amigos veem o público com roupas comuns e entendem a peça de Omar.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Amigos",
+        "#Roupas"
+      ]
+    },
+    "cena_21": {
+      "titulo": "Um estranho menciona Manuela e tenta levar Téo, Doris e Mateus para longe 😨",
+      "pergunta": "Eles devem confiar em quem afirma conhecer Manuela?",
+      "legenda": "CAPA_SEGUNDOS=39\n\nUm estranho menciona Manuela e tenta levar Téo, Doris e Mateus para longe.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Téo",
+        "#Doris",
+        "#Mateus"
+      ]
+    },
+    "cena_22": {
+      "titulo": "Helena procura as crianças enquanto o camarim vira palco de implicância",
+      "pergunta": "O sumiço vai ser percebido a tempo?",
+      "legenda": "CAPA_SEGUNDOS=12\n\nHelena procura as crianças enquanto o camarim vira palco de implicância.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Crianças",
+        "#Camarim"
+      ]
+    },
+    "cena_23": {
+      "titulo": "Manuela recebe um elogio e uma palavra de incentivo antes de subir ao palco 🌷",
+      "pergunta": "Uma palavra gentil ajuda antes de uma apresentação?",
+      "legenda": "CAPA_SEGUNDOS=15\n\nManuela recebe um elogio e uma palavra de incentivo antes de subir ao palco.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Camarim",
+        "#Nervosismo"
+      ]
+    },
+    "cena_24": {
+      "titulo": "O show se aproxima e Manuela pede para ir ao banheiro antes de cantar",
+      "pergunta": "Essa saída pode mudar os planos da noite?",
+      "legenda": "CAPA_SEGUNDOS=15\n\nO show se aproxima e Manuela pede para ir ao banheiro antes de cantar.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Show",
+        "#Banheiro"
+      ]
+    },
+    "cena_25": {
+      "titulo": "Os amigos acreditam ter reencontrado Manuela e querem respostas para o desaparecimento 🥺",
+      "pergunta": "Você percebeu alguma coisa estranha nessa conversa?",
+      "legenda": "CAPA_SEGUNDOS=21\n\nOs amigos acreditam ter reencontrado Manuela e querem respostas para o desaparecimento.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Amigos",
+        "#Reencontro"
+      ]
+    },
+    "cena_26": {
+      "titulo": "Priscila tranca Manuela no banheiro e promete soltá-la só depois do show",
+      "pergunta": "Como Manuela pode conseguir ajuda?",
+      "legenda": "CAPA_SEGUNDOS=27\n\nPriscila tranca Manuela no banheiro e promete soltá-la só depois do show.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Manuela",
+        "#Sabotagem"
+      ]
+    },
+    "cena_27": {
+      "titulo": "Pedro e Helena procuram as crianças e Joel promete acionar a segurança 😰",
+      "pergunta": "Eles vão conseguir localizá-las na multidão?",
+      "legenda": "CAPA_SEGUNDOS=30\n\nPedro e Helena procuram as crianças e Joel promete acionar a segurança.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Helena",
+        "#Crianças"
+      ]
+    },
+    "cena_28": {
+      "titulo": "Os capangas percebem que as crianças das fotos sumiram antes da abordagem",
+      "pergunta": "A armadilha de Geraldo acabou falhando?",
+      "legenda": "CAPA_SEGUNDOS=8\n\nOs capangas percebem que as crianças das fotos sumiram antes da abordagem.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Capangas",
+        "#Crianças",
+        "#Fotos"
+      ]
+    },
+    "cena_29": {
+      "titulo": "Arthur e Vicente procuram a vocalista enquanto Priscila disfarça o que fez 🔎",
+      "pergunta": "Priscila vai confessar que trancou a colega?",
+      "legenda": "CAPA_SEGUNDOS=25\n\nArthur e Vicente procuram a vocalista enquanto Priscila disfarça o que fez.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Arthur",
+        "#Vicente",
+        "#Priscila"
+      ]
+    },
+    "cena_30": {
+      "titulo": "Priscila nega saber de Manuela e Clara descobre que os pedidos vieram pela metade",
+      "pergunta": "A redução do pedido vai prejudicar a confecção?",
+      "legenda": "CAPA_SEGUNDOS=37\n\nPriscila nega saber de Manuela e Clara descobre que os pedidos vieram pela metade.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Clara",
+        "#Confecção"
+      ]
+    },
+    "cena_31": {
+      "titulo": "Clara busca explicações e Fred estranha a queda nos pedidos de Sonhos e Retalhos 🧵",
+      "pergunta": "Fred vai perceber que existe uma armação?",
+      "legenda": "CAPA_SEGUNDOS=32\n\nClara busca explicações e Fred estranha a queda nos pedidos de Sonhos e Retalhos.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Clara",
+        "#Fred",
+        "#Pedidos"
+      ]
+    },
+    "cena_32": {
+      "titulo": "Fred questiona Safira sobre as listas, mas ela tenta afastá-lo do assunto",
+      "pergunta": "A reação de Safira aumenta a suspeita?",
+      "legenda": "CAPA_SEGUNDOS=35\n\nFred questiona Safira sobre as listas, mas ela tenta afastá-lo do assunto.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fred",
+        "#Safira",
+        "#Pedidos"
+      ]
+    },
+    "cena_33": {
+      "titulo": "Safira encerra a conversa e os amigos chegam ao prédio da casa de Flora 🤫",
+      "pergunta": "Eles vão conseguir entrar sem despertar desconfiança?",
+      "legenda": "CAPA_SEGUNDOS=29\n\nSafira encerra a conversa e os amigos chegam ao prédio da casa de Flora.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Flora",
+        "#Amigos"
+      ]
+    },
+    "cena_34": {
+      "titulo": "A chave permite a entrada e o jeito de falar desperta perguntas em Téo",
+      "pergunta": "Téo vai notar que algo não combina com a amiga?",
+      "legenda": "CAPA_SEGUNDOS=24\n\nA chave permite a entrada e o jeito de falar desperta perguntas em Téo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Téo",
+        "#Amigos",
+        "#Disfarce"
+      ]
+    },
+    "cena_35": {
+      "titulo": "Helena teme um sequestro e insiste para que Joel procure mais ajuda 💔",
+      "pergunta": "Você entende o desespero de Helena?",
+      "legenda": "CAPA_SEGUNDOS=20\n\nHelena teme um sequestro e insiste para que Joel procure mais ajuda.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Joel",
+        "#Crianças"
+      ]
+    },
+    "cena_36": {
+      "titulo": "Sandro se apresenta como segurança e recolhe os nomes das crianças desaparecidas",
+      "pergunta": "Pedro e Helena vão perceber quem ele é?",
+      "legenda": "CAPA_SEGUNDOS=21\n\nSandro se apresenta como segurança e recolhe os nomes das crianças desaparecidas.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Sandro",
+        "#Crianças",
+        "#Disfarce"
+      ]
+    },
+    "cena_37": {
+      "titulo": "Regina descobre que as crianças sumiram e suspeita de que alguém as avisou 😡",
+      "pergunta": "Os vilões vão descobrir quem ajudou o grupo?",
+      "legenda": "CAPA_SEGUNDOS=38\n\nRegina descobre que as crianças sumiram e suspeita de que alguém as avisou.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Geraldo",
+        "#Crianças"
+      ]
+    },
+    "cena_38": {
+      "titulo": "Manuela perde a esperança de cantar enquanto Téo pede explicações sobre o sequestro",
+      "pergunta": "As perguntas de Téo podem revelar uma contradição?",
+      "legenda": "CAPA_SEGUNDOS=14\n\nManuela perde a esperança de cantar enquanto Téo pede explicações sobre o sequestro.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Téo",
+        "#Sequestro"
+      ]
+    },
+    "cena_39": {
+      "titulo": "A suposta Manuela conta uma versão da fuga e os amigos se preparam para o vilarejo 🤔",
+      "pergunta": "Você acredita em tudo que ela contou?",
+      "legenda": "CAPA_SEGUNDOS=25\n\nA suposta Manuela conta uma versão da fuga e os amigos se preparam para o vilarejo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Amigos",
+        "#Fuga"
+      ]
+    },
+    "cena_40": {
+      "titulo": "As mochilas fazem Meire imaginar uma operação clandestina dos vizinhos",
+      "pergunta": "Por que Meire sempre pensa no pior?",
+      "legenda": "CAPA_SEGUNDOS=23\n\nAs mochilas fazem Meire imaginar uma operação clandestina dos vizinhos.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Mochilas",
+        "#Imaginação"
+      ]
+    },
+    "cena_41": {
+      "titulo": "A banda procura a vocalista e Priscila se oferece para cantar sozinha 😤",
+      "pergunta": "Priscila pode se beneficiar da própria sabotagem?",
+      "legenda": "CAPA_SEGUNDOS=32\n\nA banda procura a vocalista e Priscila se oferece para cantar sozinha.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Banda",
+        "#Manuela"
+      ]
+    },
+    "cena_42": {
+      "titulo": "Regina teme a fuga com as crianças e Fred pede ajuda para uma missão secreta",
+      "pergunta": "Fred vai conseguir investigar sem ser visto?",
+      "legenda": "CAPA_SEGUNDOS=34\n\nRegina teme a fuga com as crianças e Fred pede ajuda para uma missão secreta.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Fred",
+        "#Lurdinha"
+      ]
+    },
+    "cena_43": {
+      "titulo": "Fred explica a Lurdinha que precisa procurar pistas na sala de Safira 🔎",
+      "pergunta": "O risco vale a tentativa de ajudar Clara?",
+      "legenda": "CAPA_SEGUNDOS=27\n\nFred explica a Lurdinha que precisa procurar pistas na sala de Safira.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fred",
+        "#Lurdinha",
+        "#Safira"
+      ]
+    },
+    "cena_44": {
+      "titulo": "Os amigos lembram do estilingue e estranham que a amiga tenha esquecido",
+      "pergunta": "Esse esquecimento vai levantar uma suspeita?",
+      "legenda": "CAPA_SEGUNDOS=19\n\nOs amigos lembram do estilingue e estranham que a amiga tenha esquecido.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Amigos",
+        "#Estilingue",
+        "#Aventura"
+      ]
+    },
+    "cena_45": {
+      "titulo": "Meire insiste na visita e os amigos procuram uma forma de afastá-la da porta 🚪",
+      "pergunta": "Qual distração funcionaria com Meire?",
+      "legenda": "CAPA_SEGUNDOS=29\n\nMeire insiste na visita e os amigos procuram uma forma de afastá-la da porta.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Amigos",
+        "#Apartamento"
+      ]
+    },
+    "cena_46": {
+      "titulo": "Meire usa o novo estatuto para exigir que os moradores abram a porta",
+      "pergunta": "Meire está abusando da autoridade de síndica?",
+      "legenda": "CAPA_SEGUNDOS=9\n\nMeire usa o novo estatuto para exigir que os moradores abram a porta.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Estatuto",
+        "#Condomínio"
+      ]
+    },
+    "cena_47": {
+      "titulo": "Uma falsa contagem regressiva tenta assustar Meire e afastá-la do apartamento ⏱️",
+      "pergunta": "Meire vai acreditar e sair correndo?",
+      "legenda": "CAPA_SEGUNDOS=35\n\nUma falsa contagem regressiva tenta assustar Meire e afastá-la do apartamento.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Contagem",
+        "#Distração"
+      ]
+    },
+    "cena_48": {
+      "titulo": "Um breve trecho sem falas dá sequência ao suspense da contagem regressiva",
+      "pergunta": "O que você espera que aconteça depois dessa contagem?",
+      "legenda": "CAPA_SEGUNDOS=1\n\nUm breve trecho sem falas dá sequência ao suspense da contagem regressiva.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Suspense",
+        "#Contagem"
+      ]
+    }
+  }
+}
