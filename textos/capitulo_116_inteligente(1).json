@@ -1,0 +1,959 @@
+{
+  "capitulo": 116,
+  "execucao": "47514594519",
+  "duracao": 2797.495,
+  "cenas": {
+    "cena_01": {
+      "inicio": 0,
+      "fim": 46.9,
+      "capa_segundos": 12.9,
+      "titulo": "Joaquim vai gostar da foto dos dois? 🤔",
+      "pergunta": "Será que essa foto vai provocar ciúmes?",
+      "legenda": "Joaquim vai gostar da foto dos dois. Será que essa foto vai provocar ciúmes?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Foto",
+        "#Ciumes"
+      ]
+    },
+    "cena_02": {
+      "inicio": 46.9,
+      "fim": 87.6,
+      "capa_segundos": 2.5,
+      "titulo": "Uma suposta piranha vira motivo de zoação 😂",
+      "pergunta": "Você teria medo de atravessar esse rio?",
+      "legenda": "Uma suposta piranha vira motivo de zoação. Você teria medo de atravessar esse rio?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Aventura",
+        "#Confusao",
+        "#Rio"
+      ]
+    },
+    "cena_03": {
+      "inicio": 87.6,
+      "fim": 126.2,
+      "capa_segundos": 29.6,
+      "titulo": "Priscila fica incomodada por ter sido deixada de fora",
+      "pergunta": "Você também ficaria chateado?",
+      "legenda": "Priscila fica incomodada por ter sido deixada de fora. Você também ficaria chateado?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Amizade",
+        "#Jardim"
+      ]
+    },
+    "cena_04": {
+      "inicio": 126.2,
+      "fim": 169.0,
+      "capa_segundos": 11.3,
+      "titulo": "Sandro é alvo de piadas por atacar a geladeira 😂",
+      "pergunta": "Será que sobrou alguma coisa?",
+      "legenda": "Sandro é alvo de piadas por atacar a geladeira. Será que sobrou alguma coisa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Sandro",
+        "#Geraldo",
+        "#Humor"
+      ]
+    },
+    "cena_05": {
+      "inicio": 169.0,
+      "fim": 210.0,
+      "capa_segundos": 14.5,
+      "titulo": "Felipe reclama e o grupo decide se dividir 😅",
+      "pergunta": "Você concorda com a decisão do grupo?",
+      "legenda": "Felipe reclama e o grupo decide se dividir. Você concorda com a decisão do grupo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Aventura",
+        "#Mapa"
+      ]
+    },
+    "cena_06": {
+      "inicio": 210.0,
+      "fim": 256.0,
+      "capa_segundos": 3.4,
+      "titulo": "A despedida das crianças deixa saudades 😢",
+      "pergunta": "Será que eles vão se reencontrar logo?",
+      "legenda": "A despedida das crianças deixa saudades. Será que eles vão se reencontrar logo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Despedida",
+        "#Amizade"
+      ]
+    },
+    "cena_07": {
+      "inicio": 256.0,
+      "fim": 306.0,
+      "capa_segundos": 26.6,
+      "titulo": "Isabela comemora o fim do disfarce",
+      "pergunta": "Será que ela vai conseguir manter o segredo?",
+      "legenda": "Isabela comemora o fim do disfarce. Será que ela vai conseguir manter o segredo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Isabela",
+        "#Manuela",
+        "#Segredo"
+      ]
+    },
+    "cena_08": {
+      "inicio": 306.0,
+      "fim": 366.0,
+      "capa_segundos": 21.5,
+      "titulo": "Uma troca de provocações no meio da mata 😂",
+      "pergunta": "Quem exagerou nas provocações?",
+      "legenda": "Uma troca de provocações no meio da mata. Quem exagerou nas provocações?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Confusao",
+        "#Mata",
+        "#Aventura"
+      ]
+    },
+    "cena_09": {
+      "inicio": 366.0,
+      "fim": 383.5,
+      "capa_segundos": 8.4,
+      "titulo": "A notícia das crianças provoca indignação",
+      "pergunta": "O que você acha dessa reação?",
+      "legenda": "A notícia das crianças provoca indignação. O que você acha dessa reação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Noticia",
+        "#Reacao"
+      ]
+    },
+    "cena_10": {
+      "inicio": 383.5,
+      "fim": 429.0,
+      "capa_segundos": 25.9,
+      "titulo": "As algemas e a chave perdida viram uma confusão 😂",
+      "pergunta": "Como você sairia dessa situação?",
+      "legenda": "As algemas e a chave perdida viram uma confusão. Como você sairia dessa situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Algemas",
+        "#Confusao",
+        "#Humor"
+      ]
+    },
+    "cena_11": {
+      "inicio": 429.0,
+      "fim": 483.0,
+      "capa_segundos": 11.2,
+      "titulo": "Regina perde a paciência com Geraldo e seus ajudantes",
+      "pergunta": "Quem está complicando ainda mais o plano?",
+      "legenda": "Regina perde a paciência com Geraldo e seus ajudantes. Quem está complicando ainda mais o plano?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Geraldo",
+        "#Discussao"
+      ]
+    },
+    "cena_12": {
+      "inicio": 483.0,
+      "fim": 542.0,
+      "capa_segundos": 10.6,
+      "titulo": "Priscila interrompe a conversa para falar do show 🎤",
+      "pergunta": "Era a hora certa para falar disso?",
+      "legenda": "Priscila interrompe a conversa para falar do show. Era a hora certa para falar disso?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Show",
+        "#Regina"
+      ]
+    },
+    "cena_13": {
+      "inicio": 542.0,
+      "fim": 574.9,
+      "capa_segundos": 19.5,
+      "titulo": "As crianças finalmente encontram um telefone",
+      "pergunta": "Quem deveria ligar primeiro?",
+      "legenda": "As crianças finalmente encontram um telefone. Quem deveria ligar primeiro?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Telefone",
+        "#Saudade"
+      ]
+    },
+    "cena_14": {
+      "inicio": 574.9,
+      "fim": 632.0,
+      "capa_segundos": 31.5,
+      "titulo": "A ligação demora a ser atendida 😬",
+      "pergunta": "Será que alguém vai atender?",
+      "legenda": "A ligação demora a ser atendida. Será que alguém vai atender?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Telefone",
+        "#Expectativa",
+        "#Familia"
+      ]
+    },
+    "cena_15": {
+      "inicio": 632.0,
+      "fim": 658.0,
+      "capa_segundos": 16.1,
+      "titulo": "Clara finalmente reconhece a voz da filha",
+      "pergunta": "Como você reagiria a essa ligação?",
+      "legenda": "Clara finalmente reconhece a voz da filha. Como você reagiria a essa ligação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Clara",
+        "#Doris",
+        "#Reencontro"
+      ]
+    },
+    "cena_16": {
+      "inicio": 658.0,
+      "fim": 701.9,
+      "capa_segundos": 25.3,
+      "titulo": "Luiz recebe a localização das crianças e corre para buscá-las ❤️",
+      "pergunta": "Imagina a alegria desses pais?",
+      "legenda": "Luiz recebe a localização das crianças e corre para buscá-las. Imagina a alegria desses pais?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Luiz",
+        "#Mateus",
+        "#Familia"
+      ]
+    },
+    "cena_17": {
+      "inicio": 701.9,
+      "fim": 737.5,
+      "capa_segundos": 17.8,
+      "titulo": "Safira chega exigindo que Priscila vá embora",
+      "pergunta": "Safira está certa em agir assim?",
+      "legenda": "Safira chega exigindo que Priscila vá embora. Safira está certa em agir assim?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila",
+        "#Discussao"
+      ]
+    },
+    "cena_18": {
+      "inicio": 737.5,
+      "fim": 763.6,
+      "capa_segundos": 1.1,
+      "titulo": "Priscila enfrenta a mãe na frente de todos 😳",
+      "pergunta": "Quem passou dos limites nessa discussão?",
+      "legenda": "Priscila enfrenta a mãe na frente de todos. Quem passou dos limites nessa discussão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Safira",
+        "#Confronto"
+      ]
+    },
+    "cena_19": {
+      "inicio": 763.6,
+      "fim": 800.3,
+      "capa_segundos": 16.1,
+      "titulo": "Priscila implora para ficar, mas Safira não cede 😢",
+      "pergunta": "Você deixaria Priscila ficar?",
+      "legenda": "Priscila implora para ficar, mas Safira não cede. Você deixaria Priscila ficar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila",
+        "#Castigo"
+      ]
+    },
+    "cena_20": {
+      "inicio": 800.3,
+      "fim": 825.4,
+      "capa_segundos": 4.4,
+      "titulo": "A reação dos amigos à atitude de Safira 😬",
+      "pergunta": "Por que Priscila escondia esse lado da mãe?",
+      "legenda": "A reação dos amigos à atitude de Safira. Por que Priscila escondia esse lado da mãe?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Amizade",
+        "#Safira"
+      ]
+    },
+    "cena_21": {
+      "inicio": 825.4,
+      "fim": 863.6,
+      "capa_segundos": 5.3,
+      "titulo": "Fiorina recebe a notícia de que as crianças voltaram",
+      "pergunta": "Você esperava essa reação de Fiorina?",
+      "legenda": "Fiorina recebe a notícia de que as crianças voltaram. Você esperava essa reação de Fiorina?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Criancas",
+        "#Noticia"
+      ]
+    },
+    "cena_22": {
+      "inicio": 863.6,
+      "fim": 909.0,
+      "capa_segundos": 16.3,
+      "titulo": "Fiorina acorda do desmaio e quer buscar as crianças ❤️",
+      "pergunta": "Dá para imaginar a ansiedade dela?",
+      "legenda": "Fiorina acorda do desmaio e quer buscar as crianças. Dá para imaginar a ansiedade dela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Reencontro",
+        "#Familia"
+      ]
+    },
+    "cena_23": {
+      "inicio": 909.0,
+      "fim": 959.0,
+      "capa_segundos": 38.3,
+      "titulo": "A notícia chega a Nico e emociona a família",
+      "pergunta": "Qual seria sua primeira reação?",
+      "legenda": "A notícia chega a Nico e emociona a família. Qual seria sua primeira reação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Nico",
+        "#Criancas",
+        "#Familia"
+      ]
+    },
+    "cena_24": {
+      "inicio": 959.0,
+      "fim": 1002.5,
+      "capa_segundos": 10.6,
+      "titulo": "Todos querem sair para buscar as crianças 🚗",
+      "pergunta": "Quem você levaria junto?",
+      "legenda": "Todos querem sair para buscar as crianças. Quem você levaria junto?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Reencontro",
+        "#Criancas",
+        "#Pedro"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1002.5,
+      "fim": 1048.9,
+      "capa_segundos": 22.2,
+      "titulo": "Sabrina fica sabendo que as crianças reapareceram",
+      "pergunta": "Será que a preocupação com Théo revela algo?",
+      "legenda": "Sabrina fica sabendo que as crianças reapareceram. Será que a preocupação com Théo revela algo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Sabrina",
+        "#Theo",
+        "#Noticia"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1048.9,
+      "fim": 1073.6,
+      "capa_segundos": 6.3,
+      "titulo": "A dupla algemada acaba brigando por causa do sorvete 😂",
+      "pergunta": "Essa ideia das algemas tinha como dar certo?",
+      "legenda": "A dupla algemada acaba brigando por causa do sorvete. Essa ideia das algemas tinha como dar certo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Algemas",
+        "#Sorvete",
+        "#Confusao"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1073.6,
+      "fim": 1120.9,
+      "capa_segundos": 16.9,
+      "titulo": "Joaquim perde a paciência durante a caminhada",
+      "pergunta": "É apenas o GPS ou tem algo a mais?",
+      "legenda": "Joaquim perde a paciência durante a caminhada. É apenas o GPS ou tem algo a mais?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Felipe",
+        "#Discussao"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1120.9,
+      "fim": 1179.0,
+      "capa_segundos": 36.6,
+      "titulo": "Regina desconfia da maneira como Safira olha para Geraldo 👀",
+      "pergunta": "Será que Regina percebeu alguma coisa?",
+      "legenda": "Regina desconfia da maneira como Safira olha para Geraldo. Será que Regina percebeu alguma coisa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Geraldo",
+        "#Safira"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1179.0,
+      "fim": 1215.7,
+      "capa_segundos": 11.8,
+      "titulo": "Priscila confronta Safira por tê-la tirado da casa",
+      "pergunta": "Você entende a revolta de Priscila?",
+      "legenda": "Priscila confronta Safira por tê-la tirado da casa. Você entende a revolta de Priscila?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Safira",
+        "#Confronto"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1215.7,
+      "fim": 1244.7,
+      "capa_segundos": 18.8,
+      "titulo": "A discussão chega ao assunto de Priscila morar com os avós 😢",
+      "pergunta": "O que Priscila mais deseja da mãe?",
+      "legenda": "A discussão chega ao assunto de Priscila morar com os avós. O que Priscila mais deseja da mãe?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Safira",
+        "#Familia"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1244.7,
+      "fim": 1280.5,
+      "capa_segundos": 6.4,
+      "titulo": "Priscila acusa a mãe de mentir e a discussão explode 😳",
+      "pergunta": "Quem precisa mudar de atitude?",
+      "legenda": "Priscila acusa a mãe de mentir e a discussão explode. Quem precisa mudar de atitude?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila",
+        "#Briga"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1280.5,
+      "fim": 1319.2,
+      "capa_segundos": 11.3,
+      "titulo": "Felipe tenta explicar onde estão e se enrola com o mapa 😂",
+      "pergunta": "Você confiaria nessa orientação?",
+      "legenda": "Felipe tenta explicar onde estão e se enrola com o mapa. Você confiaria nessa orientação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Mapa",
+        "#Aventura"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1319.2,
+      "fim": 1360.0,
+      "capa_segundos": 15.5,
+      "titulo": "Isabela revela o ciúme de Joaquim por Manuela e André",
+      "pergunta": "Será que Joaquim vai admitir o ciúme?",
+      "legenda": "Isabela revela o ciúme de Joaquim por Manuela e André. Será que Joaquim vai admitir o ciúme?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Isabela",
+        "#André"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1360.0,
+      "fim": 1405.0,
+      "capa_segundos": 2.0,
+      "titulo": "A viagem continua após a consulta ao mapa",
+      "pergunta": "O que você espera da continuação?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Aventura",
+        "#Viagem",
+        "#Capitulo116"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1405.0,
+      "fim": 1449.4,
+      "capa_segundos": 2.0,
+      "titulo": "A história continua em mais um trecho do capítulo",
+      "pergunta": "Qual será o próximo acontecimento?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo116",
+        "#Historia"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1449.4,
+      "fim": 1485.0,
+      "capa_segundos": 26.4,
+      "titulo": "A marca na mata faz o grupo perceber que pode estar perdido 😱",
+      "pergunta": "Como eles vão encontrar a saída?",
+      "legenda": "A marca na mata faz o grupo perceber que pode estar perdido. Como eles vão encontrar a saída?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Mata",
+        "#Mapa",
+        "#Confusao"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1485.0,
+      "fim": 1545.0,
+      "capa_segundos": 17.2,
+      "titulo": "A preocupação com Bartolomeu provoca outra discussão",
+      "pergunta": "O que você faria no lugar deles?",
+      "legenda": "A preocupação com Bartolomeu provoca outra discussão. O que você faria no lugar deles?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Bartolomeu",
+        "#Mata",
+        "#Discussao"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1545.0,
+      "fim": 1582.9,
+      "capa_segundos": 23.5,
+      "titulo": "Um grito na mata deixa os dois em alerta 👀",
+      "pergunta": "Quem será que está gritando?",
+      "legenda": "Um grito na mata deixa os dois em alerta. Quem será que está gritando?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Mata",
+        "#Suspense",
+        "#Aventura"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1582.9,
+      "fim": 1611.5,
+      "capa_segundos": 4.4,
+      "titulo": "As roupas e a situação na mata geram mais confusão",
+      "pergunta": "Será que eles vão conseguir se entender?",
+      "legenda": "As roupas e a situação na mata geram mais confusão. Será que eles vão conseguir se entender?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Mata",
+        "#Confusao",
+        "#Humor"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1611.5,
+      "fim": 1659.4,
+      "capa_segundos": 27.4,
+      "titulo": "Safira culpa a mãe pela visita de Priscila à Regina",
+      "pergunta": "Os avós deveriam ter deixado Priscila ir?",
+      "legenda": "Safira culpa a mãe pela visita de Priscila à Regina. Os avós deveriam ter deixado Priscila ir?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Aurora",
+        "#Priscila"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1659.4,
+      "fim": 1694.2,
+      "capa_segundos": 3.7,
+      "titulo": "Fortunato enfrenta Safira e defende Aurora 😳",
+      "pergunta": "Você concorda com Fortunato?",
+      "legenda": "Fortunato enfrenta Safira e defende Aurora. Você concorda com Fortunato?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fortunato",
+        "#Safira",
+        "#Aurora"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1694.2,
+      "fim": 1734.0,
+      "capa_segundos": 12.0,
+      "titulo": "Fortunato expulsa Safira de casa",
+      "pergunta": "Será que essa família vai se reconciliar?",
+      "legenda": "Fortunato expulsa Safira de casa. Será que essa família vai se reconciliar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fortunato",
+        "#Safira",
+        "#Briga"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1734.0,
+      "fim": 1767.7,
+      "capa_segundos": 2.0,
+      "titulo": "A tensão familiar fica no ar",
+      "pergunta": "O que pode acontecer depois dessa discussão?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Familia",
+        "#Capitulo116",
+        "#Novela"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1767.7,
+      "fim": 1820.0,
+      "capa_segundos": 23.6,
+      "titulo": "Um machado aparece como solução para as algemas 😬",
+      "pergunta": "Você teria coragem de tentar isso?",
+      "legenda": "Um machado aparece como solução para as algemas. Você teria coragem de tentar isso?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Algemas",
+        "#Herminio",
+        "#Confusao"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1820.0,
+      "fim": 1869.4,
+      "capa_segundos": 37.5,
+      "titulo": "Priscila pede ao avô que perdoe Safira",
+      "pergunta": "Você perdoaria Safira?",
+      "legenda": "Priscila pede ao avô que perdoe Safira. Você perdoaria Safira?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Fortunato",
+        "#Familia"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1869.4,
+      "fim": 1902.5,
+      "capa_segundos": 18.3,
+      "titulo": "Fortunato insiste que Safira não volte para casa",
+      "pergunta": "Será que ele vai mudar de ideia?",
+      "legenda": "Fortunato insiste que Safira não volte para casa. Será que ele vai mudar de ideia?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fortunato",
+        "#Aurora",
+        "#Safira"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1902.5,
+      "fim": 1944.0,
+      "capa_segundos": 9.0,
+      "titulo": "A chave das algemas estava no bolso o tempo todo 😂",
+      "pergunta": "Acredita nessa confusão?",
+      "legenda": "A chave das algemas estava no bolso o tempo todo. Acredita nessa confusão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Algemas",
+        "#Chave",
+        "#Humor"
+      ]
+    },
+    "cena_48": {
+      "inicio": 1944.0,
+      "fim": 1991.0,
+      "capa_segundos": 2.0,
+      "titulo": "A história continua após a confusão",
+      "pergunta": "O que você espera da próxima parte?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo116",
+        "#Historia"
+      ]
+    },
+    "cena_49": {
+      "inicio": 1991.0,
+      "fim": 2040.0,
+      "capa_segundos": 2.0,
+      "titulo": "Mais um trecho da história",
+      "pergunta": "Qual núcleo você mais gosta de acompanhar?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo116",
+        "#Historia"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2040.0,
+      "fim": 2090.0,
+      "capa_segundos": 2.0,
+      "titulo": "Acompanhando os acontecimentos do capítulo",
+      "pergunta": "O que você acha deste capítulo?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo116",
+        "#Historia"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2090.0,
+      "fim": 2142.1,
+      "capa_segundos": 2.0,
+      "titulo": "A sequência continua antes do anoitecer 😰",
+      "pergunta": "Qual será a próxima surpresa?",
+      "legenda": "Acompanhe a continuação do capítulo 116.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo116",
+        "#Historia"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2142.1,
+      "fim": 2179.4,
+      "capa_segundos": 24.9,
+      "titulo": "A situação na mata piora e os ânimos se exaltam",
+      "pergunta": "Será que ainda há uma saída?",
+      "legenda": "A situação na mata piora e os ânimos se exaltam. Será que ainda há uma saída?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Mata",
+        "#Discussao",
+        "#Aventura"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2179.4,
+      "fim": 2218.1,
+      "capa_segundos": 12.0,
+      "titulo": "Eles acreditam que morreram e foram parar no céu 😂",
+      "pergunta": "Você já imaginou uma confusão dessas?",
+      "legenda": "Eles acreditam que morreram e foram parar no céu. Você já imaginou uma confusão dessas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Mata",
+        "#Humor",
+        "#Confusao"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2218.1,
+      "fim": 2257.8,
+      "capa_segundos": 3.9,
+      "titulo": "Os guardas explicam o que realmente aconteceu",
+      "pergunta": "Será que agora eles conseguem sair da mata?",
+      "legenda": "Os guardas explicam o que realmente aconteceu. Será que agora eles conseguem sair da mata?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Guardas",
+        "#Mata",
+        "#Aventura"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2257.8,
+      "fim": 2297.3,
+      "capa_segundos": 8.7,
+      "titulo": "Felipe oferece ajuda e acaba sendo provocado 😂",
+      "pergunta": "Felipe conseguiria carregar alguém?",
+      "legenda": "Felipe oferece ajuda e acaba sendo provocado. Felipe conseguiria carregar alguém?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Isabela",
+        "#Humor"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2297.3,
+      "fim": 2338.0,
+      "capa_segundos": 12.7,
+      "titulo": "A proximidade do vilarejo deixa Felipe preocupado com a despedida",
+      "pergunta": "Será que ele vai desistir de conquistar Isabela?",
+      "legenda": "A proximidade do vilarejo deixa Felipe preocupado com a despedida. Será que ele vai desistir de conquistar Isabela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Isabela",
+        "#Despedida"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2338.0,
+      "fim": 2376.0,
+      "capa_segundos": 25.8,
+      "titulo": "Manuela desabafa sobre a saudade e os planos de Regina 😢",
+      "pergunta": "Quando Manuela vai poder voltar para casa?",
+      "legenda": "Manuela desabafa sobre a saudade e os planos de Regina. Quando Manuela vai poder voltar para casa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Regina",
+        "#Saudade"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2376.0,
+      "fim": 2407.0,
+      "capa_segundos": 10.0,
+      "titulo": "Manuela pensa em ouvir escondida a conversa de Regina e Geraldo",
+      "pergunta": "Você arriscaria descobrir os planos?",
+      "legenda": "Manuela pensa em ouvir escondida a conversa de Regina e Geraldo. Você arriscaria descobrir os planos?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Regina",
+        "#Geraldo"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2407.0,
+      "fim": 2442.5,
+      "capa_segundos": 15.3,
+      "titulo": "Manuela cria coragem e chama Tum-Tum para ajudá-la 🐭",
+      "pergunta": "Será que os dois vão conseguir?",
+      "legenda": "Manuela cria coragem e chama Tum-Tum para ajudá-la. Será que os dois vão conseguir?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#TumTum",
+        "#Suspense"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2442.5,
+      "fim": 2478.2,
+      "capa_segundos": 6.0,
+      "titulo": "As crianças avistam os pais e correm para encontrá-los",
+      "pergunta": "Qual seria sua reação nesse reencontro?",
+      "legenda": "As crianças avistam os pais e correm para encontrá-los. Qual seria sua reação nesse reencontro?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Reencontro",
+        "#Familia"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2478.2,
+      "fim": 2531.1,
+      "capa_segundos": 15.8,
+      "titulo": "O reencontro das famílias é cheio de emoção ❤️",
+      "pergunta": "Qual abraço mais emocionou você?",
+      "legenda": "O reencontro das famílias é cheio de emoção. Qual abraço mais emocionou você?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Familia",
+        "#Reencontro",
+        "#Saudade"
+      ]
+    },
+    "cena_62": {
+      "inicio": 2531.1,
+      "fim": 2558.4,
+      "capa_segundos": 11.5,
+      "titulo": "Os guardas indicam a saída e recebem agradecimentos",
+      "pergunta": "O que seria deles sem a ajuda dos guardas?",
+      "legenda": "Os guardas indicam a saída e recebem agradecimentos. O que seria deles sem a ajuda dos guardas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Guardas",
+        "#Aventura",
+        "#Mata"
+      ]
+    },
+    "cena_63": {
+      "inicio": 2558.4,
+      "fim": 2590.2,
+      "capa_segundos": 9.0,
+      "titulo": "A despedida dos guardas vira uma discussão sobre roupas 😂",
+      "pergunta": "Vale a pena brigar por causa das camisas?",
+      "legenda": "A despedida dos guardas vira uma discussão sobre roupas. Vale a pena brigar por causa das camisas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Confusao",
+        "#Mata",
+        "#Humor"
+      ]
+    },
+    "cena_64": {
+      "inicio": 2590.2,
+      "fim": 2635.1,
+      "capa_segundos": 24.4,
+      "titulo": "As crianças explicam como acabaram se perdendo",
+      "pergunta": "Você acredita na explicação das crianças?",
+      "legenda": "As crianças explicam como acabaram se perdendo. Você acredita na explicação das crianças?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Familia",
+        "#Reencontro"
+      ]
+    },
+    "cena_65": {
+      "inicio": 2635.1,
+      "fim": 2665.9,
+      "capa_segundos": 20.5,
+      "titulo": "O pedido de castigo dá lugar a um abraço ❤️",
+      "pergunta": "Você também perdoaria as crianças?",
+      "legenda": "O pedido de castigo dá lugar a um abraço. Você também perdoaria as crianças?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Familia",
+        "#Abraco",
+        "#Perdao"
+      ]
+    },
+    "cena_66": {
+      "inicio": 2665.9,
+      "fim": 2718.4,
+      "capa_segundos": 26.9,
+      "titulo": "A família planeja comemorar a volta das crianças",
+      "pergunta": "Como você comemoraria esse reencontro?",
+      "legenda": "A família planeja comemorar a volta das crianças. Como você comemoraria esse reencontro?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Familia",
+        "#Vilarejo",
+        "#Sorvete"
+      ]
+    },
+    "cena_67": {
+      "inicio": 2718.4,
+      "fim": 2750.9,
+      "capa_segundos": 17.6,
+      "titulo": "Manuela tenta escutar a conversa secreta de Regina e Geraldo 👀",
+      "pergunta": "Será que ela vai descobrir algum plano?",
+      "legenda": "Manuela tenta escutar a conversa secreta de Regina e Geraldo. Será que ela vai descobrir algum plano?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Regina",
+        "#Geraldo"
+      ]
+    },
+    "cena_68": {
+      "inicio": 2750.9,
+      "fim": 2797.495,
+      "capa_segundos": 18.2,
+      "titulo": "Tum-Tum distrai Regina para salvar Manuela",
+      "pergunta": "Será que Regina vai descobrir quem estava ouvindo?",
+      "legenda": "Tum-Tum distrai Regina para salvar Manuela. Será que Regina vai descobrir quem estava ouvindo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#TumTum",
+        "#Manuela",
+        "#Regina"
+      ]
+    }
+  }
+}
