@@ -1,0 +1,931 @@
+{
+  "capitulo": 115,
+  "execucao": "47504427029",
+  "duracao": 2669.6,
+  "cenas": {
+    "cena_01": {
+      "inicio": 0,
+      "fim": 53.0,
+      "capa_segundos": 3,
+      "titulo": "Trecho inicial do capítulo 115 – parte 1",
+      "pergunta": "O que vem a seguir?",
+      "legenda": "Trecho inicial preservado; não há falas reconhecidas para identificar o acontecimento.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Abertura",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_02": {
+      "inicio": 53.0,
+      "fim": 106.0,
+      "capa_segundos": 3,
+      "titulo": "Trecho inicial do capítulo 115 – parte 2 😳",
+      "pergunta": "Qual será o próximo acontecimento?",
+      "legenda": "Trecho inicial preservado; não há falas reconhecidas para identificar o acontecimento.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Abertura",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_03": {
+      "inicio": 106.0,
+      "fim": 159.0,
+      "capa_segundos": 3,
+      "titulo": "Trecho inicial do capítulo 115 – parte 3",
+      "pergunta": "O que acontece depois?",
+      "legenda": "Trecho inicial preservado; não há falas reconhecidas para identificar o acontecimento.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Abertura",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_04": {
+      "inicio": 159.0,
+      "fim": 211.57,
+      "capa_segundos": 3,
+      "titulo": "Trecho inicial do capítulo 115 – parte 4 😂",
+      "pergunta": "Vamos acompanhar o que acontece?",
+      "legenda": "Trecho inicial preservado; não há falas reconhecidas para identificar o acontecimento.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Abertura",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_05": {
+      "inicio": 211.57,
+      "fim": 247.1,
+      "capa_segundos": 12.71,
+      "titulo": "O plano de separação acaba em um baita susto",
+      "pergunta": "O que tem dentro da barraca?",
+      "legenda": "O grupo combina o caminho e é surpreendido por um grito.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Barraca",
+        "#Susto",
+        "#Aventura"
+      ]
+    },
+    "cena_06": {
+      "inicio": 247.1,
+      "fim": 281.3,
+      "capa_segundos": 9.93,
+      "titulo": "Frederico tenta mostrar que virou um homem de Deus 😱",
+      "pergunta": "Será que Lurdinha vai acreditar?",
+      "legenda": "Frederico tenta impressionar com um versículo.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Frederico",
+        "#Lurdinha",
+        "#Biblia"
+      ]
+    },
+    "cena_07": {
+      "inicio": 281.3,
+      "fim": 328.5,
+      "capa_segundos": 16.27,
+      "titulo": "Frederico inventa um versículo e recebe uma bronca",
+      "pergunta": "Será que ele aprende a lição?",
+      "legenda": "A tentativa de mudar as palavras da Bíblia não agrada.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Frederico",
+        "#Lurdinha",
+        "#Confusao"
+      ]
+    },
+    "cena_08": {
+      "inicio": 328.5,
+      "fim": 388.5,
+      "capa_segundos": 35.59,
+      "titulo": "Uma cobra aparece e complica a viagem das crianças 👀",
+      "pergunta": "Você abandonaria a barraca?",
+      "legenda": "O grupo decide seguir viagem sem a barraca.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Cobra",
+        "#Criancas",
+        "#Aventura"
+      ]
+    },
+    "cena_09": {
+      "inicio": 388.5,
+      "fim": 410.44,
+      "capa_segundos": 8.47,
+      "titulo": "Safira atende o celular de Otávio e Rebeca liga",
+      "pergunta": "Por que Safira atendeu?",
+      "legenda": "Uma ligação de Rebeca causa desconforto.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Otavio",
+        "#Rebeca"
+      ]
+    },
+    "cena_10": {
+      "inicio": 410.44,
+      "fim": 440.38,
+      "capa_segundos": 10.73,
+      "titulo": "Rebeca avisa Otávio que vai ficar mais dias fora 😢",
+      "pergunta": "Como ele vai reagir?",
+      "legenda": "Rebeca explica que está ajudando na confecção.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Rebeca",
+        "#Otavio",
+        "#Confeccao"
+      ]
+    },
+    "cena_11": {
+      "inicio": 440.38,
+      "fim": 485.68,
+      "capa_segundos": 17.03,
+      "titulo": "A caminhada deixa todo mundo exausto e provoca confusão",
+      "pergunta": "Quem aguenta mais essa caminhada?",
+      "legenda": "O cansaço rende uma troca de provocações.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Caminhada",
+        "#Confusao",
+        "#Aventura"
+      ]
+    },
+    "cena_12": {
+      "inicio": 485.68,
+      "fim": 512.1,
+      "capa_segundos": 9.81,
+      "titulo": "Uma barraca chama a atenção dos perseguidores 😬",
+      "pergunta": "Será que as crianças estão por perto?",
+      "legenda": "Eles pensam em observar e registrar provas.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Barraca",
+        "#Criancas",
+        "#Misterio"
+      ]
+    },
+    "cena_13": {
+      "inicio": 512.1,
+      "fim": 552.0,
+      "capa_segundos": 7.13,
+      "titulo": "A câmera esquecida provoca uma nova discussão",
+      "pergunta": "O celular vai resolver o problema?",
+      "legenda": "Uma ideia improvisada surge depois da bronca.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Camera",
+        "#Confusao",
+        "#Celular"
+      ]
+    },
+    "cena_14": {
+      "inicio": 552.0,
+      "fim": 602.0,
+      "capa_segundos": 3,
+      "titulo": "Capítulo 115: sequência 14 🤔",
+      "pergunta": "O que acontece nessa parte?",
+      "legenda": "Trecho preservado sem falas reconhecidas suficientes para descrever a ação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Busca",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_15": {
+      "inicio": 602.0,
+      "fim": 626.17,
+      "capa_segundos": 3,
+      "titulo": "Capítulo 115: sequência 15",
+      "pergunta": "O que vem depois?",
+      "legenda": "Trecho preservado sem falas reconhecidas suficientes para descrever a ação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Busca",
+        "#Misterio",
+        "#Capitulo115"
+      ]
+    },
+    "cena_16": {
+      "inicio": 626.17,
+      "fim": 672.48,
+      "capa_segundos": 11.16,
+      "titulo": "André inventa uma identidade para falar com Ofélio 😮",
+      "pergunta": "Será que Ofélio entende o recado?",
+      "legenda": "André tenta conseguir acesso sem levantar suspeitas.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Andre",
+        "#Ofelio",
+        "#Segredo"
+      ]
+    },
+    "cena_17": {
+      "inicio": 672.48,
+      "fim": 700.7,
+      "capa_segundos": 12.45,
+      "titulo": "Ofélio não reconhece o suposto mecânico",
+      "pergunta": "Ele vai descobrir quem está no portão?",
+      "legenda": "A troca de recados não funciona como esperado.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Ofelio",
+        "#Andre",
+        "#Confusao"
+      ]
+    },
+    "cena_18": {
+      "inicio": 700.7,
+      "fim": 747.48,
+      "capa_segundos": 16.77,
+      "titulo": "Eles planejam surpreender as crianças dentro da barraca 😳",
+      "pergunta": "Será que vão encontrar alguém?",
+      "legenda": "A dupla decide investigar a barraca.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Barraca",
+        "#Busca",
+        "#Suspense"
+      ]
+    },
+    "cena_19": {
+      "inicio": 747.48,
+      "fim": 790.0,
+      "capa_segundos": 4.11,
+      "titulo": "A barraca está vazia e a busca continua",
+      "pergunta": "Onde estarão as crianças?",
+      "legenda": "A ausência das crianças deixa a busca em aberto.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Barraca",
+        "#Criancas",
+        "#Misterio"
+      ]
+    },
+    "cena_20": {
+      "inicio": 790.0,
+      "fim": 828.44,
+      "capa_segundos": 3,
+      "titulo": "Um encontro inesperado muda o rumo da conversa 😂",
+      "pergunta": "Quem está procurando Ofélio?",
+      "legenda": "A sequência chega ao encontro de André com Ofélio.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Andre",
+        "#Ofelio",
+        "#Encontro"
+      ]
+    },
+    "cena_21": {
+      "inicio": 828.44,
+      "fim": 868.99,
+      "capa_segundos": 14.19,
+      "titulo": "André revela a Ofélio uma notícia importante sobre Isabela",
+      "pergunta": "Será que Manuela vai receber o aviso?",
+      "legenda": "André explica seu disfarce e transmite a novidade.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Andre",
+        "#Ofelio",
+        "#Isabela"
+      ]
+    },
+    "cena_22": {
+      "inicio": 868.99,
+      "fim": 920.57,
+      "capa_segundos": 21.96,
+      "titulo": "A visita inesperada de André movimenta a casa 😱",
+      "pergunta": "Como as meninas vão reagir?",
+      "legenda": "André chega para fazer companhia às meninas.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Andre",
+        "#Isabela",
+        "#Visita"
+      ]
+    },
+    "cena_23": {
+      "inicio": 920.57,
+      "fim": 976.82,
+      "capa_segundos": 43.5,
+      "titulo": "O rio vira um grande obstáculo na viagem",
+      "pergunta": "Como eles vão atravessar?",
+      "legenda": "O grupo discute uma maneira de passar para o outro lado.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Rio",
+        "#Criancas",
+        "#Aventura"
+      ]
+    },
+    "cena_24": {
+      "inicio": 976.82,
+      "fim": 1031.12,
+      "capa_segundos": 16.19,
+      "titulo": "As crianças desistem da corda e procuram outro caminho 👀",
+      "pergunta": "Será que encontram uma ponte?",
+      "legenda": "O medo e a falta de ajuda mudam o plano.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Rio",
+        "#Criancas",
+        "#Caminhada"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1031.12,
+      "fim": 1088,
+      "capa_segundos": 39.97,
+      "titulo": "Frederico tenta decorar a Bíblia para conquistar Lurdinha",
+      "pergunta": "Será que ele vai desistir?",
+      "legenda": "A tentativa de impressionar Lurdinha vira motivo de piada.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Frederico",
+        "#Lurdinha",
+        "#Humor"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1088,
+      "fim": 1125.28,
+      "capa_segundos": 29.97,
+      "titulo": "A decisão de Otávio deixa Safira preocupada com o prejuízo 😢",
+      "pergunta": "Como ela vai resolver o problema?",
+      "legenda": "Safira enfrenta as consequências da decisão sobre a confecção.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Otavio",
+        "#Confeccao"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1125.28,
+      "fim": 1164.89,
+      "capa_segundos": 10.45,
+      "titulo": "Uma nova proposta pode salvar o investimento de Safira",
+      "pergunta": "Será que a parceria vai funcionar?",
+      "legenda": "Uma possível solução para a confecção entra em discussão.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Berta",
+        "#Parceria"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1164.89,
+      "fim": 1204.99,
+      "capa_segundos": 6.95,
+      "titulo": "Felipe coloca um plano com biscoitos em prática 😬",
+      "pergunta": "Você acreditaria nessa história?",
+      "legenda": "Uma história improvisada ajuda a oferecer os biscoitos.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Biscoitos",
+        "#Plano"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1204.99,
+      "fim": 1242.42,
+      "capa_segundos": 20.56,
+      "titulo": "Os biscoitos são oferecidos com uma condição curiosa",
+      "pergunta": "Por que precisam fechar os olhos?",
+      "legenda": "A degustação faz parte de um plano inesperado.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Biscoitos",
+        "#Plano",
+        "#Confusao"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1242.42,
+      "fim": 1287.88,
+      "capa_segundos": 23.68,
+      "titulo": "Priscila insiste para André dar notas às meninas da banda 🤔",
+      "pergunta": "Ele deveria aceitar a brincadeira?",
+      "legenda": "André é pressionado a avaliar as meninas.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Andre",
+        "#Banda"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1287.88,
+      "fim": 1332.28,
+      "capa_segundos": 14.25,
+      "titulo": "André muda a nota de Priscila e ela não gosta nada",
+      "pergunta": "Você concorda com a resposta dele?",
+      "legenda": "A brincadeira termina em provocações entre os dois.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Andre",
+        "#Confusao"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1332.28,
+      "fim": 1366.0,
+      "capa_segundos": 3,
+      "titulo": "Capítulo 115: sequência 32 😮",
+      "pergunta": "O que vem a seguir?",
+      "legenda": "Trecho preservado sem falas reconhecidas suficientes para descrever a ação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Novela",
+        "#Capitulo115",
+        "#Sequencia"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1366.0,
+      "fim": 1399.55,
+      "capa_segundos": 3,
+      "titulo": "Capítulo 115: sequência 33",
+      "pergunta": "Qual será a próxima dificuldade?",
+      "legenda": "Trecho preservado sem falas reconhecidas suficientes para descrever a ação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Busca",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1399.55,
+      "fim": 1441.66,
+      "capa_segundos": 30.96,
+      "titulo": "Sem sinal e sem bateria, o grupo enfrenta outro problema 😳",
+      "pergunta": "Como vão se comunicar agora?",
+      "legenda": "O problema com o celular rende provocações e truques.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Celular",
+        "#Busca",
+        "#Humor"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1441.66,
+      "fim": 1478.66,
+      "capa_segundos": 27.81,
+      "titulo": "Novas dificuldades surgem durante a busca",
+      "pergunta": "O que aconteceu com os outros?",
+      "legenda": "A conversa menciona Vargas e Navarro, mas parte do áudio não foi reconhecida.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Vargas",
+        "#Navarro",
+        "#Busca"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1478.66,
+      "fim": 1516.56,
+      "capa_segundos": 9.67,
+      "titulo": "A divisão do lanche termina em uma conversa estranha 😂",
+      "pergunta": "O que eles perceberam?",
+      "legenda": "A conversa sobre a comida muda de rumo.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Lanche",
+        "#Aventura",
+        "#Criancas"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1516.56,
+      "fim": 1554.41,
+      "capa_segundos": 7.49,
+      "titulo": "Uma descoberta muda o clima do grupo",
+      "pergunta": "O que eles acabaram de perceber?",
+      "legenda": "O grupo reage a algo durante a pausa para comer.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Aventura",
+        "#Suspense",
+        "#Criancas"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1554.41,
+      "fim": 1606.7,
+      "capa_segundos": 3,
+      "titulo": "A pressa toma conta da sequência 😱",
+      "pergunta": "O que está acontecendo?",
+      "legenda": "As falas reconhecidas registram pedidos repetidos para seguir.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Aventura",
+        "#Novela",
+        "#Suspense"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1606.7,
+      "fim": 1651.56,
+      "capa_segundos": 15.32,
+      "titulo": "Uma amiga tenta tranquilizar a outra sobre a confecção",
+      "pergunta": "Será que tudo vai ficar bem?",
+      "legenda": "A conversa demonstra apoio e preocupação.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Amizade",
+        "#Confeccao",
+        "#Novela"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1651.56,
+      "fim": 1706.0,
+      "capa_segundos": 13.15,
+      "titulo": "Um agradecimento vira motivo de discussão 👀",
+      "pergunta": "Por que é tão difícil agradecer?",
+      "legenda": "Uma conversa sobre o bolo rende uma cobrança.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Bolo",
+        "#Fiorina",
+        "#Confusao"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1706.0,
+      "fim": 1743.42,
+      "capa_segundos": 13.94,
+      "titulo": "A reunião do vilarejo começa com um assunto sério",
+      "pergunta": "Que medidas serão tomadas?",
+      "legenda": "Os moradores se reúnem para discutir a situação das crianças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#Reuniao",
+        "#Criancas"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1743.42,
+      "fim": 1770.55,
+      "capa_segundos": 12.4,
+      "titulo": "Os desaparecimentos exigem uma resposta dos moradores 😢",
+      "pergunta": "O que eles vão decidir?",
+      "legenda": "A reunião pede medidas práticas para proteger as crianças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#Criancas",
+        "#Reuniao"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1770.55,
+      "fim": 1807.68,
+      "capa_segundos": 19.78,
+      "titulo": "Priscila exige mudanças e quer mais destaque na banda",
+      "pergunta": "Você concorda com ela?",
+      "legenda": "Priscila defende mudanças antes do próximo show.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Banda",
+        "#Isabela"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1807.68,
+      "fim": 1832.6,
+      "capa_segundos": 17.23,
+      "titulo": "Uma ida à cozinha cria uma oportunidade para Priscila 😬",
+      "pergunta": "O que ela quer perguntar a André?",
+      "legenda": "As visitas conversam sobre buscar comida.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Andre",
+        "#Isabela"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1832.6,
+      "fim": 1867.45,
+      "capa_segundos": 9.85,
+      "titulo": "Priscila quer descobrir o que Joaquim procura numa menina",
+      "pergunta": "André vai contar o segredo?",
+      "legenda": "As perguntas sobre Joaquim provocam uma resposta irônica.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Andre",
+        "#Joaquim"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1867.45,
+      "fim": 1898.05,
+      "capa_segundos": 15.85,
+      "titulo": "Berta culpa a falta de cuidado das famílias na reunião 🤔",
+      "pergunta": "Você concorda com Berta?",
+      "legenda": "A fala de Berta cria tensão entre os moradores.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Berta",
+        "#Vilarejo",
+        "#Reuniao"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1898.05,
+      "fim": 1935.67,
+      "capa_segundos": 15.73,
+      "titulo": "Fiorina se revolta com a acusação diante de todos",
+      "pergunta": "Berta foi injusta com ela?",
+      "legenda": "Fiorina reage ao comentário sobre as mães.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Berta",
+        "#Discussao"
+      ]
+    },
+    "cena_48": {
+      "inicio": 1935.67,
+      "fim": 1986.56,
+      "capa_segundos": 12.97,
+      "titulo": "Rebeca abre o coração e defende as mães 😮",
+      "pergunta": "Você concorda com essa defesa?",
+      "legenda": "Rebeca fala sobre a culpa e a liberdade das crianças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Rebeca",
+        "#Maes",
+        "#Emocao"
+      ]
+    },
+    "cena_49": {
+      "inicio": 1986.56,
+      "fim": 2027.49,
+      "capa_segundos": 4.41,
+      "titulo": "Rebeca confronta Berta e pede união no vilarejo",
+      "pergunta": "Os moradores vão se unir?",
+      "legenda": "A defesa das famílias termina com um apelo por mudanças.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Rebeca",
+        "#Berta",
+        "#Vilarejo"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2027.49,
+      "fim": 2065.16,
+      "capa_segundos": 18.17,
+      "titulo": "A história segue após o apelo de união 😳",
+      "pergunta": "O que acontece a seguir?",
+      "legenda": "Transição entre a reunião e a próxima conversa.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#Novela",
+        "#Capitulo115"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2065.16,
+      "fim": 2086.45,
+      "capa_segundos": 2.95,
+      "titulo": "Priscila elogia Regina e provoca Isabela",
+      "pergunta": "Qual será a reação?",
+      "legenda": "Priscila comenta o bom gosto de Regina e compara mãe e filha.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Regina",
+        "#Isabela"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2086.45,
+      "fim": 2131.41,
+      "capa_segundos": 19.09,
+      "titulo": "Um acidente com o suco deixa Priscila furiosa 😂",
+      "pergunta": "Quem vai resolver essa confusão?",
+      "legenda": "Priscila exige ajuda depois de sujar a roupa.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Sandro",
+        "#Confusao"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2131.41,
+      "fim": 2151.43,
+      "capa_segundos": 2.37,
+      "titulo": "Uma oportunidade de conversar longe dos outros",
+      "pergunta": "Será que conseguem conversar em paz?",
+      "legenda": "O grupo tenta encontrar um lugar para conversar.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Conversa",
+        "#Segredo",
+        "#Novela"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2151.43,
+      "fim": 2193.0,
+      "capa_segundos": 19.41,
+      "titulo": "Priscila exige que Laura resolva o problema da roupa 😱",
+      "pergunta": "Laura vai conseguir limpar a mancha?",
+      "legenda": "O acidente com o suco rende novas ordens e reclamações.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Laura",
+        "#Sandro"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2193.0,
+      "fim": 2233.17,
+      "capa_segundos": 19.34,
+      "titulo": "Safira chega e descobre que a filha saiu de casa",
+      "pergunta": "Como ela vai reagir?",
+      "legenda": "A família tenta explicar a autorização dada a Priscila.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila",
+        "#Familia"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2233.17,
+      "fim": 2280.96,
+      "capa_segundos": 16.43,
+      "titulo": "Safira fica indignada com a decisão das avós 👀",
+      "pergunta": "As avós fizeram errado?",
+      "legenda": "A notícia de que Priscila dormiu fora provoca uma discussão.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila",
+        "#Discussao"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2280.96,
+      "fim": 2307.88,
+      "capa_segundos": 17.55,
+      "titulo": "Fiorina recebe palavras de apoio",
+      "pergunta": "Como superar essa preocupação?",
+      "legenda": "Uma conversa oferece apoio diante dos desaparecimentos.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Apoio",
+        "#Criancas"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2307.88,
+      "fim": 2339.69,
+      "capa_segundos": 3.83,
+      "titulo": "Uma conversa sobre segurança revela uma atitude egoísta 😢",
+      "pergunta": "O que você faria no lugar dela?",
+      "legenda": "A preocupação com os sequestros provoca uma resposta inesperada.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Sabrina",
+        "#Seguranca",
+        "#Novela"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2339.69,
+      "fim": 2366.63,
+      "capa_segundos": 11.88,
+      "titulo": "Chega uma notícia de Joaquim sobre a viagem",
+      "pergunta": "Será que o plano continua dando certo?",
+      "legenda": "A mensagem confirma que o grupo segue para o vilarejo.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Viagem",
+        "#Segredo"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2366.63,
+      "fim": 2400.77,
+      "capa_segundos": 12.35,
+      "titulo": "Uma foto e um segredo movimentam a conversa 😬",
+      "pergunta": "O que será feito com essa foto?",
+      "legenda": "A conversa envolve o grupo e uma foto.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Foto",
+        "#Segredo",
+        "#Novela"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2400.77,
+      "fim": 2446.07,
+      "capa_segundos": 19.54,
+      "titulo": "Felipe exagera nos lanches e recebe uma bronca",
+      "pergunta": "Felipe vai cumprir a promessa?",
+      "legenda": "O grupo reclama da comida e do lixo jogado no chão.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Felipe",
+        "#Criancas",
+        "#Confusao"
+      ]
+    },
+    "cena_62": {
+      "inicio": 2446.07,
+      "fim": 2502.66,
+      "capa_segundos": 20.35,
+      "titulo": "Uma mensagem para Joaquim tenta provocar ciúmes 🤔",
+      "pergunta": "Será que Joaquim vai acreditar?",
+      "legenda": "Uma foto e comentários sobre André e Isabela entram na mensagem.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Andre",
+        "#Isabela"
+      ]
+    },
+    "cena_63": {
+      "inicio": 2502.66,
+      "fim": 2542.62,
+      "capa_segundos": 18.67,
+      "titulo": "O grupo decide descansar durante a caminhada",
+      "pergunta": "O que pode acontecer nessa pausa?",
+      "legenda": "As crianças fazem uma parada no caminho.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Criancas",
+        "#Caminhada",
+        "#Aventura"
+      ]
+    },
+    "cena_64": {
+      "inicio": 2542.62,
+      "fim": 2571.38,
+      "capa_segundos": 14.72,
+      "titulo": "A busca leva a um encontro inesperado 😮",
+      "pergunta": "Será que eles vão descobrir uma pista?",
+      "legenda": "A conversa sobre crianças e barcos surpreende os perseguidores.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Busca",
+        "#Barcos",
+        "#Suspense"
+      ]
+    },
+    "cena_65": {
+      "inicio": 2571.38,
+      "fim": 2610.0,
+      "capa_segundos": 9.33,
+      "titulo": "Uma pista e um pedalinho ajudam na perseguição",
+      "pergunta": "Será que vão alcançar as crianças?",
+      "legenda": "Os perseguidores descobrem uma informação e conseguem transporte.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Pedalinho",
+        "#Busca",
+        "#Criancas"
+      ]
+    },
+    "cena_66": {
+      "inicio": 2610.0,
+      "fim": 2669.6,
+      "capa_segundos": 33.68,
+      "titulo": "Dinho se assusta com o rio e a busca ganha uma nova pista 😳",
+      "pergunta": "O que será que vão encontrar na trilha?",
+      "legenda": "O grupo discute o perigo do rio e observa uma possível trilha.",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#Dinho",
+        "#Rio",
+        "#Misterio"
+      ]
+    }
+  }
+}
