@@ -1,0 +1,55 @@
+name: 3 - Preparar cortes inteligentes
+on:
+  workflow_dispatch:
+    inputs:
+      capitulo:
+        description: Número do capítulo (exemplo 114)
+        required: true
+        type: string
+      link:
+        description: Link do Telegram com o vídeo autorizado
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: preparar-inteligente-${{ inputs.capitulo }}
+  cancel-in-progress: false
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Baixar, transcrever falas e palavras e converter o vídeo
+        env:
+          CAPITULO: ${{ inputs.capitulo }}
+          LINK: ${{ inputs.link }}
+          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
+          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
+          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
+        run: python -u pipeline_inteligente.py preparar --capitulo "$CAPITULO" --link "$LINK"
+      - name: Disponibilizar transcrição para análise narrativa
+        uses: actions/upload-artifact@v4
+        with:
+          name: transcricao-inteligente-capitulo-${{ inputs.capitulo }}
+          path: saida/capitulo_${{ inputs.capitulo }}_inteligente/revisao/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Guardar vídeo convertido e manifesto desta execução
+        uses: actions/upload-artifact@v4
+        with:
+          name: preparacao-inteligente-capitulo-${{ inputs.capitulo }}
+          path: trabalho/capitulo_${{ inputs.capitulo }}_inteligente/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 14
+      - name: Instruções
+        run: |
+          printf '## Preparação inteligente concluída\nExecução: **%s**\n\nBaixe o artefato de transcrição e envie transcricao.json e textos_modelo.json ao ChatGPT. Guarde o número desta execução para o workflow 04.\n' "$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"

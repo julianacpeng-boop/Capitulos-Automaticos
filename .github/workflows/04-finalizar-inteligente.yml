@@ -1,0 +1,118 @@
+name: 4 - Finalizar cortes inteligentes e enviar ao Drive
+on:
+  workflow_dispatch:
+    inputs:
+      capitulo:
+        description: Número do capítulo
+        required: true
+        type: string
+      execucao_preparacao:
+        description: Número da execução do workflow 03
+        required: true
+        type: string
+      cenas:
+        description: todas ou intervalo (exemplo 1-5 para teste)
+        default: todas
+        required: true
+        type: string
+      enviar_drive:
+        description: Enviar os vídeos progressivamente ao Drive
+        default: true
+        type: boolean
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: finalizar-inteligente-${{ inputs.capitulo }}
+  cancel-in-progress: false
+jobs:
+  finalizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      CAPITULO: ${{ inputs.capitulo }}
+      EXECUCAO: ${{ inputs.execucao_preparacao }}
+      CENAS: ${{ inputs.cenas }}
+      ENVIAR: ${{ inputs.enviar_drive }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Validar entradas e arquivo de textos
+        env:
+          DRIVE_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, re, json
+          from pathlib import Path
+          for name in ('CAPITULO', 'EXECUCAO'):
+              if not re.fullmatch(r'[1-9]\d*', os.environ[name]):
+                  raise ValueError('Informe capítulo e execução como números positivos.')
+          if not Path('assets/fundo.jpg').is_file():
+              raise ValueError('Falta assets/fundo.jpg.')
+          p = Path('textos') / f"capitulo_{os.environ['CAPITULO']}_inteligente.json"
+          if not p.is_file():
+              raise ValueError(f'Envie o JSON definitivo para {p} antes de executar.')
+          data = json.loads(p.read_text(encoding='utf-8-sig'))
+          if data.get('capitulo') != int(os.environ['CAPITULO']) or str(data.get('execucao')) != os.environ['EXECUCAO']:
+              raise ValueError('JSON não corresponde ao capítulo e à execução informados.')
+          if os.environ['ENVIAR'] == 'true':
+              token = json.loads(os.environ.get('DRIVE_TOKEN', ''))
+              if not isinstance(token, dict) or not token.get('refresh_token'):
+                  raise ValueError('Configure RCLONE_DRIVE_TOKEN com refresh_token.')
+          PY
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core rclone
+          pip install -r requirements.txt
+      - name: Adaptar o fundo para 1080 × 1920
+        run: |
+          ffmpeg -hide_banner -loglevel error -y -i assets/fundo.jpg -vf 'scale=1080:1920,setsar=1' -frames:v 1 -q:v 2 "$RUNNER_TEMP/fundo.jpg"
+          cp "$RUNNER_TEMP/fundo.jpg" assets/fundo.jpg
+      - uses: actions/download-artifact@v5
+        with:
+          name: preparacao-inteligente-capitulo-${{ inputs.capitulo }}
+          path: trabalho/capitulo_${{ inputs.capitulo }}_inteligente/
+          run-id: ${{ inputs.execucao_preparacao }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validar cobertura, tempos, capas e hashtags antes da renderização
+        run: python pipeline_inteligente.py validar --capitulo "$CAPITULO" --execucao "$EXECUCAO" --cenas "$CENAS"
+      - name: Conferir acesso ao Drive
+        if: ${{ inputs.enviar_drive }}
+        env:
+          RCLONE_CONFIG_DESTINO_TYPE: drive
+          RCLONE_CONFIG_DESTINO_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DESTINO_ROOT_FOLDER_ID: 1IeWfSGxVOgY4nwLQwGxzPZMqRCO81i8B
+        run: |
+          rclone lsf destino: --max-depth 1 > /dev/null
+      - name: Renderizar e enviar MP4 e TXT progressivamente
+        env:
+          RCLONE_CONFIG_DESTINO_TYPE: drive
+          RCLONE_CONFIG_DESTINO_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DESTINO_ROOT_FOLDER_ID: 1IeWfSGxVOgY4nwLQwGxzPZMqRCO81i8B
+        run: |
+          args=(finalizar --capitulo "$CAPITULO" --execucao "$EXECUCAO" --cenas "$CENAS")
+          if [[ "$ENVIAR" == true ]]; then args+=(--enviar-drive); fi
+          python -u pipeline_inteligente.py "${args[@]}"
+      - name: Guardar vídeos e legendas do teste
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-inteligentes-capitulo-${{ inputs.capitulo }}
+          path: saida/capitulo_${{ inputs.capitulo }}_inteligente/
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 14
+      - name: Conferir envio final ao Drive
+        if: ${{ inputs.enviar_drive }}
+        env:
+          RCLONE_CONFIG_DESTINO_TYPE: drive
+          RCLONE_CONFIG_DESTINO_TOKEN: ${{ secrets.RCLONE_DRIVE_TOKEN }}
+          RCLONE_CONFIG_DESTINO_ROOT_FOLDER_ID: 1IeWfSGxVOgY4nwLQwGxzPZMqRCO81i8B
+        run: |
+          pasta="saida/capitulo_${CAPITULO}_inteligente"
+          rclone check "$pasta" "destino:$pasta" --include '*.mp4' --include '*.txt' --one-way
+          printf 'Arquivos conferidos em %s.\n' "$pasta" >> "$GITHUB_STEP_SUMMARY"
