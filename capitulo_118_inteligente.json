@@ -1,0 +1,1014 @@
+{
+  "capitulo": 118,
+  "execucao": "47632047699",
+  "duracao": 2622.357,
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 193.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 281.0,
+      "fim": 304.2,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 402.4,
+      "fim": 402.9,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 432.5,
+      "fim": 434.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 523.0,
+      "fim": 524.5,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 567.0,
+      "fim": 648.6,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 676.2,
+      "fim": 694.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 726.0,
+      "fim": 728.1,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 771.0,
+      "fim": 773.0,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 835.0,
+      "fim": 837.3,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 887.0,
+      "fim": 908.0,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 930.8,
+      "fim": 931.2,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1037.0,
+      "fim": 1045.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1118.0,
+      "fim": 1133.2,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1231.0,
+      "fim": 1236.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1317.5,
+      "fim": 1323.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1369.0,
+      "fim": 1379.6,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1408.0,
+      "fim": 1421.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1452.0,
+      "fim": 1460.6,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1499.3,
+      "fim": 1499.9,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1620.0,
+      "fim": 1640.0,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1706.2,
+      "fim": 1722.2,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1799.5,
+      "fim": 1811.9,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1837.6,
+      "fim": 1846.0,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1867.5,
+      "fim": 1878.1,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1948.5,
+      "fim": 1950.0,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 1970.0,
+      "fim": 1970.5,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2070.0,
+      "fim": 2083.2,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2163.0,
+      "fim": 2170.3,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2208.5,
+      "fim": 2215.5,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2356.0,
+      "fim": 2356.9,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2519.2,
+      "fim": 2525.4,
+      "motivo": "Transição ou intervalo com pouca ou nenhuma fala reconhecida."
+    },
+    {
+      "inicio": 2617.5,
+      "fim": 2622.357,
+      "motivo": "Encerramento sem fala reconhecida."
+    }
+  ],
+  "cenas": {
+    "cena_01": {
+      "inicio": 193.4,
+      "fim": 237.1,
+      "capa_segundos": 7.84,
+      "titulo": "Priscila teme que a mãe desapareça de vez",
+      "pergunta": "A avó vai conseguir ajudar?",
+      "legenda": "Priscila pede ajuda para que a mãe e o avô façam as pazes.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Safira",
+        "#Familia"
+      ]
+    },
+    "cena_02": {
+      "inicio": 237.1,
+      "fim": 281.0,
+      "capa_segundos": 25.01,
+      "titulo": "Safira ignora a ligação e magoa a família 😱",
+      "pergunta": "Será que ela vai mudar de ideia?",
+      "legenda": "A tentativa de contato com Safira termina em decepção.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_03": {
+      "inicio": 304.2,
+      "fim": 353.2,
+      "capa_segundos": 30.12,
+      "titulo": "Dóris faz um pedido que surpreende Rebeca",
+      "pergunta": "Eles vão aceitar ficar?",
+      "legenda": "Dóris pede que Rebeca e Otávio permaneçam no vilarejo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Doris",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_04": {
+      "inicio": 353.2,
+      "fim": 402.4,
+      "capa_segundos": 20.98,
+      "titulo": "Rebeca decide ficar e Dóris comemora 👀",
+      "pergunta": "Otávio também vai ficar?",
+      "legenda": "Dóris fica feliz com a decisão de Rebeca e convida Otávio para o ensaio.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Doris"
+      ]
+    },
+    "cena_05": {
+      "inicio": 402.9,
+      "fim": 432.5,
+      "capa_segundos": 14.66,
+      "titulo": "Uma desculpa para fugir do ensaio acaba desmascarada",
+      "pergunta": "Você acreditaria nessa desculpa?",
+      "legenda": "Uma voz fingida provoca uma reação inesperada antes do ensaio.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Ensaio",
+        "#Humor",
+        "#Confusao"
+      ]
+    },
+    "cena_06": {
+      "inicio": 434.4,
+      "fim": 474.4,
+      "capa_segundos": 30.21,
+      "titulo": "Dóris defende sua importância no espetáculo 😬",
+      "pergunta": "Quem vai roubar a cena?",
+      "legenda": "A menina insiste que sua personagem é muito importante.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Doris"
+      ]
+    },
+    "cena_07": {
+      "inicio": 474.4,
+      "fim": 523.0,
+      "capa_segundos": 24.87,
+      "titulo": "O figurino do teatro provoca uma decepção",
+      "pergunta": "Você concorda com a decisão?",
+      "legenda": "Flávia explica por que as roupas da peça devem ser preservadas.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Flavia",
+        "#Teatro",
+        "#Doris"
+      ]
+    },
+    "cena_08": {
+      "inicio": 524.5,
+      "fim": 567.0,
+      "capa_segundos": 34.5,
+      "titulo": "Uma apresentação deixa todos curiosos 🥺",
+      "pergunta": "Quem está preparado para a peça?",
+      "legenda": "Dóris é incentivada a atuar sem figurino e as crianças ensaiam suas falas.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Teatro"
+      ]
+    },
+    "cena_09": {
+      "inicio": 648.6,
+      "fim": 676.2,
+      "capa_segundos": 3.13,
+      "titulo": "A comida vira motivo de disputa entre as crianças",
+      "pergunta": "Vai sobrar para todos?",
+      "legenda": "O grupo divide a comida e pede que ninguém fique sem sua parte.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Criancas",
+        "#Comida",
+        "#Confusao"
+      ]
+    },
+    "cena_10": {
+      "inicio": 694.4,
+      "fim": 726.0,
+      "capa_segundos": 8.9,
+      "titulo": "Isabela é acusada de frescura por recusar o peixe 😳",
+      "pergunta": "Você comeria o peixe?",
+      "legenda": "A recusa de Isabela provoca brincadeiras e críticas dos amigos.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_11": {
+      "inicio": 728.1,
+      "fim": 771.0,
+      "capa_segundos": 30.75,
+      "titulo": "Benedita perde a paciência com quem reclama da comida",
+      "pergunta": "Você acha que ela tem razão?",
+      "legenda": "Benedita defende o esforço para colocar comida na mesa.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Benedita",
+        "#Discussao",
+        "#Diogo"
+      ]
+    },
+    "cena_12": {
+      "inicio": 773.0,
+      "fim": 801.0,
+      "capa_segundos": 20.9,
+      "titulo": "Diogo aparece com chocolate e deixa a mãe desconfiada 😂",
+      "pergunta": "De onde veio o chocolate?",
+      "legenda": "Uma sobremesa inesperada levanta dúvidas sobre sua origem.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Diogo"
+      ]
+    },
+    "cena_13": {
+      "inicio": 801.0,
+      "fim": 835.0,
+      "capa_segundos": 21.03,
+      "titulo": "Você roubou isso? Benedita confronta Diogo",
+      "pergunta": "Ele está falando a verdade?",
+      "legenda": "Benedita pede que o filho jamais roube, mesmo diante das dificuldades.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Diogo",
+        "#Benedita",
+        "#Conselho"
+      ]
+    },
+    "cena_14": {
+      "inicio": 837.3,
+      "fim": 887.0,
+      "capa_segundos": 13.56,
+      "titulo": "Joaquim faz Isabela repensar a recusa da comida 🤯",
+      "pergunta": "Ele conseguiu convencê-la?",
+      "legenda": "Isabela relembra as dificuldades de outras pessoas e aceita experimentar o peixe.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Joaquim"
+      ]
+    },
+    "cena_15": {
+      "inicio": 908.0,
+      "fim": 930.8,
+      "capa_segundos": 7.49,
+      "titulo": "Tum-Tum reaparece e alivia o coração de Manuela",
+      "pergunta": "Será que ele está seguro?",
+      "legenda": "Manuela se alegra ao reencontrar seu ratinho, que conta como se perdeu.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#TumTum",
+        "#Manuela",
+        "#Reencontro"
+      ]
+    },
+    "cena_16": {
+      "inicio": 931.2,
+      "fim": 966.3,
+      "capa_segundos": 13.89,
+      "titulo": "Regina flagra Manuela escondendo o rato 😢",
+      "pergunta": "O que Regina vai fazer?",
+      "legenda": "Regina descobre que Tum-Tum pertence a Manuela e fica revoltada.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_17": {
+      "inicio": 966.3,
+      "fim": 987.8,
+      "capa_segundos": 4.76,
+      "titulo": "Regina ameaça Manuela para prender Tum-Tum",
+      "pergunta": "Será que ela vai conseguir protegê-lo?",
+      "legenda": "Sob pressão, Manuela precisa colocar o ratinho na caixa.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#TumTum",
+        "#Ameaca"
+      ]
+    },
+    "cena_18": {
+      "inicio": 987.8,
+      "fim": 1018.3,
+      "capa_segundos": 2.5,
+      "titulo": "Regina ameaça Tum-Tum para descobrir onde Isabela está 😱",
+      "pergunta": "Manuela vai revelar o segredo?",
+      "legenda": "Regina usa o ratinho para exigir informações sobre Isabela.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_19": {
+      "inicio": 1018.3,
+      "fim": 1037.0,
+      "capa_segundos": 9.09,
+      "titulo": "Regina admite que mentiu e Manuela entra em desespero",
+      "pergunta": "Tum-Tum vai escapar?",
+      "legenda": "Mesmo após receber a informação, Regina se recusa a devolver o ratinho.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Traicao"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1045.4,
+      "fim": 1088.7,
+      "capa_segundos": 31.6,
+      "titulo": "Safira explode com Geraldo e exige que ele fique longe de Priscila 👀",
+      "pergunta": "Você acha que Safira tem razão?",
+      "legenda": "Uma discussão sobre a filha expõe a tensão entre Safira e Geraldo.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1088.7,
+      "fim": 1118.0,
+      "capa_segundos": 2.28,
+      "titulo": "Priscila chega de surpresa e deixa Safira em pânico",
+      "pergunta": "Ela vai descobrir o segredo?",
+      "legenda": "Safira e Geraldo tentam evitar que Priscila os veja juntos.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Safira",
+        "#Geraldo"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1133.2,
+      "fim": 1183.9,
+      "capa_segundos": 24.46,
+      "titulo": "Um visitante misterioso vira assunto na confecção 😬",
+      "pergunta": "Quem será esse homem?",
+      "legenda": "A chegada de um homem à sala de Safira provoca fofocas e suspeitas.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1183.9,
+      "fim": 1231.0,
+      "capa_segundos": 31.01,
+      "titulo": "Será que Safira encontrou um novo amor?",
+      "pergunta": "Você acredita nessa suspeita?",
+      "legenda": "Os funcionários especulam sobre a vida amorosa de Safira.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Romance",
+        "#Fofoca"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1236.4,
+      "fim": 1259.6,
+      "capa_segundos": 13.14,
+      "titulo": "Priscila enfrenta Safira na porta do escritório 🥺",
+      "pergunta": "Quem vai ceder primeiro?",
+      "legenda": "Safira arrasta a conversa para longe do escritório e Priscila reage.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Priscila"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1259.6,
+      "fim": 1290.5,
+      "capa_segundos": 23.8,
+      "titulo": "Priscila implora para a mãe fazer as pazes com os avós",
+      "pergunta": "Safira vai ouvir a filha?",
+      "legenda": "Safira afirma que não pretende voltar para casa.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Priscila",
+        "#Familia"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1290.5,
+      "fim": 1317.5,
+      "capa_segundos": 11.52,
+      "titulo": "Safira manda Priscila calar a boca e a discussão explode 😳",
+      "pergunta": "Você concorda com Priscila?",
+      "legenda": "A tentativa de reconciliação termina em uma briga dolorosa.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Priscila"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1323.4,
+      "fim": 1369.0,
+      "capa_segundos": 14.97,
+      "titulo": "Regina manda Ofélio se livrar de Tum-Tum",
+      "pergunta": "Ofélio vai obedecer?",
+      "legenda": "Regina entrega a caixa ao funcionário e exige que ele afaste o rato.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Ofelio",
+        "#TumTum"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1379.6,
+      "fim": 1408.0,
+      "capa_segundos": 10.81,
+      "titulo": "Ofélio promete salvar Tum-Tum das garras de Regina 😂",
+      "pergunta": "Onde ele vai esconder o rato?",
+      "legenda": "Ofélio tranquiliza Tum-Tum e promete encontrar um lugar seguro.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Ofelio"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1421.4,
+      "fim": 1452.0,
+      "capa_segundos": 14.12,
+      "titulo": "Meire começa a investigar o paradeiro das crianças",
+      "pergunta": "Ela vai descobrir tudo?",
+      "legenda": "Meire pergunta sobre os sobrinhos de Flora e anuncia uma conversa séria.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Alicia",
+        "#Criancas"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1460.6,
+      "fim": 1499.3,
+      "capa_segundos": 25.2,
+      "titulo": "Felipe tenta caçar uma sobremesa e vira motivo de piada 🤯",
+      "pergunta": "Você já viu alguém caçar banana?",
+      "legenda": "As crianças se divertem com a maneira de Felipe descrever a busca por frutas.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Felipe"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1499.9,
+      "fim": 1540.5,
+      "capa_segundos": 22.96,
+      "titulo": "Bartolomeu atrapalha um encontro cheio de ciúmes",
+      "pergunta": "Quem vai sair dessa confusão?",
+      "legenda": "Uma aproximação é interrompida pela chegada de Bartolomeu.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Bartolomeu",
+        "#Beijoca",
+        "#Humor"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1540.5,
+      "fim": 1573.4,
+      "capa_segundos": 7.0,
+      "titulo": "Meire revela que encontrou as crianças na mata 😢",
+      "pergunta": "Alícia vai acreditar?",
+      "legenda": "Meire contradiz a história da viagem e deixa Alícia preocupada.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Meire"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1573.4,
+      "fim": 1620.0,
+      "capa_segundos": 19.02,
+      "titulo": "Meire insiste que as crianças fugiram e desafia Alícia",
+      "pergunta": "Ela vai investigar por conta própria?",
+      "legenda": "Meire afirma ter visto outras crianças junto ao grupo e desafia Alícia a conferir.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Criancas",
+        "#Alicia"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1640.0,
+      "fim": 1669.0,
+      "capa_segundos": 19.45,
+      "titulo": "André avisa Joaquim e o grupo improvisa uma mentira 😱",
+      "pergunta": "O plano vai funcionar?",
+      "legenda": "Um telefonema alerta as crianças de que Meire contou tudo.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Andre"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1669.0,
+      "fim": 1706.2,
+      "capa_segundos": 8.2,
+      "titulo": "Joaquim finge estar se divertindo para esconder a verdade",
+      "pergunta": "Alícia desconfiou?",
+      "legenda": "As crianças fingem estar na viagem durante a ligação.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Joaquim",
+        "#Alicia",
+        "#Disfarce"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1722.2,
+      "fim": 1768.6,
+      "capa_segundos": 27.63,
+      "titulo": "Dóris insiste em mandar um recado para Felipe 👀",
+      "pergunta": "Ela vai conseguir mandar o beijo?",
+      "legenda": "O grupo tenta enviar uma mensagem discreta sem revelar demais.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Doris"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1768.6,
+      "fim": 1799.5,
+      "capa_segundos": 11.55,
+      "titulo": "Amara ouve a conversa secreta e acusa as crianças de mentir",
+      "pergunta": "Ela vai espalhar o segredo?",
+      "legenda": "A intromissão de Amara provoca uma discussão sobre o segredo do grupo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Amara",
+        "#Mateus",
+        "#Segredo"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1811.9,
+      "fim": 1837.6,
+      "capa_segundos": 9.23,
+      "titulo": "Felipe entra em desespero ao saber que vai se separar de Isabela 😬",
+      "pergunta": "Você acha que ele está exagerando?",
+      "legenda": "A notícia de que o grupo pode voltar ao vilarejo deixa Felipe triste.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Felipe"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1846.0,
+      "fim": 1867.5,
+      "capa_segundos": 9.19,
+      "titulo": "Manuela se culpa por ter entregado Isabela a Regina",
+      "pergunta": "Ela vai conseguir se perdoar?",
+      "legenda": "Manuela sofre por acreditar que colocou Isabela e Tum-Tum em perigo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Isabela",
+        "#TumTum"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1878.1,
+      "fim": 1913.2,
+      "capa_segundos": 25.06,
+      "titulo": "Ofélio revela que Tum-Tum foi sequestrado por Regina 🥺",
+      "pergunta": "André vai ajudar a salvar o rato?",
+      "legenda": "Ofélio explica que retirou Tum-Tum da mansão antes que Regina o machucasse.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Ofelio"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1913.2,
+      "fim": 1948.5,
+      "capa_segundos": 12.32,
+      "titulo": "Tum-Tum pede socorro e André oferece um esconderijo",
+      "pergunta": "A mãe de André vai descobrir?",
+      "legenda": "André aceita cuidar do ratinho até que ele possa voltar para casa.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#TumTum",
+        "#Andre",
+        "#Resgate"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1950.0,
+      "fim": 1970.0,
+      "capa_segundos": 5.56,
+      "titulo": "Ofélio revela as exigências de Tum-Tum para André 😳",
+      "pergunta": "Será que ele vai dar trabalho?",
+      "legenda": "Ofélio explica os hábitos especiais do ratinho antes de deixá-lo com André.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Ofelio"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1970.5,
+      "fim": 2001.7,
+      "capa_segundos": 24.1,
+      "titulo": "Felipe tenta ajudar e acaba irritando os amigos",
+      "pergunta": "Será que ele consegue colaborar?",
+      "legenda": "O grupo procura lenha enquanto Felipe provoca novas confusões.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Criancas",
+        "#Mata"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2001.7,
+      "fim": 2034.0,
+      "capa_segundos": 17.38,
+      "titulo": "Isabela desabafa sobre ter que voltar a fingir ser Manuela 😂",
+      "pergunta": "Quanto tempo ela vai aguentar?",
+      "legenda": "Isabela reclama das dificuldades da mata e da troca de identidade.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2034.0,
+      "fim": 2070.0,
+      "capa_segundos": 16.12,
+      "titulo": "Joaquim enfrenta Isabela por causa de Felipe e ela vai embora",
+      "pergunta": "Ela vai voltar para o grupo?",
+      "legenda": "A discussão entre os amigos faz Isabela sair sozinha em busca de Joaquim.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Joaquim",
+        "#Briga"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2083.2,
+      "fim": 2122.0,
+      "capa_segundos": 3.82,
+      "titulo": "Geraldo proíbe Regina de receber Priscila 🤯",
+      "pergunta": "O que motivou essa ordem?",
+      "legenda": "Geraldo exige que Regina mantenha Priscila longe da mansão.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Geraldo"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2122.0,
+      "fim": 2163.0,
+      "capa_segundos": 33.9,
+      "titulo": "Regina revela a Geraldo que descobriu o destino de Isabela",
+      "pergunta": "Eles vão encontrar Isabela?",
+      "legenda": "Após discutir sobre Priscila, Regina revela a informação que conseguiu de Manuela.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Geraldo",
+        "#Isabela"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2170.3,
+      "fim": 2208.5,
+      "capa_segundos": 13.92,
+      "titulo": "Regina descobre o segredo de Manuela e captura Tum-Tum 😢",
+      "pergunta": "O ratinho vai ficar bem?",
+      "legenda": "Regina confronta Manuela e exige que Tum-Tum seja colocado na caixa.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2215.5,
+      "fim": 2251.4,
+      "capa_segundos": 20.42,
+      "titulo": "Manuela se recusa a comer por se sentir uma traidora",
+      "pergunta": "Ofélio vai conseguir acalmá-la?",
+      "legenda": "Ofélio tenta mostrar a Manuela que ela foi obrigada a revelar o segredo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Ofelio",
+        "#Culpa"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2251.4,
+      "fim": 2287.6,
+      "capa_segundos": 22.04,
+      "titulo": "Manuela revela a ameaça de Regina e teme pelo rato 😱",
+      "pergunta": "Tum-Tum sobreviveu?",
+      "legenda": "Ofélio explica por que Manuela não deveria se culpar pela situação.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Manuela"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2287.6,
+      "fim": 2315.2,
+      "capa_segundos": 1.6,
+      "titulo": "Meu Deus, você matou Tum-Tum? Ofélio revela a verdade",
+      "pergunta": "Você se emocionou com a notícia?",
+      "legenda": "Manuela descobre que Ofélio salvou o rato e que ele está com André.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#TumTum",
+        "#Manuela",
+        "#Ofelio"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2315.2,
+      "fim": 2356.0,
+      "capa_segundos": 32.91,
+      "titulo": "Tum-Tum descobre que carinho vale mais que uma mansão 👀",
+      "pergunta": "Você concorda com ele?",
+      "legenda": "André recebe o ratinho em casa e Tum-Tum compara sua nova morada com a mansão.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2356.9,
+      "fim": 2398.0,
+      "capa_segundos": 32.41,
+      "titulo": "Geraldo desconfia de Manuela e Regina revela sua chantagem",
+      "pergunta": "Será que Manuela enganou Regina?",
+      "legenda": "Regina explica como usou Tum-Tum para arrancar a informação de Manuela.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Geraldo",
+        "#Chantagem"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2398.0,
+      "fim": 2422.1,
+      "capa_segundos": 7.19,
+      "titulo": "Geraldo decide mandar Vargas atrás de Isabela 😬",
+      "pergunta": "Isabela vai conseguir escapar?",
+      "legenda": "Geraldo decide confirmar pessoalmente a pista sobre o vilarejo por meio de Vargas.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Geraldo"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2422.1,
+      "fim": 2457.7,
+      "capa_segundos": 5.82,
+      "titulo": "Lola flagra um rato escondido no quarto de André",
+      "pergunta": "Ela vai contar para os pais?",
+      "legenda": "André tenta convencer Lola de que Tum-Tum precisa de proteção.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Lola",
+        "#Andre",
+        "#TumTum"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2457.7,
+      "fim": 2488.8,
+      "capa_segundos": 11.28,
+      "titulo": "Lola descobre que Tum-Tum corre perigo e promete silêncio 🥺",
+      "pergunta": "Ela vai guardar o segredo?",
+      "legenda": "Lola concorda em manter o ratinho escondido dos pais.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Lola"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2488.8,
+      "fim": 2519.2,
+      "capa_segundos": 13.74,
+      "titulo": "Lola muda de ideia e fica encantada com Tum-Tum",
+      "pergunta": "Você também gosta do ratinho?",
+      "legenda": "Lola conhece melhor Tum-Tum e propõe apresentá-lo a Beijoca.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Lola",
+        "#TumTum",
+        "#Beijoca"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2525.4,
+      "fim": 2557.5,
+      "capa_segundos": 6.96,
+      "titulo": "Tum-Tum se apresenta a Beijoca e arranca risadas 😳",
+      "pergunta": "Será que eles vão virar amigos?",
+      "legenda": "A apresentação entre os animais rende uma conversa engraçada.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2557.5,
+      "fim": 2588.4,
+      "capa_segundos": 15.27,
+      "titulo": "A busca por lenha termina em uma conversa inesperada",
+      "pergunta": "Onde está Isabela?",
+      "legenda": "As crianças conversam enquanto preparam a lenha para o fogo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Criancas",
+        "#Mata",
+        "#Lenha"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2588.4,
+      "fim": 2617.5,
+      "capa_segundos": 22.0,
+      "titulo": "Cadê Isabela? A menina grita por Joaquim e percebe que está perdida 😂",
+      "pergunta": "Será que alguém vai encontrá-la?",
+      "legenda": "O grupo percebe a ausência de Isabela enquanto ela pede ajuda na mata.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    }
+  }
+}
