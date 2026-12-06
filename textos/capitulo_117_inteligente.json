@@ -1,0 +1,1002 @@
+{
+  "capitulo": 117,
+  "execucao": "47547185157",
+  "duracao": 2448.192,
+  "cenas": {
+    "cena_01": {
+      "inicio": 4.47,
+      "fim": 24.05,
+      "capa_segundos": 12,
+      "titulo": "O rato vira alvo de uma ameaça",
+      "pergunta": "Será que ele vai escapar?",
+      "legenda": "Uma ameaça contra o rato deixa a situação complicada.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rato",
+        "#Confusao",
+        "#Suspense"
+      ]
+    },
+    "cena_02": {
+      "inicio": 33.46,
+      "fim": 70.6,
+      "capa_segundos": 11,
+      "titulo": "Fiorina decide comemorar com sorvete 😱",
+      "pergunta": "Qual seria seu sabor?",
+      "legenda": "Fiorina quer celebrar a volta das crianças servindo sorvete.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Fiorina"
+      ]
+    },
+    "cena_03": {
+      "inicio": 76.44,
+      "fim": 93.38,
+      "capa_segundos": 6,
+      "titulo": "A alegria pelo retorno das crianças emociona a todos",
+      "pergunta": "Você também ficou feliz?",
+      "legenda": "O reencontro traz alívio e esperança.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Reencontro",
+        "#Criancas",
+        "#Emocao"
+      ]
+    },
+    "cena_04": {
+      "inicio": 99.91,
+      "fim": 120.81,
+      "capa_segundos": 1,
+      "titulo": "As crianças escondem um segredo? O faro dela nunca falha! 👀",
+      "pergunta": "Será que vão descobrir?",
+      "legenda": "Uma suspeita surge em meio à comemoração.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Segredo"
+      ]
+    },
+    "cena_05": {
+      "inicio": 123.13,
+      "fim": 144.21,
+      "capa_segundos": 7,
+      "titulo": "Pedro é chamado antes que a discussão vire briga",
+      "pergunta": "Quem vai conseguir acalmar as duas?",
+      "legenda": "Uma conversa tensa ameaça a comemoração.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Discussao",
+        "#Confusao"
+      ]
+    },
+    "cena_06": {
+      "inicio": 215.79,
+      "fim": 254.12,
+      "capa_segundos": 23,
+      "titulo": "Regina exige veneno para acabar com o rato 😬",
+      "pergunta": "Será que Ofélio vai conseguir proteger o rato?",
+      "legenda": "Regina exige veneno para acabar com o rato.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_07": {
+      "inicio": 260.79,
+      "fim": 282.99,
+      "capa_segundos": 4,
+      "titulo": "Ofélio tenta convencer Laura a poupar o ratinho",
+      "pergunta": "Será que Laura vai aceitar a ideia?",
+      "legenda": "Ofélio tenta convencer Laura a poupar o ratinho.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Ofelio",
+        "#Laura",
+        "#Rato"
+      ]
+    },
+    "cena_08": {
+      "inicio": 286.38,
+      "fim": 315.28,
+      "capa_segundos": 17,
+      "titulo": "A preocupação com Tum-Tum aumenta 🥺",
+      "pergunta": "Onde será que ele está?",
+      "legenda": "A dúvida sobre o paradeiro do ratinho preocupa a todos.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_09": {
+      "inicio": 321.26,
+      "fim": 363.76,
+      "capa_segundos": 15,
+      "titulo": "Manuela teme que Regina tenha feito algo com Tum-Tum",
+      "pergunta": "Será que Ofélio vai encontrá-lo?",
+      "legenda": "Manuela teme que Regina tenha feito algo com Tum-Tum.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#TumTum",
+        "#Ofelio"
+      ]
+    },
+    "cena_10": {
+      "inicio": 377.67,
+      "fim": 417.15,
+      "capa_segundos": 8,
+      "titulo": "O chefe explode com Vargas por ter desaparecido 😂",
+      "pergunta": "Como eles vão sair dessa?",
+      "legenda": "O chefe explode com Vargas por ter desaparecido.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Vargas"
+      ]
+    },
+    "cena_11": {
+      "inicio": 431.86,
+      "fim": 477.48,
+      "capa_segundos": 24,
+      "titulo": "Felipe é desafiado a confessar seu medo de lobisomem",
+      "pergunta": "Você acredita em lobisomem?",
+      "legenda": "Felipe é desafiado a confessar seu medo de lobisomem.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Lobisomem",
+        "#Humor"
+      ]
+    },
+    "cena_12": {
+      "inicio": 480.62,
+      "fim": 511.7,
+      "capa_segundos": 10,
+      "titulo": "Isabela explica por que usa creme antes de dormir 🤔",
+      "pergunta": "Você concorda com ela?",
+      "legenda": "Uma conversa sobre cuidados com a pele antecede um barulho misterioso.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_13": {
+      "inicio": 594.74,
+      "fim": 626.69,
+      "capa_segundos": 13,
+      "titulo": "As crianças insistem para Rebeca cantar e lembram de Manuela",
+      "pergunta": "Qual música você escolheria?",
+      "legenda": "As crianças insistem para Rebeca cantar e lembram de Manuela.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Manuela",
+        "#Musica"
+      ]
+    },
+    "cena_14": {
+      "inicio": 739.58,
+      "fim": 761.0,
+      "capa_segundos": 1,
+      "titulo": "A preocupação com o veneno pela casa aumenta ❤️",
+      "pergunta": "Tum-Tum vai ficar em segurança?",
+      "legenda": "A preocupação com o veneno pela casa aumenta.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_15": {
+      "inicio": 765.63,
+      "fim": 803.25,
+      "capa_segundos": 4,
+      "titulo": "Ofélio tenta salvar o rato que Regina quer matar",
+      "pergunta": "Laura vai chamar Ofélio se encontrá-lo?",
+      "legenda": "Ofélio tenta salvar o rato que Regina quer matar.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Ofelio",
+        "#Regina",
+        "#Rato"
+      ]
+    },
+    "cena_16": {
+      "inicio": 822.36,
+      "fim": 845.78,
+      "capa_segundos": 12,
+      "titulo": "Felipe tem uma ideia para afastar o suposto lobisomem 😳",
+      "pergunta": "Será que o plano vai funcionar?",
+      "legenda": "O grupo tenta lidar com a ameaça que imagina estar do lado de fora.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Felipe"
+      ]
+    },
+    "cena_17": {
+      "inicio": 848.57,
+      "fim": 867.53,
+      "capa_segundos": 5,
+      "titulo": "Felipe joga a comida fora e deixa todos revoltados",
+      "pergunta": "Você faria isso?",
+      "legenda": "O plano contra o lobisomem deixa as crianças sem jantar.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Comida",
+        "#Confusao"
+      ]
+    },
+    "cena_18": {
+      "inicio": 871.45,
+      "fim": 893.77,
+      "capa_segundos": 11,
+      "titulo": "Rebeca se emociona ao lembrar de Manuela 😱",
+      "pergunta": "Você ficou emocionado também?",
+      "legenda": "A lembrança da voz da filha desperta saudade em Rebeca.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Rebeca"
+      ]
+    },
+    "cena_19": {
+      "inicio": 901.6,
+      "fim": 925.04,
+      "capa_segundos": 14,
+      "titulo": "Uma música traz de volta as lembranças de mãe e filha",
+      "pergunta": "Qual lembrança a música trouxe?",
+      "legenda": "Rebeca conta que costumava cantar com a filha.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Manuela",
+        "#Musica"
+      ]
+    },
+    "cena_20": {
+      "inicio": 927.26,
+      "fim": 957.3,
+      "capa_segundos": 11,
+      "titulo": "Pedro dispara que não gosta dela e é chamado de teimoso 👀",
+      "pergunta": "Você acha que Pedro tem razão?",
+      "legenda": "Uma divergência vira brincadeira durante a conversa.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Pedro"
+      ]
+    },
+    "cena_21": {
+      "inicio": 978.78,
+      "fim": 995.0,
+      "capa_segundos": 5,
+      "titulo": "A busca por Tum-Tum não dá resultado",
+      "pergunta": "Onde ele pode estar escondido?",
+      "legenda": "A procura no porão e no corredor não revela o paradeiro do ratinho.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#TumTum",
+        "#Busca",
+        "#Suspense"
+      ]
+    },
+    "cena_22": {
+      "inicio": 997.52,
+      "fim": 1019.51,
+      "capa_segundos": 6,
+      "titulo": "Rebeca revela que reza todos os dias para reencontrar a filha 😬",
+      "pergunta": "Será que esse reencontro está próximo?",
+      "legenda": "A saudade de Manuela marca a conversa com Pedro.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Rebeca"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1024.1,
+      "fim": 1063.39,
+      "capa_segundos": 16,
+      "titulo": "Uma amiga desabafa sobre suas chances no amor",
+      "pergunta": "Será que ele vai perceber?",
+      "legenda": "Uma conversa sobre sentimentos acontece durante a comemoração.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Amor",
+        "#Pedro",
+        "#Comemoracao"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1080.85,
+      "fim": 1095.91,
+      "capa_segundos": 5,
+      "titulo": "Bartolomeu é recebido com muita alegria 🥺",
+      "pergunta": "Você também ficou com saudade dele?",
+      "legenda": "O reencontro com o gatinho vira motivo de comemoração.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Bartolomeu"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1098.39,
+      "fim": 1133.19,
+      "capa_segundos": 5,
+      "titulo": "Bartolomeu apronta e os livros viram motivo de desespero",
+      "pergunta": "Você perdoaria essa travessura?",
+      "legenda": "As anotações e livros aparecem como motivo de uma grande confusão.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Bartolomeu",
+        "#Livros",
+        "#Confusao"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1160.89,
+      "fim": 1210.02,
+      "capa_segundos": 12,
+      "titulo": "Uma descoberta misteriosa leva à passagem escondida 😂",
+      "pergunta": "Quem teria coragem de entrar?",
+      "legenda": "Uma abertura desconhecida desperta curiosidade e leva a uma investigação.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Passagem"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1263.34,
+      "fim": 1291.12,
+      "capa_segundos": 19,
+      "titulo": "Pastor Augusto chega para abraçar as crianças após o susto",
+      "pergunta": "Você gostou desse reencontro?",
+      "legenda": "Pastor Augusto chega para abraçar as crianças após o susto.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#PastorAugusto",
+        "#Criancas",
+        "#Reencontro"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1296.48,
+      "fim": 1353.66,
+      "capa_segundos": 18,
+      "titulo": "Regina explode: Isabela fingiu estar morta e enganou todos 🤔",
+      "pergunta": "O que Regina vai fazer agora?",
+      "legenda": "Regina explode: Isabela fingiu estar morta e enganou todos.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1369.06,
+      "fim": 1403.44,
+      "capa_segundos": 5,
+      "titulo": "As famílias agradecem a ajuda de todo o vilarejo",
+      "pergunta": "Você se emocionou com a união?",
+      "legenda": "Luiz e Giuseppe agradecem o apoio recebido durante o desaparecimento.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Vilarejo",
+        "#Luiz",
+        "#Giuseppe"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1409.08,
+      "fim": 1425.0,
+      "capa_segundos": 8,
+      "titulo": "A alegria do reencontro ainda não é completa: falta Manuela ❤️",
+      "pergunta": "Quando Manuela vai voltar?",
+      "legenda": "A alegria do reencontro ainda não é completa: falta Manuela.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Manuela"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1482.88,
+      "fim": 1521.6,
+      "capa_segundos": 6,
+      "titulo": "Regina chama Manuela de mentirosa e exige saber o esconderijo",
+      "pergunta": "Manuela vai conseguir guardar o segredo?",
+      "legenda": "Regina chama Manuela de mentirosa e exige saber o esconderijo.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Segredo"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1526.98,
+      "fim": 1560.37,
+      "capa_segundos": 7,
+      "titulo": "Regina ameaça Manuela e a menina implora pela família 😳",
+      "pergunta": "Regina vai deixar a família em paz?",
+      "legenda": "Regina ameaça Manuela e a menina implora pela família.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1579.06,
+      "fim": 1601.36,
+      "capa_segundos": 11,
+      "titulo": "Otávio pensa em passar a noite em um hotel",
+      "pergunta": "Será que ele vai ficar com a família?",
+      "legenda": "O sono e a distância fazem Otávio reconsiderar a viagem naquela noite.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Hotel",
+        "#Familia"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1602.46,
+      "fim": 1643.96,
+      "capa_segundos": 14,
+      "titulo": "A família insiste para Otávio ficar e ele decide dormir no sofá 😱",
+      "pergunta": "Você acha que ele deveria aceitar o quarto?",
+      "legenda": "A família insiste para Otávio ficar e ele decide dormir no sofá.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Otavio"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1646.64,
+      "fim": 1667.99,
+      "capa_segundos": 4,
+      "titulo": "Manuela entra em desespero: Regina descobriu a passagem secreta",
+      "pergunta": "Como Manuela vai proteger o segredo?",
+      "legenda": "Manuela entra em desespero: Regina descobriu a passagem secreta.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Passagem",
+        "#Segredo"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1669.25,
+      "fim": 1702.01,
+      "capa_segundos": 4,
+      "titulo": "Manuela teme que Tum-Tum tenha comido o veneno de Regina 👀",
+      "pergunta": "Você acha que ele está bem?",
+      "legenda": "Manuela teme que Tum-Tum tenha comido o veneno de Regina.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Manuela"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1713.56,
+      "fim": 1750.66,
+      "capa_segundos": 26,
+      "titulo": "A despedida de boa noite vira uma brincadeira entre as crianças",
+      "pergunta": "Quem foi o mais engraçado?",
+      "legenda": "O grupo troca cumprimentos antes de dormir.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Criancas",
+        "#Felipe",
+        "#Humor"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1756.08,
+      "fim": 1772.7,
+      "capa_segundos": 5,
+      "titulo": "Um gesto de carinho antes de dormir 😬",
+      "pergunta": "Você gosta desses momentos em família?",
+      "legenda": "Uma água e os desejos de boa noite encerram a conversa.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Familia"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1778.65,
+      "fim": 1806.12,
+      "capa_segundos": 18,
+      "titulo": "Otávio se declara e elogia sua namorada",
+      "pergunta": "Você gosta desse casal?",
+      "legenda": "Otávio demonstra carinho e elogia a família da namorada.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Rebeca",
+        "#Romance"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1812.17,
+      "fim": 1839.52,
+      "capa_segundos": 6,
+      "titulo": "A primeira noite de Otávio na casa de Rebeca 🥺",
+      "pergunta": "Você acha que ele está feliz?",
+      "legenda": "O casal conversa antes de se despedir para dormir.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Otavio"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1872.96,
+      "fim": 1894.18,
+      "capa_segundos": 5,
+      "titulo": "As crianças desconfiam que Manuela está muito diferente",
+      "pergunta": "Você também percebeu a mudança?",
+      "legenda": "As crianças desconfiam que Manuela está muito diferente.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Criancas",
+        "#Preocupacao"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1895.18,
+      "fim": 1926.5,
+      "capa_segundos": 10,
+      "titulo": "Dóris tenta convencer Mateus a brincar de casinha 😂",
+      "pergunta": "Mateus vai aceitar o convite?",
+      "legenda": "O pedido de brincadeira acaba sendo interrompido pelo chamado da mãe.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Doris"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1943.2,
+      "fim": 1961.34,
+      "capa_segundos": 7,
+      "titulo": "Uma oração pede a volta de Manuela",
+      "pergunta": "Será que a família vai se reunir em breve?",
+      "legenda": "A gratidão e o desejo de reencontrar Manuela aparecem em uma oração.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Familia",
+        "#Oracao"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1966.74,
+      "fim": 1990.05,
+      "capa_segundos": 8,
+      "titulo": "O cheiro de panqueca anima o começo da manhã 🤔",
+      "pergunta": "Você aceitaria esse café?",
+      "legenda": "A manhã começa com a preparação de panquecas e cumprimentos.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Panqueca"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1999.66,
+      "fim": 2032.86,
+      "capa_segundos": 3,
+      "titulo": "Otávio acorda com dor nas costas depois de dormir no sofá",
+      "pergunta": "Ele deveria ter aceitado o quarto?",
+      "legenda": "Otávio acorda com dor nas costas depois de dormir no sofá.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Sofa",
+        "#CafeDaManha"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2057.03,
+      "fim": 2098.47,
+      "capa_segundos": 12,
+      "titulo": "Felipe perdeu a comida e agora as crianças pensam em caçar ❤️",
+      "pergunta": "Como eles vão conseguir comida?",
+      "legenda": "Felipe perdeu a comida e agora as crianças pensam em caçar.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Felipe"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2103.63,
+      "fim": 2137.4,
+      "capa_segundos": 21,
+      "titulo": "Uma notícia sobre as crianças perdidas provoca uma reação cruel",
+      "pergunta": "Será que alguém vai avisar os pais?",
+      "legenda": "A descoberta de que as crianças estão na mata leva a uma discussão sobre avisar a família.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Criancas",
+        "#Mata",
+        "#Suspense"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2142.95,
+      "fim": 2187.95,
+      "capa_segundos": 37,
+      "titulo": "Regina descobre que Manuela sabia de tudo e que seus homens se perderam 😳",
+      "pergunta": "Qual será a próxima atitude de Regina?",
+      "legenda": "Regina descobre que Manuela sabia de tudo e que seus homens se perderam.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2193.34,
+      "fim": 2223.04,
+      "capa_segundos": 4,
+      "titulo": "Uma pomada para cavalo vira motivo de surpresa",
+      "pergunta": "Você imaginava essa reação?",
+      "legenda": "A tentativa de aliviar a dor provoca uma conversa divertida.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Pomada",
+        "#Humor"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2229.54,
+      "fim": 2250.88,
+      "capa_segundos": 3,
+      "titulo": "Um cuidado com a dor acaba em brincadeira 😱",
+      "pergunta": "Você gostou desse momento?",
+      "legenda": "A conversa sobre o local da dor é acompanhada de brincadeiras.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Otavio"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2357.49,
+      "fim": 2396.04,
+      "capa_segundos": 4,
+      "titulo": "A briga da família faz a menina sentir falta da mãe",
+      "pergunta": "Será que elas vão conseguir fazer as pazes?",
+      "legenda": "A menina pede ajuda para reconciliar a mãe e o avô.",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Familia",
+        "#Reconciliacao"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2412.51,
+      "fim": 2439.6,
+      "capa_segundos": 9,
+      "titulo": "Safira se recusa a atender e a família continua preocupada 👀",
+      "pergunta": "Será que Safira vai fazer as pazes?",
+      "legenda": "Safira se recusa a atender e a família continua preocupada.",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 4.47,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 24.05,
+      "fim": 33.46,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 70.6,
+      "fim": 76.44,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 93.38,
+      "fim": 99.91,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 120.81,
+      "fim": 123.13,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 144.21,
+      "fim": 215.79,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 254.12,
+      "fim": 260.79,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 282.99,
+      "fim": 286.38,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 315.28,
+      "fim": 321.26,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 363.76,
+      "fim": 377.67,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 417.15,
+      "fim": 431.86,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 477.48,
+      "fim": 480.62,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 511.7,
+      "fim": 594.74,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 626.69,
+      "fim": 739.58,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 761.0,
+      "fim": 765.63,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 803.25,
+      "fim": 822.36,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 845.78,
+      "fim": 848.57,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 867.53,
+      "fim": 871.45,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 893.77,
+      "fim": 901.6,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 925.04,
+      "fim": 927.26,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 957.3,
+      "fim": 978.78,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 995.0,
+      "fim": 997.52,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1019.51,
+      "fim": 1024.1,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1063.39,
+      "fim": 1080.85,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1095.91,
+      "fim": 1098.39,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1133.19,
+      "fim": 1160.89,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1210.02,
+      "fim": 1263.34,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1291.12,
+      "fim": 1296.48,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1353.66,
+      "fim": 1369.06,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1403.44,
+      "fim": 1409.08,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1425.0,
+      "fim": 1482.88,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1521.6,
+      "fim": 1526.98,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1560.37,
+      "fim": 1579.06,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1601.36,
+      "fim": 1602.46,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1643.96,
+      "fim": 1646.64,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1667.99,
+      "fim": 1669.25,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1702.01,
+      "fim": 1713.56,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1750.66,
+      "fim": 1756.08,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1772.7,
+      "fim": 1778.65,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1806.12,
+      "fim": 1812.17,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1839.52,
+      "fim": 1872.96,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1894.18,
+      "fim": 1895.18,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1926.5,
+      "fim": 1943.2,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 1961.34,
+      "fim": 1966.74,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 1990.05,
+      "fim": 1999.66,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 2032.86,
+      "fim": 2057.03,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 2098.47,
+      "fim": 2103.63,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 2137.4,
+      "fim": 2142.95,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 2187.95,
+      "fim": 2193.34,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 2223.04,
+      "fim": 2229.54,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 2250.88,
+      "fim": 2357.49,
+      "motivo": "Enxugamento de transição, fala introdutória, trecho musical ou transcrição imprecisa; selecionado para começar no diálogo seguinte. Sem conferência audiovisual."
+    },
+    {
+      "inicio": 2396.04,
+      "fim": 2412.51,
+      "motivo": "Intervalo sem fala reconhecida na transcrição."
+    },
+    {
+      "inicio": 2439.6,
+      "fim": 2448.192,
+      "motivo": "Final após a última fala reconhecida."
+    }
+  ]
+}
