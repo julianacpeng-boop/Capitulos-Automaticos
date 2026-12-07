@@ -1,0 +1,1192 @@
+{
+  "capitulo": 122,
+  "execucao": "47847217535",
+  "duracao": 2734.565,
+  "cenas": {
+    "cena_01": {
+      "inicio": 125.58,
+      "fim": 140.65,
+      "capa_segundos": 5.32,
+      "titulo": "Isabela perde a paciência com tantas perguntas",
+      "pergunta": "Por que ela não quer conversar?",
+      "legenda": "Isabela perde a paciência com tantas perguntas. Por que ela não quer conversar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Segredo"
+      ]
+    },
+    "cena_02": {
+      "inicio": 144.98,
+      "fim": 173.18,
+      "capa_segundos": 9.98,
+      "titulo": "Regina quer tirar proveito da troca das gêmeas 👀",
+      "pergunta": "Será que o plano vai dar certo?",
+      "legenda": "Regina quer tirar proveito da troca das gêmeas. Será que o plano vai dar certo?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_03": {
+      "inicio": 187.52,
+      "fim": 226.05,
+      "capa_segundos": 13.48,
+      "titulo": "Vargas pede folga e leva uma bronca",
+      "pergunta": "Você daria um dia livre para ele?",
+      "legenda": "Vargas pede folga e leva uma bronca. Você daria um dia livre para ele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Vargas",
+        "#Regina",
+        "#Confusao"
+      ]
+    },
+    "cena_04": {
+      "inicio": 236.82,
+      "fim": 252.5,
+      "capa_segundos": 5.64,
+      "titulo": "As crianças estranham a porta fechada do condomínio 👀",
+      "pergunta": "O novo porteiro vai deixar todos entrarem?",
+      "legenda": "As crianças estranham a porta fechada do condomínio. O novo porteiro vai deixar todos entrarem?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Dinho"
+      ]
+    },
+    "cena_05": {
+      "inicio": 253.36,
+      "fim": 290.08,
+      "capa_segundos": 13.32,
+      "titulo": "Dinho impede os moradores de entrar no condomínio",
+      "pergunta": "Você aceitaria essa regra?",
+      "legenda": "Dinho impede os moradores de entrar no condomínio. Você aceitaria essa regra?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Condominio",
+        "#Meire"
+      ]
+    },
+    "cena_06": {
+      "inicio": 311.37,
+      "fim": 339.79,
+      "capa_segundos": 9.58,
+      "titulo": "Meire acredita que as crianças vão causar uma tragédia 😱",
+      "pergunta": "Será que ela está exagerando?",
+      "legenda": "Meire acredita que as crianças vão causar uma tragédia. Será que ela está exagerando?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Meire"
+      ]
+    },
+    "cena_07": {
+      "inicio": 341.19,
+      "fim": 377.96,
+      "capa_segundos": 12.84,
+      "titulo": "Meire se revolta ao saber que Dinho deixou as crianças entrarem",
+      "pergunta": "Dinho fez a coisa certa?",
+      "legenda": "Meire se revolta ao saber que Dinho deixou as crianças entrarem. Dinho fez a coisa certa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Dinho",
+        "#Discussao"
+      ]
+    },
+    "cena_08": {
+      "inicio": 381.73,
+      "fim": 402.87,
+      "capa_segundos": 8.04,
+      "titulo": "Meire promete resolver tudo com as próprias mãos 😂",
+      "pergunta": "Qual será a próxima confusão?",
+      "legenda": "Meire promete resolver tudo com as próprias mãos. Qual será a próxima confusão?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Meire"
+      ]
+    },
+    "cena_09": {
+      "inicio": 430.69,
+      "fim": 465.57,
+      "capa_segundos": 12.4,
+      "titulo": "Otávio conta como encontrou a menina na mata",
+      "pergunta": "Você se emocionou com o resgate?",
+      "legenda": "Otávio conta como encontrou a menina na mata. Você se emocionou com o resgate?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Isabela",
+        "#Resgate"
+      ]
+    },
+    "cena_10": {
+      "inicio": 474.77,
+      "fim": 496.11,
+      "capa_segundos": 7.54,
+      "titulo": "Frederico já quer organizar o casamento de Otávio ❤️",
+      "pergunta": "Será que o casamento está perto?",
+      "legenda": "Frederico já quer organizar o casamento de Otávio. Será que o casamento está perto?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Frederico"
+      ]
+    },
+    "cena_11": {
+      "inicio": 498.71,
+      "fim": 536.39,
+      "capa_segundos": 13.08,
+      "titulo": "Otávio explica por que Rebeca precisa ficar no vilarejo",
+      "pergunta": "Você concorda com ele?",
+      "legenda": "Otávio explica por que Rebeca precisa ficar no vilarejo. Você concorda com ele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Rebeca",
+        "#Familia"
+      ]
+    },
+    "cena_12": {
+      "inicio": 569.25,
+      "fim": 594.18,
+      "capa_segundos": 8.42,
+      "titulo": "Helena se surpreende com a decisão de Pedro 👀",
+      "pergunta": "Pedro fez a escolha certa?",
+      "legenda": "Helena se surpreende com a decisão de Pedro. Pedro fez a escolha certa?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Helena"
+      ]
+    },
+    "cena_13": {
+      "inicio": 595.16,
+      "fim": 619.12,
+      "capa_segundos": 8.32,
+      "titulo": "Pedro é recebido de braços abertos pela família",
+      "pergunta": "Você torce pela amizade deles?",
+      "legenda": "Pedro é recebido de braços abertos pela família. Você torce pela amizade deles?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Nina",
+        "#Familia"
+      ]
+    },
+    "cena_14": {
+      "inicio": 622.9,
+      "fim": 665.3,
+      "capa_segundos": 14.82,
+      "titulo": "Isabela não sabe como reagir ao reencontro com Pedro ❤️",
+      "pergunta": "Será que ele vai desconfiar?",
+      "legenda": "Isabela não sabe como reagir ao reencontro com Pedro. Será que ele vai desconfiar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_15": {
+      "inicio": 669.5,
+      "fim": 706.58,
+      "capa_segundos": 13.18,
+      "titulo": "Manuela recebe notícias sobre a segurança da irmã",
+      "pergunta": "Você acha que Regina vai cumprir a promessa?",
+      "legenda": "Manuela recebe notícias sobre a segurança da irmã. Você acha que Regina vai cumprir a promessa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Isabela",
+        "#Esperanca"
+      ]
+    },
+    "cena_16": {
+      "inicio": 712.28,
+      "fim": 751.26,
+      "capa_segundos": 13.72,
+      "titulo": "Manuela é repreendida por tentar pular a janela 👀",
+      "pergunta": "Você contaria tudo para Regina?",
+      "legenda": "Manuela é repreendida por tentar pular a janela. Você contaria tudo para Regina?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Manuela"
+      ]
+    },
+    "cena_17": {
+      "inicio": 772.05,
+      "fim": 797.03,
+      "capa_segundos": 8.74,
+      "titulo": "Giuseppe pede ajuda para conseguir um jantar",
+      "pergunta": "Você ajudaria Giuseppe?",
+      "legenda": "Giuseppe pede ajuda para conseguir um jantar. Você ajudaria Giuseppe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Giuseppe",
+        "#Nico",
+        "#Jantar"
+      ]
+    },
+    "cena_18": {
+      "inicio": 802.27,
+      "fim": 829.17,
+      "capa_segundos": 9.36,
+      "titulo": "Nico aceita preparar o jantar, mas tem condições ❤️",
+      "pergunta": "Você cobraria hora extra?",
+      "legenda": "Nico aceita preparar o jantar, mas tem condições. Você cobraria hora extra?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Nico"
+      ]
+    },
+    "cena_19": {
+      "inicio": 829.99,
+      "fim": 860.87,
+      "capa_segundos": 10.54,
+      "titulo": "Giuseppe acusa Nico de exploração",
+      "pergunta": "Quem tem razão nessa discussão?",
+      "legenda": "Giuseppe acusa Nico de exploração. Quem tem razão nessa discussão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Giuseppe",
+        "#Nico",
+        "#Humor"
+      ]
+    },
+    "cena_20": {
+      "inicio": 862.03,
+      "fim": 900.5,
+      "capa_segundos": 13.18,
+      "titulo": "Giuseppe ensina como conquistar uma mulher 👀",
+      "pergunta": "Você concorda com ele?",
+      "legenda": "Giuseppe ensina como conquistar uma mulher. Você concorda com ele?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Giuseppe"
+      ]
+    },
+    "cena_21": {
+      "inicio": 936.87,
+      "fim": 955.8,
+      "capa_segundos": 6.54,
+      "titulo": "Priscila desabafa sobre nunca ter conhecido o pai",
+      "pergunta": "Você se emocionou com ela?",
+      "legenda": "Priscila desabafa sobre nunca ter conhecido o pai. Você se emocionou com ela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Familia",
+        "#Saudade"
+      ]
+    },
+    "cena_22": {
+      "inicio": 986.18,
+      "fim": 1015.62,
+      "capa_segundos": 18.06,
+      "titulo": "Priscila fica irritada ao acordar de um sonho 👀",
+      "pergunta": "O que será que ela sonhou?",
+      "legenda": "Priscila fica irritada ao acordar de um sonho. O que será que ela sonhou?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Priscila"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1029.47,
+      "fim": 1047.57,
+      "capa_segundos": 6.36,
+      "titulo": "André revela o novo integrante dos Cúmplices",
+      "pergunta": "Você já imaginava quem era?",
+      "legenda": "André revela o novo integrante dos Cúmplices. Você já imaginava quem era?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Andre",
+        "#TumTum",
+        "#Cumplices"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1047.91,
+      "fim": 1085.88,
+      "capa_segundos": 13.3,
+      "titulo": "Tum-Tum ganha um novo esconderijo 👀",
+      "pergunta": "Ele estará seguro com as crianças?",
+      "legenda": "Tum-Tum ganha um novo esconderijo. Ele estará seguro com as crianças?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1105.5,
+      "fim": 1121.1,
+      "capa_segundos": 5.52,
+      "titulo": "Meire acusa as crianças de planejar uma explosão",
+      "pergunta": "Você acredita nessa acusação?",
+      "legenda": "Meire acusa as crianças de planejar uma explosão. Você acredita nessa acusação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Criancas",
+        "#Confusao"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1121.34,
+      "fim": 1156.68,
+      "capa_segundos": 12.38,
+      "titulo": "Alícia enfrenta Meire para defender as crianças 😂",
+      "pergunta": "Quem está certa nessa discussão?",
+      "legenda": "Alícia enfrenta Meire para defender as crianças. Quem está certa nessa discussão?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Alicia"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1238.72,
+      "fim": 1256.24,
+      "capa_segundos": 6.3,
+      "titulo": "Isabela reclama do vilarejo e revela sua intenção de vingança",
+      "pergunta": "Até onde ela vai por causa da herança?",
+      "legenda": "Isabela reclama do vilarejo e revela sua intenção de vingança. Até onde ela vai por causa da herança?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Heranca"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1259.48,
+      "fim": 1301.26,
+      "capa_segundos": 14.52,
+      "titulo": "Nina tenta agradar a neta sem imaginar o segredo 👀",
+      "pergunta": "Será que ela vai perceber a diferença?",
+      "legenda": "Nina tenta agradar a neta sem imaginar o segredo. Será que ela vai perceber a diferença?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Nina"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1308.62,
+      "fim": 1335.18,
+      "capa_segundos": 9.32,
+      "titulo": "Os amigos convidam a menina para brincar",
+      "pergunta": "Será que vão desconfiar dela?",
+      "legenda": "Os amigos convidam a menina para brincar. Será que vão desconfiar dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Criancas",
+        "#Segredo"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1335.94,
+      "fim": 1351.04,
+      "capa_segundos": 5.16,
+      "titulo": "Um pedido de pão vira segredo entre os amigos 👀",
+      "pergunta": "Fiorina vai descobrir?",
+      "legenda": "Um pedido de pão vira segredo entre os amigos. Fiorina vai descobrir?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Fiorina"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1369.56,
+      "fim": 1396.34,
+      "capa_segundos": 9.78,
+      "titulo": "Safira cobra Otávio pelos assuntos da empresa",
+      "pergunta": "Você acha que ela tem razão?",
+      "legenda": "Safira cobra Otávio pelos assuntos da empresa. Você acha que ela tem razão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Otavio",
+        "#Empresa"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1396.9,
+      "fim": 1431.9,
+      "capa_segundos": 11.36,
+      "titulo": "Otávio cancela a viagem à China por Rebeca 👀",
+      "pergunta": "Você faria o mesmo por amor?",
+      "legenda": "Otávio cancela a viagem à China por Rebeca. Você faria o mesmo por amor?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Otavio"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1448.71,
+      "fim": 1465.93,
+      "capa_segundos": 6.12,
+      "titulo": "As crianças estranham a reação da suposta Manuela",
+      "pergunta": "Será que o disfarce está acabando?",
+      "legenda": "As crianças estranham a reação da suposta Manuela. Será que o disfarce está acabando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Criancas",
+        "#Suspeita"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1467.77,
+      "fim": 1497.66,
+      "capa_segundos": 10.52,
+      "titulo": "Omar acha que já conhece a menina 👀",
+      "pergunta": "Será que ele vai descobrir quem ela é?",
+      "legenda": "Omar acha que já conhece a menina. Será que ele vai descobrir quem ela é?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Omar"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1497.98,
+      "fim": 1538.74,
+      "capa_segundos": 14.32,
+      "titulo": "Isabela perde a paciência e os amigos desconfiam",
+      "pergunta": "Quanto tempo ela vai conseguir fingir?",
+      "legenda": "Isabela perde a paciência e os amigos desconfiam. Quanto tempo ela vai conseguir fingir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Omar",
+        "#Discussao"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1558.94,
+      "fim": 1599.02,
+      "capa_segundos": 13.96,
+      "titulo": "Safira explode ao ouvir o nome de Rebeca 😤",
+      "pergunta": "Frederico vai conseguir se explicar?",
+      "legenda": "Safira explode ao ouvir o nome de Rebeca. Frederico vai conseguir se explicar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1620.16,
+      "fim": 1642.18,
+      "capa_segundos": 7.9,
+      "titulo": "Antonela reconhece o jeito de Isabela de longe",
+      "pergunta": "Como ela vai confirmar a identidade da menina?",
+      "legenda": "Antonela reconhece o jeito de Isabela de longe. Como ela vai confirmar a identidade da menina?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Antonela",
+        "#Isabela",
+        "#Misterio"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1676.17,
+      "fim": 1713.76,
+      "capa_segundos": 13.24,
+      "titulo": "Joaquim desconfia do amigo e diz que perdeu a confiança 👀",
+      "pergunta": "Será que ele vai descobrir a verdade?",
+      "legenda": "Joaquim desconfia do amigo e diz que perdeu a confiança. Será que ele vai descobrir a verdade?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Joaquim"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1736.83,
+      "fim": 1774.89,
+      "capa_segundos": 13.32,
+      "titulo": "Isabela insiste em voltar para casa sozinha",
+      "pergunta": "Você deixaria a menina ir sozinha?",
+      "legenda": "Isabela insiste em voltar para casa sozinha. Você deixaria a menina ir sozinha?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Criancas",
+        "#Perigo"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1785.11,
+      "fim": 1800.2,
+      "capa_segundos": 1.72,
+      "titulo": "Isabela comemora ficar sozinha e suspeita de alguém seguindo-a 👀",
+      "pergunta": "Quem será que está atrás dela?",
+      "legenda": "Isabela comemora ficar sozinha e suspeita de alguém seguindo-a. Quem será que está atrás dela?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1831.45,
+      "fim": 1866.79,
+      "capa_segundos": 12.4,
+      "titulo": "Teo explica por que Manuela parece outra pessoa",
+      "pergunta": "Será que ele vai descobrir a troca?",
+      "legenda": "Teo explica por que Manuela parece outra pessoa. Será que ele vai descobrir a troca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Teo",
+        "#Antonela",
+        "#Isabela"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1870.01,
+      "fim": 1885.07,
+      "capa_segundos": 5.28,
+      "titulo": "Antonela desconfia que a menina é Isabela 👀",
+      "pergunta": "Será que ela vai conseguir falar com a menina?",
+      "legenda": "Antonela desconfia que a menina é Isabela. Será que ela vai conseguir falar com a menina?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Antonela"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1906.04,
+      "fim": 1922.66,
+      "capa_segundos": 4.74,
+      "titulo": "Uma foto faz Joaquim desconfiar do melhor amigo",
+      "pergunta": "Priscila conseguiu causar ciúmes?",
+      "legenda": "Uma foto faz Joaquim desconfiar do melhor amigo. Priscila conseguiu causar ciúmes?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Joaquim",
+        "#Andre",
+        "#Priscila"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1962.7,
+      "fim": 1981.72,
+      "capa_segundos": 6.68,
+      "titulo": "Regina surpreende Isabela e impede que ela fuja 👀",
+      "pergunta": "O que Regina tem para mostrar?",
+      "legenda": "Regina surpreende Isabela e impede que ela fuja. O que Regina tem para mostrar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1982.34,
+      "fim": 2006.76,
+      "capa_segundos": 8.42,
+      "titulo": "Regina revela uma ameaça à herança de Isabela",
+      "pergunta": "Será que Isabela vai acreditar nela?",
+      "legenda": "Regina revela uma ameaça à herança de Isabela. Será que Isabela vai acreditar nela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Isabela",
+        "#Heranca"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2007.7,
+      "fim": 2045.07,
+      "capa_segundos": 13.0,
+      "titulo": "Isabela enfrenta Regina e a acusa de ser criminosa 😤",
+      "pergunta": "Quem vai conseguir ficar com a herança?",
+      "legenda": "Isabela enfrenta Regina e a acusa de ser criminosa. Quem vai conseguir ficar com a herança?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2047.87,
+      "fim": 2075.73,
+      "capa_segundos": 9.32,
+      "titulo": "Júlia confronta André por causa da foto",
+      "pergunta": "Será que ele está gostando de Manuela?",
+      "legenda": "Júlia confronta André por causa da foto. Será que ele está gostando de Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Julia",
+        "#Andre",
+        "#Ciumes"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2077.39,
+      "fim": 2121.39,
+      "capa_segundos": 15.34,
+      "titulo": "André explica a foto e descobre por que Joaquim está estranho 👀",
+      "pergunta": "Joaquim vai acreditar na explicação?",
+      "legenda": "André explica a foto e descobre por que Joaquim está estranho. Joaquim vai acreditar na explicação?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Andre"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2136.01,
+      "fim": 2162.77,
+      "capa_segundos": 9.38,
+      "titulo": "Rebeca fica desesperada com a demora da filha",
+      "pergunta": "Por que Isabela chegou tão agitada?",
+      "legenda": "Rebeca fica desesperada com a demora da filha. Por que Isabela chegou tão agitada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Preocupacao"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2186.16,
+      "fim": 2216.0,
+      "capa_segundos": 10.49,
+      "titulo": "Fiorina não acredita que Giuseppe vai levá-la para jantar ❤️",
+      "pergunta": "Será que a noite será romântica?",
+      "legenda": "Fiorina não acredita que Giuseppe vai levá-la para jantar. Será que a noite será romântica?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Fiorina"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2229.64,
+      "fim": 2263.08,
+      "capa_segundos": 11.84,
+      "titulo": "Antonela oferece ajuda para buscar o vestido de Fiorina",
+      "pergunta": "Será que tudo vai dar certo?",
+      "legenda": "Antonela oferece ajuda para buscar o vestido de Fiorina. Será que tudo vai dar certo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Antonela",
+        "#Fiorina",
+        "#Vestido"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2289.03,
+      "fim": 2320.44,
+      "capa_segundos": 11.06,
+      "titulo": "Isabela responde mal a Rebeca e acaba se entregando 👀",
+      "pergunta": "Rebeca vai perceber que não é Manuela?",
+      "legenda": "Isabela responde mal a Rebeca e acaba se entregando. Rebeca vai perceber que não é Manuela?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2320.62,
+      "fim": 2362.27,
+      "capa_segundos": 14.78,
+      "titulo": "Rebeca tenta tranquilizar Isabela, mas a menina se sente rejeitada",
+      "pergunta": "Será que Isabela vai aceitar o carinho?",
+      "legenda": "Rebeca tenta tranquilizar Isabela, mas a menina se sente rejeitada. Será que Isabela vai aceitar o carinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Familia"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2383.51,
+      "fim": 2411.3,
+      "capa_segundos": 2.48,
+      "titulo": "Isabela se assusta ao ver Regina no vilarejo 😱",
+      "pergunta": "O que Regina veio fazer ali?",
+      "legenda": "Isabela se assusta ao ver Regina no vilarejo. O que Regina veio fazer ali?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2437.06,
+      "fim": 2464.3,
+      "capa_segundos": 9.07,
+      "titulo": "Priscila é confrontada sobre a foto que mandou para Joaquim",
+      "pergunta": "Ela vai admitir o que fez?",
+      "legenda": "Priscila é confrontada sobre a foto que mandou para Joaquim. Ela vai admitir o que fez?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Joaquim",
+        "#Discussao"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2483.37,
+      "fim": 2512.77,
+      "capa_segundos": 10.48,
+      "titulo": "Frederico e Thomas discutem por causa de Lurdinha 😤",
+      "pergunta": "Quem está certo nessa confusão?",
+      "legenda": "Frederico e Thomas discutem por causa de Lurdinha. Quem está certo nessa confusão?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Frederico"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2516.36,
+      "fim": 2536.92,
+      "capa_segundos": 7.2,
+      "titulo": "André acusa Priscila de ter tirado a foto de propósito",
+      "pergunta": "Ela vai contar a verdade?",
+      "legenda": "André acusa Priscila de ter tirado a foto de propósito. Ela vai contar a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Andre",
+        "#Priscila",
+        "#Foto"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2537.34,
+      "fim": 2568.59,
+      "capa_segundos": 10.77,
+      "titulo": "A chegada de uma visita interrompe a discussão 😤",
+      "pergunta": "Será que a confusão acabou?",
+      "legenda": "A chegada de uma visita interrompe a discussão. Será que a confusão acabou?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Priscila"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2575.93,
+      "fim": 2610.01,
+      "capa_segundos": 11.48,
+      "titulo": "Felipe assusta os amigos com uma grande descoberta",
+      "pergunta": "Será que ele vai conseguir falar com Isabela?",
+      "legenda": "Felipe assusta os amigos com uma grande descoberta. Será que ele vai conseguir falar com Isabela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Isabela",
+        "#Mensagem"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2612.05,
+      "fim": 2645.03,
+      "capa_segundos": 13.92,
+      "titulo": "Felipe planeja mandar uma mensagem secreta para Isabela 😂",
+      "pergunta": "Será que ela vai responder?",
+      "legenda": "Felipe planeja mandar uma mensagem secreta para Isabela. Será que ela vai responder?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Felipe"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2659.02,
+      "fim": 2689.48,
+      "capa_segundos": 10.38,
+      "titulo": "Isabela decide entrar escondida nas redes sociais",
+      "pergunta": "Será que alguém vai descobrir?",
+      "legenda": "Isabela decide entrar escondida nas redes sociais. Será que alguém vai descobrir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Segredo",
+        "#Internet"
+      ]
+    },
+    "cena_62": {
+      "inicio": 2689.94,
+      "fim": 2728.4,
+      "capa_segundos": 12.96,
+      "titulo": "Isabela se irrita com as mensagens de Felipe 😂",
+      "pergunta": "Como ela vai encontrar Marina sem levantar suspeitas?",
+      "legenda": "Isabela se irrita com as mensagens de Felipe. Como ela vai encontrar Marina sem levantar suspeitas?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0.0,
+      "fim": 125.58,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 140.65,
+      "fim": 144.98,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 173.18,
+      "fim": 187.52,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 226.05,
+      "fim": 236.82,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 252.5,
+      "fim": 253.36,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 290.08,
+      "fim": 311.37,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 339.79,
+      "fim": 341.19,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 377.96,
+      "fim": 381.73,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 402.87,
+      "fim": 430.69,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 465.57,
+      "fim": 474.77,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 496.11,
+      "fim": 498.71,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 536.39,
+      "fim": 569.25,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 594.18,
+      "fim": 595.16,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 619.12,
+      "fim": 622.9,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 665.3,
+      "fim": 669.5,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 706.58,
+      "fim": 712.28,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 751.26,
+      "fim": 772.05,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 797.03,
+      "fim": 802.27,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 829.17,
+      "fim": 829.99,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 860.87,
+      "fim": 862.03,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 900.5,
+      "fim": 936.87,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 955.8,
+      "fim": 986.18,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1015.62,
+      "fim": 1029.47,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1047.57,
+      "fim": 1047.91,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1085.88,
+      "fim": 1105.5,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1121.1,
+      "fim": 1121.34,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1156.68,
+      "fim": 1238.72,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1256.24,
+      "fim": 1259.48,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1301.26,
+      "fim": 1308.62,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1335.18,
+      "fim": 1335.94,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1351.04,
+      "fim": 1369.56,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1396.34,
+      "fim": 1396.9,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1431.9,
+      "fim": 1448.71,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1465.93,
+      "fim": 1467.77,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1497.66,
+      "fim": 1497.98,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1538.74,
+      "fim": 1558.94,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1599.02,
+      "fim": 1620.16,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1642.18,
+      "fim": 1676.17,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1713.76,
+      "fim": 1736.83,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1774.89,
+      "fim": 1785.11,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1800.2,
+      "fim": 1831.45,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1866.79,
+      "fim": 1870.01,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1885.07,
+      "fim": 1906.04,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1922.66,
+      "fim": 1962.7,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 1981.72,
+      "fim": 1982.34,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2006.76,
+      "fim": 2007.7,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2045.07,
+      "fim": 2047.87,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2075.73,
+      "fim": 2077.39,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2121.39,
+      "fim": 2136.01,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2162.77,
+      "fim": 2186.16,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2216.0,
+      "fim": 2229.64,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2263.08,
+      "fim": 2289.03,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2320.44,
+      "fim": 2320.62,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2362.27,
+      "fim": 2383.51,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2411.3,
+      "fim": 2437.06,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2464.3,
+      "fim": 2483.37,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2512.77,
+      "fim": 2516.36,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2536.92,
+      "fim": 2537.34,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2568.59,
+      "fim": 2575.93,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2610.01,
+      "fim": 2612.05,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2645.03,
+      "fim": 2659.02,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2689.48,
+      "fim": 2689.94,
+      "motivo": "Intervalo fora da seleção narrativa: trecho sem fala reconhecida, transição ou diálogo introdutório de menor impacto."
+    },
+    {
+      "inicio": 2728.4,
+      "fim": 2734.565,
+      "motivo": "Encerramento após a última fala reconhecida."
+    }
+  ]
+}
