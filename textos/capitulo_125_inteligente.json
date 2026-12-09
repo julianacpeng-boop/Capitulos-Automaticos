@@ -1,0 +1,1154 @@
+{
+  "capitulo": 125,
+  "execucao": "48256647207",
+  "duracao": 2614.979,
+  "cenas": {
+    "cena_01": {
+      "inicio": 229.88,
+      "fim": 260.42,
+      "capa_segundos": 0,
+      "titulo": "Uma surpresa para Rebeca está sendo armada pelas costas de Otávio",
+      "pergunta": "O que estão planejando?",
+      "legenda": "Uma surpresa para Rebeca está sendo armada pelas costas de Otávio. O que estão planejando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Otavio",
+        "#Segredo"
+      ]
+    },
+    "cena_02": {
+      "inicio": 279.67,
+      "fim": 309.09,
+      "capa_segundos": 5,
+      "titulo": "Meire desconfia que a autorização dos meninos seja falsa 😱",
+      "pergunta": "Ela vai aceitar a carta?",
+      "legenda": "Meire desconfia que a autorização dos meninos seja falsa. Ela vai aceitar a carta?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Meire"
+      ]
+    },
+    "cena_03": {
+      "inicio": 309.43,
+      "fim": 337.02,
+      "capa_segundos": 3,
+      "titulo": "Os meninos imploram e Meire não cede",
+      "pergunta": "Como eles vão entrar?",
+      "legenda": "Os meninos imploram e Meire não cede. Como eles vão entrar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Cumplices",
+        "#Discussao"
+      ]
+    },
+    "cena_04": {
+      "inicio": 354.13,
+      "fim": 370.35,
+      "capa_segundos": 3,
+      "titulo": "O nervosismo antes do festival toma conta 😳",
+      "pergunta": "Ele vai conseguir se apresentar?",
+      "legenda": "O nervosismo antes do festival toma conta. Ele vai conseguir se apresentar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Festival"
+      ]
+    },
+    "cena_05": {
+      "inicio": 370.93,
+      "fim": 387.03,
+      "capa_segundos": 0,
+      "titulo": "O medo de subir ao palco fica cada vez maior",
+      "pergunta": "Você ficaria tão nervoso?",
+      "legenda": "O medo de subir ao palco fica cada vez maior. Você ficaria tão nervoso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Festival",
+        "#Medo",
+        "#Humor"
+      ]
+    },
+    "cena_06": {
+      "inicio": 387.59,
+      "fim": 407.07,
+      "capa_segundos": 8,
+      "titulo": "Marina exige uma apresentação e um anel de noivado 😳",
+      "pergunta": "Será que ele vai ganhar?",
+      "legenda": "Marina exige uma apresentação e um anel de noivado. Será que ele vai ganhar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Marina"
+      ]
+    },
+    "cena_07": {
+      "inicio": 413.29,
+      "fim": 454.31,
+      "capa_segundos": 18,
+      "titulo": "Os pretendentes de Laura brigam por causa da aposta",
+      "pergunta": "Quem vai vencer essa disputa?",
+      "legenda": "Os pretendentes de Laura brigam por causa da aposta. Quem vai vencer essa disputa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Laura",
+        "#Aposta",
+        "#Ciumes"
+      ]
+    },
+    "cena_08": {
+      "inicio": 496.1,
+      "fim": 527.76,
+      "capa_segundos": 15,
+      "titulo": "Isabela dispensa a companhia da família e deixa Rebeca preocupada 😳",
+      "pergunta": "Rebeca vai desconfiar?",
+      "legenda": "Isabela dispensa a companhia da família e deixa Rebeca preocupada. Rebeca vai desconfiar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_09": {
+      "inicio": 534.04,
+      "fim": 549.04,
+      "capa_segundos": 1,
+      "titulo": "Rebeca não entende a frieza da filha",
+      "pergunta": "Você acha que ela vai descobrir?",
+      "legenda": "Rebeca não entende a frieza da filha. Você acha que ela vai descobrir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Misterio"
+      ]
+    },
+    "cena_10": {
+      "inicio": 549.54,
+      "fim": 579.92,
+      "capa_segundos": 14,
+      "titulo": "Os meninos perdem a carona e culpam Meire 😳",
+      "pergunta": "Como vão sair do prédio?",
+      "legenda": "Os meninos perdem a carona e culpam Meire. Como vão sair do prédio?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Cumplices"
+      ]
+    },
+    "cena_11": {
+      "inicio": 581.32,
+      "fim": 627.5,
+      "capa_segundos": 18,
+      "titulo": "Laura recebe um convite para jantar em um lugar chique",
+      "pergunta": "Ela vai aceitar?",
+      "legenda": "Laura recebe um convite para jantar em um lugar chique. Ela vai aceitar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Laura",
+        "#Romance",
+        "#Convite"
+      ]
+    },
+    "cena_12": {
+      "inicio": 637.0,
+      "fim": 666.14,
+      "capa_segundos": 0,
+      "titulo": "Laura pede a opinião de Ofélio sobre seu pretendente 😳",
+      "pergunta": "Será que ele é confiável?",
+      "legenda": "Laura pede a opinião de Ofélio sobre seu pretendente. Será que ele é confiável?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Laura"
+      ]
+    },
+    "cena_13": {
+      "inicio": 666.92,
+      "fim": 694.32,
+      "capa_segundos": 14,
+      "titulo": "Ofélio revela a aposta pelo primeiro beijo de Laura",
+      "pergunta": "O que você faria no lugar dela?",
+      "legenda": "Ofélio revela a aposta pelo primeiro beijo de Laura. O que você faria no lugar dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Ofelio",
+        "#Laura",
+        "#Revelacao"
+      ]
+    },
+    "cena_14": {
+      "inicio": 706.29,
+      "fim": 737.11,
+      "capa_segundos": 0,
+      "titulo": "Isabela acusa Marina de fingir que perdeu a memória 😳",
+      "pergunta": "Marina vai contar a verdade?",
+      "legenda": "Isabela acusa Marina de fingir que perdeu a memória. Marina vai contar a verdade?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_15": {
+      "inicio": 757.67,
+      "fim": 796.01,
+      "capa_segundos": 0,
+      "titulo": "Safira chama Rebeca para uma reunião secreta sem Otávio",
+      "pergunta": "O que Safira está armando?",
+      "legenda": "Safira chama Rebeca para uma reunião secreta sem Otávio. O que Safira está armando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_16": {
+      "inicio": 798.81,
+      "fim": 825.71,
+      "capa_segundos": 0,
+      "titulo": "Safira comemora o plano enquanto Isabela vai à escola 👀",
+      "pergunta": "Será que o segredo vai durar?",
+      "legenda": "Safira comemora o plano enquanto Isabela vai à escola. Será que o segredo vai durar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_17": {
+      "inicio": 832.6,
+      "fim": 849.0,
+      "capa_segundos": 4,
+      "titulo": "Teo percebe que Antonela e Manuela estão estranhas",
+      "pergunta": "Ele vai descobrir a verdade?",
+      "legenda": "Teo percebe que Antonela e Manuela estão estranhas. Ele vai descobrir a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Teo",
+        "#Antonela",
+        "#Isabela"
+      ]
+    },
+    "cena_18": {
+      "inicio": 937.5,
+      "fim": 965.38,
+      "capa_segundos": 7,
+      "titulo": "Rebeca sai para resolver um assunto misterioso na cidade 😳",
+      "pergunta": "O que espera por Rebeca?",
+      "legenda": "Rebeca sai para resolver um assunto misterioso na cidade. O que espera por Rebeca?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Rebeca"
+      ]
+    },
+    "cena_19": {
+      "inicio": 978.02,
+      "fim": 1010.65,
+      "capa_segundos": 0,
+      "titulo": "Laura explode de raiva e promete se vingar dos três",
+      "pergunta": "Qual será a vingança de Laura?",
+      "legenda": "Laura explode de raiva e promete se vingar dos três. Qual será a vingança de Laura?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Laura",
+        "#Vinganca",
+        "#Ofelio"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1014.52,
+      "fim": 1059.4,
+      "capa_segundos": 11,
+      "titulo": "Navarro tenta conquistar Laura sem imaginar o que ela prepara 😳",
+      "pergunta": "Ele vai cair na armadilha?",
+      "legenda": "Navarro tenta conquistar Laura sem imaginar o que ela prepara. Ele vai cair na armadilha?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Navarro"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1069.08,
+      "fim": 1089.52,
+      "capa_segundos": 6,
+      "titulo": "Regina só pensa no dinheiro quando a menina reclama da garganta",
+      "pergunta": "Regina se importa com ela?",
+      "legenda": "Regina só pensa no dinheiro quando a menina reclama da garganta. Regina se importa com ela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Shows"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1098.26,
+      "fim": 1133.43,
+      "capa_segundos": 17,
+      "titulo": "Regina tenta convencer Manuela de que sua família a esqueceu 😳",
+      "pergunta": "Manuela vai acreditar nessa mentira?",
+      "legenda": "Regina tenta convencer Manuela de que sua família a esqueceu. Manuela vai acreditar nessa mentira?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Regina"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1144.72,
+      "fim": 1167.54,
+      "capa_segundos": 5,
+      "titulo": "Os meninos tentam distrair Dinho com uma barra de chocolate",
+      "pergunta": "Ele vai cair nessa?",
+      "legenda": "Os meninos tentam distrair Dinho com uma barra de chocolate. Ele vai cair nessa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Cumplices",
+        "#Humor"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1178.53,
+      "fim": 1201.4,
+      "capa_segundos": 8,
+      "titulo": "Dinho percebe tarde demais que caiu no truque do chocolate 😳",
+      "pergunta": "Você cairia nessa?",
+      "legenda": "Dinho percebe tarde demais que caiu no truque do chocolate. Você cairia nessa?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Dinho"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1213.04,
+      "fim": 1231.04,
+      "capa_segundos": 5,
+      "titulo": "Isabela esquece o lema da escola e tenta disfarçar",
+      "pergunta": "Os amigos vão desconfiar?",
+      "legenda": "Isabela esquece o lema da escola e tenta disfarçar. Os amigos vão desconfiar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Escola",
+        "#Segredo"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1236.02,
+      "fim": 1269.18,
+      "capa_segundos": 2,
+      "titulo": "Isabela entra em apuros ao ter de recitar o lema da escola 😳",
+      "pergunta": "Ela vai conseguir disfarçar?",
+      "legenda": "Isabela entra em apuros ao ter de recitar o lema da escola. Ela vai conseguir disfarçar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1282.62,
+      "fim": 1327.74,
+      "capa_segundos": 14,
+      "titulo": "Isabela inventa um lema e deixa a escola inteira confusa",
+      "pergunta": "Você teria percebido a troca?",
+      "legenda": "Isabela inventa um lema e deixa a escola inteira confusa. Você teria percebido a troca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Escola",
+        "#Confusao"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1346.36,
+      "fim": 1373.5,
+      "capa_segundos": 0,
+      "titulo": "Helena confronta Pedro por causa de Otávio 😡",
+      "pergunta": "Pedro ainda gosta de Rebeca?",
+      "legenda": "Helena confronta Pedro por causa de Otávio. Pedro ainda gosta de Rebeca?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Helena"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1374.92,
+      "fim": 1396.68,
+      "capa_segundos": 10,
+      "titulo": "Helena decide se afastar de Pedro de uma vez",
+      "pergunta": "Você faria o mesmo?",
+      "legenda": "Helena decide se afastar de Pedro de uma vez. Você faria o mesmo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Pedro",
+        "#Separacao"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1399.86,
+      "fim": 1421.4,
+      "capa_segundos": 6,
+      "titulo": "Helena anuncia que vai se mudar para a cidade 😳",
+      "pergunta": "Pedro vai aceitar a decisão?",
+      "legenda": "Helena anuncia que vai se mudar para a cidade. Pedro vai aceitar a decisão?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Helena"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1474.07,
+      "fim": 1501.41,
+      "capa_segundos": 4,
+      "titulo": "Safira surpreende Rebeca com as antigas namoradas de Otávio",
+      "pergunta": "Rebeca vai acreditar nelas?",
+      "legenda": "Safira surpreende Rebeca com as antigas namoradas de Otávio. Rebeca vai acreditar nelas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1503.56,
+      "fim": 1535.64,
+      "capa_segundos": 0,
+      "titulo": "Safira pede segredo e apresenta Rebeca às mulheres 😱",
+      "pergunta": "Qual é a verdadeira intenção dela?",
+      "legenda": "Safira pede segredo e apresenta Rebeca às mulheres. Qual é a verdadeira intenção dela?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Safira"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1544.1,
+      "fim": 1584.92,
+      "capa_segundos": 2,
+      "titulo": "O comportamento de Isabela divide os alunos e chama atenção",
+      "pergunta": "Ela vai acabar se entregando?",
+      "legenda": "O comportamento de Isabela divide os alunos e chama atenção. Ela vai acabar se entregando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Escola",
+        "#Segredo"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1598.02,
+      "fim": 1616.42,
+      "capa_segundos": 7,
+      "titulo": "Isabela enfrenta Omar quando ele desrespeita Teo 😡",
+      "pergunta": "Ela fez certo em defendê-lo?",
+      "legenda": "Isabela enfrenta Omar quando ele desrespeita Teo. Ela fez certo em defendê-lo?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Isabela"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1657.51,
+      "fim": 1698.17,
+      "capa_segundos": 31,
+      "titulo": "Pedro tenta convencer Helena a desistir da mudança",
+      "pergunta": "Ela deveria ficar?",
+      "legenda": "Pedro tenta convencer Helena a desistir da mudança. Ela deveria ficar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Pedro",
+        "#Mudanca"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1704.2,
+      "fim": 1750.43,
+      "capa_segundos": 0,
+      "titulo": "Helena rejeita os argumentos de Pedro para fazê-la ficar 😳",
+      "pergunta": "Pedro perdeu Helena de vez?",
+      "legenda": "Helena rejeita os argumentos de Pedro para fazê-la ficar. Pedro perdeu Helena de vez?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Helena"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1758.93,
+      "fim": 1781.53,
+      "capa_segundos": 7,
+      "titulo": "Safira tenta colocar Rebeca contra Otávio",
+      "pergunta": "Rebeca vai cair nessa conversa?",
+      "legenda": "Safira tenta colocar Rebeca contra Otávio. Rebeca vai cair nessa conversa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1785.91,
+      "fim": 1815.11,
+      "capa_segundos": 0,
+      "titulo": "As ex-namoradas fazem acusações contra Otávio 😳",
+      "pergunta": "Você acreditaria nesses relatos?",
+      "legenda": "As ex-namoradas fazem acusações contra Otávio. Você acreditaria nesses relatos?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Otavio"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1851.65,
+      "fim": 1866.65,
+      "capa_segundos": 5,
+      "titulo": "Manuela sofre longe de casa e teme ser esquecida",
+      "pergunta": "Quem vai ajudar Manuela?",
+      "legenda": "Manuela sofre longe de casa e teme ser esquecida. Quem vai ajudar Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Familia",
+        "#Saudade"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1878.29,
+      "fim": 1913.3,
+      "capa_segundos": 10,
+      "titulo": "Ofélio entrega um recado de Laura e a aposta continua 👀",
+      "pergunta": "Será que o plano de Laura vai funcionar?",
+      "legenda": "Ofélio entrega um recado de Laura e a aposta continua. Será que o plano de Laura vai funcionar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Ofelio"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1927.57,
+      "fim": 1944.15,
+      "capa_segundos": 7,
+      "titulo": "Regina cobra o dinheiro do show e Geraldo reage",
+      "pergunta": "Quem está escondendo a verdade?",
+      "legenda": "Regina cobra o dinheiro do show e Geraldo reage. Quem está escondendo a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Geraldo",
+        "#Dinheiro"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1944.81,
+      "fim": 1962.53,
+      "capa_segundos": 5,
+      "titulo": "Geraldo admite que precisa cobrir um rombo no banco 😳",
+      "pergunta": "O que Geraldo está escondendo?",
+      "legenda": "Geraldo admite que precisa cobrir um rombo no banco. O que Geraldo está escondendo?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Geraldo"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1963.59,
+      "fim": 1978.59,
+      "capa_segundos": 0,
+      "titulo": "Regina questiona o irmão e Geraldo perde a paciência",
+      "pergunta": "Regina vai descobrir o segredo?",
+      "legenda": "Regina questiona o irmão e Geraldo perde a paciência. Regina vai descobrir o segredo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Geraldo",
+        "#Segredo"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1992.3,
+      "fim": 2015.54,
+      "capa_segundos": 15,
+      "titulo": "Tum-Tum lamenta a solidão até receber uma visita 😢",
+      "pergunta": "Quem apareceu para ele?",
+      "legenda": "Tum-Tum lamenta a solidão até receber uma visita. Quem apareceu para ele?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2029.41,
+      "fim": 2072.28,
+      "capa_segundos": 1,
+      "titulo": "Dinho percebe que foi enganado e barra os meninos novamente",
+      "pergunta": "Como eles vão entrar?",
+      "legenda": "Dinho percebe que foi enganado e barra os meninos novamente. Como eles vão entrar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Cumplices",
+        "#Confusao"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2072.9,
+      "fim": 2110.36,
+      "capa_segundos": 26,
+      "titulo": "Dinho desconfia da ausência da tia Flora 😱",
+      "pergunta": "O segredo dos irmãos corre perigo?",
+      "legenda": "Dinho desconfia da ausência da tia Flora. O segredo dos irmãos corre perigo?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Dinho"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2126.07,
+      "fim": 2158.55,
+      "capa_segundos": 0,
+      "titulo": "Omar destrata Flora e reclama das proibições do pai",
+      "pergunta": "Omar passou dos limites?",
+      "legenda": "Omar destrata Flora e reclama das proibições do pai. Omar passou dos limites?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Flora",
+        "#Discussao"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2177.13,
+      "fim": 2206.63,
+      "capa_segundos": 3,
+      "titulo": "Sabrina implora para Isabela não roubar seu único amigo 😳",
+      "pergunta": "Isabela vai respeitar o pedido?",
+      "legenda": "Sabrina implora para Isabela não roubar seu único amigo. Isabela vai respeitar o pedido?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Sabrina"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2207.63,
+      "fim": 2239.05,
+      "capa_segundos": 16,
+      "titulo": "Isabela dispensa Sabrina e critica os moradores do vilarejo",
+      "pergunta": "Sabrina vai perceber a falsidade?",
+      "legenda": "Isabela dispensa Sabrina e critica os moradores do vilarejo. Sabrina vai perceber a falsidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Sabrina",
+        "#Vilarejo"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2244.92,
+      "fim": 2264.7,
+      "capa_segundos": 10,
+      "titulo": "Tum-Tum encara uma ameaça e teme virar comida 😱",
+      "pergunta": "Ele vai escapar dessa?",
+      "legenda": "Tum-Tum encara uma ameaça e teme virar comida. Ele vai escapar dessa?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2269.34,
+      "fim": 2296.08,
+      "capa_segundos": 8,
+      "titulo": "Os meninos perdem a paciência com Dinho do lado de fora",
+      "pergunta": "Quem vai salvar os meninos?",
+      "legenda": "Os meninos perdem a paciência com Dinho do lado de fora. Quem vai salvar os meninos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Cumplices",
+        "#Confusao"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2299.5,
+      "fim": 2329.66,
+      "capa_segundos": 5,
+      "titulo": "Uma adulta enfrenta Dinho pelas regras absurdas do condomínio 😡",
+      "pergunta": "Ela tem razão nessa discussão?",
+      "legenda": "Uma adulta enfrenta Dinho pelas regras absurdas do condomínio. Ela tem razão nessa discussão?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Dinho"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2330.82,
+      "fim": 2357.96,
+      "capa_segundos": 19,
+      "titulo": "Dinho é ameaçado com uma queixa na delegacia",
+      "pergunta": "Ele vai abrir o portão?",
+      "legenda": "Dinho é ameaçado com uma queixa na delegacia. Ele vai abrir o portão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Condominio",
+        "#Confronto"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2384.5,
+      "fim": 2401.24,
+      "capa_segundos": 8,
+      "titulo": "Os meninos comemoram a bronca que Dinho levou 😳",
+      "pergunta": "Dinho vai mudar de atitude?",
+      "legenda": "Os meninos comemoram a bronca que Dinho levou. Dinho vai mudar de atitude?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Dinho"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2401.82,
+      "fim": 2418.32,
+      "capa_segundos": 1,
+      "titulo": "Os meninos descobrem que Tum-Tum desapareceu",
+      "pergunta": "O gato tem algo a ver com isso?",
+      "legenda": "Os meninos descobrem que Tum-Tum desapareceu. O gato tem algo a ver com isso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#TumTum",
+        "#Cumplices",
+        "#Misterio"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2418.56,
+      "fim": 2433.56,
+      "capa_segundos": 0,
+      "titulo": "Os Cúmplices decidem interrogar o gato pelo sumiço de Tum-Tum 😳",
+      "pergunta": "O que aconteceu com Tum-Tum?",
+      "legenda": "Os Cúmplices decidem interrogar o gato pelo sumiço de Tum-Tum. O que aconteceu com Tum-Tum?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#TumTum"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2448.22,
+      "fim": 2472.86,
+      "capa_segundos": 16,
+      "titulo": "Vargas exagera nos elogios para conquistar Laura",
+      "pergunta": "Laura vai cair nessa cantada?",
+      "legenda": "Vargas exagera nos elogios para conquistar Laura. Laura vai cair nessa cantada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Vargas",
+        "#Laura",
+        "#Romance"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2481.8,
+      "fim": 2511.95,
+      "capa_segundos": 0,
+      "titulo": "Vargas surpreende Laura com um presente e um convite 😱",
+      "pergunta": "Ela vai aceitar sair com ele?",
+      "legenda": "Vargas surpreende Laura com um presente e um convite. Ela vai aceitar sair com ele?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Vargas"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2535.59,
+      "fim": 2567.65,
+      "capa_segundos": 22,
+      "titulo": "Omar planeja tocar o sino da igreja para irritar o vilarejo",
+      "pergunta": "Sabrina vai conseguir impedi-lo?",
+      "legenda": "Omar planeja tocar o sino da igreja para irritar o vilarejo. Sabrina vai conseguir impedi-lo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Sabrina",
+        "#Confusao"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2573.45,
+      "fim": 2602.03,
+      "capa_segundos": 5,
+      "titulo": "Omar promete transformar a vida do pai num inferno 😳",
+      "pergunta": "Até onde Omar vai chegar?",
+      "legenda": "Omar promete transformar a vida do pai num inferno. Até onde Omar vai chegar?",
+      "hashtags": [
+        "#novela",
+        "#ftv",
+        "#cumplicesdeumresgate",
+        "#Omar"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0.0,
+      "fim": 229.88,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 260.42,
+      "fim": 279.67,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 309.09,
+      "fim": 309.43,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 337.02,
+      "fim": 354.13,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 370.35,
+      "fim": 370.93,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 387.03,
+      "fim": 387.59,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 407.07,
+      "fim": 413.29,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 454.31,
+      "fim": 496.1,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 527.76,
+      "fim": 534.04,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 549.04,
+      "fim": 549.54,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 579.92,
+      "fim": 581.32,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 627.5,
+      "fim": 637.0,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 666.14,
+      "fim": 666.92,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 694.32,
+      "fim": 706.29,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 737.11,
+      "fim": 757.67,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 796.01,
+      "fim": 798.81,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 825.71,
+      "fim": 832.6,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 849.0,
+      "fim": 937.5,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 965.38,
+      "fim": 978.02,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1010.65,
+      "fim": 1014.52,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1059.4,
+      "fim": 1069.08,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 1089.52,
+      "fim": 1098.26,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1133.43,
+      "fim": 1144.72,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1167.54,
+      "fim": 1178.53,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1201.4,
+      "fim": 1213.04,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1231.04,
+      "fim": 1236.02,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1269.18,
+      "fim": 1282.62,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 1327.74,
+      "fim": 1346.36,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 1373.5,
+      "fim": 1374.92,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1396.68,
+      "fim": 1399.86,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1421.4,
+      "fim": 1474.07,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 1501.41,
+      "fim": 1503.56,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1535.64,
+      "fim": 1544.1,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1584.92,
+      "fim": 1598.02,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 1616.42,
+      "fim": 1657.51,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1698.17,
+      "fim": 1704.2,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1750.43,
+      "fim": 1758.93,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1781.53,
+      "fim": 1785.91,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1815.11,
+      "fim": 1851.65,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1866.65,
+      "fim": 1878.29,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1913.3,
+      "fim": 1927.57,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1944.15,
+      "fim": 1944.81,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1962.53,
+      "fim": 1963.59,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 1978.59,
+      "fim": 1992.3,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2015.54,
+      "fim": 2029.41,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2072.28,
+      "fim": 2072.9,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2110.36,
+      "fim": 2126.07,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2158.55,
+      "fim": 2177.13,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2206.63,
+      "fim": 2207.63,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2239.05,
+      "fim": 2244.92,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2264.7,
+      "fim": 2269.34,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2296.08,
+      "fim": 2299.5,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2329.66,
+      "fim": 2330.82,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2357.96,
+      "fim": 2384.5,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2401.24,
+      "fim": 2401.82,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2418.32,
+      "fim": 2418.56,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2433.56,
+      "fim": 2448.22,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2472.86,
+      "fim": 2481.8,
+      "motivo": "Intervalo sem fala reconhecida na transcrição"
+    },
+    {
+      "inicio": 2511.95,
+      "fim": 2535.59,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2567.65,
+      "fim": 2573.45,
+      "motivo": "Trecho de transição, diálogo de menor impacto ou pausa prolongada, selecionado pela transcrição"
+    },
+    {
+      "inicio": 2602.03,
+      "fim": 2614.979,
+      "motivo": "Encerramento sem fala reconhecida após o último diálogo selecionado"
+    }
+  ]
+}
