@@ -1,0 +1,1163 @@
+{
+  "capitulo": 133,
+  "execucao": "49489257055",
+  "duracao": 2670.535,
+  "cenas": {
+    "cena_01": {
+      "inicio": 70.38,
+      "fim": 87.7,
+      "capa_segundos": 3,
+      "titulo": "Uma produção para alguém especial",
+      "pergunta": "Quem será a pessoa especial?",
+      "legenda": "Uma produção para alguém especial. Quem será a pessoa especial?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Encontro",
+        "#Amigas",
+        "#Curiosidade"
+      ]
+    },
+    "cena_02": {
+      "inicio": 119.07,
+      "fim": 141.31,
+      "capa_segundos": 3,
+      "titulo": "Safira critica a paixão de Priscila por Joaquim 👀",
+      "pergunta": "Priscila deveria seguir o conselho da mãe?",
+      "legenda": "Safira critica a paixão de Priscila por Joaquim. Priscila deveria seguir o conselho da mãe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Safira"
+      ]
+    },
+    "cena_03": {
+      "inicio": 143.56,
+      "fim": 158.58,
+      "capa_segundos": 3,
+      "titulo": "Safira alerta a filha sobre os homens",
+      "pergunta": "Você concorda com Safira?",
+      "legenda": "Safira alerta a filha sobre os homens. Você concorda com Safira?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Priscila",
+        "#Conselho"
+      ]
+    },
+    "cena_04": {
+      "inicio": 193.64,
+      "fim": 212.35,
+      "capa_segundos": 3,
+      "titulo": "Isabela detona as roupas da irmã 👀",
+      "pergunta": "Qual look ela vai escolher?",
+      "legenda": "Isabela detona as roupas da irmã. Qual look ela vai escolher?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_05": {
+      "inicio": 216.35,
+      "fim": 236.4,
+      "capa_segundos": 3,
+      "titulo": "Isabela decide mudar o próprio estilo",
+      "pergunta": "Será que alguém vai desconfiar da mudança?",
+      "legenda": "Isabela decide mudar o próprio estilo. Será que alguém vai desconfiar da mudança?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Manuela",
+        "#Estilo"
+      ]
+    },
+    "cena_06": {
+      "inicio": 345.05,
+      "fim": 360.49,
+      "capa_segundos": 3,
+      "titulo": "Regina manda Manuela limpar a mansão 👀",
+      "pergunta": "O castigo vai ter o efeito que Regina espera?",
+      "legenda": "Regina manda Manuela limpar a mansão. O castigo vai ter o efeito que Regina espera?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Regina"
+      ]
+    },
+    "cena_07": {
+      "inicio": 432.42,
+      "fim": 466.88,
+      "capa_segundos": 3,
+      "titulo": "A falta da aliança de Otávio causa preocupação",
+      "pergunta": "Será que o casal ainda tem volta?",
+      "legenda": "A falta da aliança de Otávio causa preocupação. Será que o casal ainda tem volta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Rebeca",
+        "#Frederico"
+      ]
+    },
+    "cena_08": {
+      "inicio": 482.56,
+      "fim": 499.03,
+      "capa_segundos": 3,
+      "titulo": "Manuela enfrenta a maldade de Regina 👀",
+      "pergunta": "Regina vai pagar pelos seus atos?",
+      "legenda": "Manuela enfrenta a maldade de Regina. Regina vai pagar pelos seus atos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_09": {
+      "inicio": 505.28,
+      "fim": 533.4,
+      "capa_segundos": 3,
+      "titulo": "Regina tenta destruir a fé de Manuela",
+      "pergunta": "Manuela vai perder a esperança?",
+      "legenda": "Regina tenta destruir a fé de Manuela. Manuela vai perder a esperança?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Fe"
+      ]
+    },
+    "cena_10": {
+      "inicio": 534.64,
+      "fim": 555.6,
+      "capa_segundos": 3,
+      "titulo": "Manuela insiste que todos pagam pelos seus atos 👀",
+      "pergunta": "Regina vai ouvir o que Manuela disse?",
+      "legenda": "Manuela insiste que todos pagam pelos seus atos. Regina vai ouvir o que Manuela disse?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_11": {
+      "inicio": 572.89,
+      "fim": 596.81,
+      "capa_segundos": 3,
+      "titulo": "Isabela se recusa a trocar de roupa",
+      "pergunta": "Você gostou da mudança de visual?",
+      "legenda": "Isabela se recusa a trocar de roupa. Você gostou da mudança de visual?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Estilo"
+      ]
+    },
+    "cena_12": {
+      "inicio": 597.53,
+      "fim": 630.93,
+      "capa_segundos": 3,
+      "titulo": "Isabela rejeita até o bolo feito pela avó 👀",
+      "pergunta": "A família vai perceber que há algo errado?",
+      "legenda": "Isabela rejeita até o bolo feito pela avó. A família vai perceber que há algo errado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_13": {
+      "inicio": 635.46,
+      "fim": 656.44,
+      "capa_segundos": 3,
+      "titulo": "Rebeca não reconhece mais o jeito da filha",
+      "pergunta": "Será que Rebeca vai descobrir a verdade?",
+      "legenda": "Rebeca não reconhece mais o jeito da filha. Será que Rebeca vai descobrir a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Familia"
+      ]
+    },
+    "cena_14": {
+      "inicio": 665.49,
+      "fim": 683.09,
+      "capa_segundos": 3,
+      "titulo": "Otávio descobre o encontro com as ex-namoradas 👀",
+      "pergunta": "Como Otávio vai reagir à armação?",
+      "legenda": "Otávio descobre o encontro com as ex-namoradas. Como Otávio vai reagir à armação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Otavio"
+      ]
+    },
+    "cena_15": {
+      "inicio": 683.37,
+      "fim": 703.19,
+      "capa_segundos": 3,
+      "titulo": "Otávio fica indignado com Safira",
+      "pergunta": "Ele vai confrontar Safira?",
+      "legenda": "Otávio fica indignado com Safira. Ele vai confrontar Safira?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Safira",
+        "#Rebeca"
+      ]
+    },
+    "cena_16": {
+      "inicio": 703.47,
+      "fim": 718.47,
+      "capa_segundos": 3,
+      "titulo": "Frederico desmascara a intenção de Safira 👀",
+      "pergunta": "Você acha que ela queria mesmo ajudar?",
+      "legenda": "Frederico desmascara a intenção de Safira. Você acha que ela queria mesmo ajudar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Frederico"
+      ]
+    },
+    "cena_17": {
+      "inicio": 776.03,
+      "fim": 805.97,
+      "capa_segundos": 3,
+      "titulo": "Regina ameaça separar Manuela da família para sempre",
+      "pergunta": "Manuela conseguirá voltar para casa?",
+      "legenda": "Regina ameaça separar Manuela da família para sempre. Manuela conseguirá voltar para casa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Sandro"
+      ]
+    },
+    "cena_18": {
+      "inicio": 896.43,
+      "fim": 918.53,
+      "capa_segundos": 3,
+      "titulo": "Otávio confronta Safira sobre a reunião secreta 😱",
+      "pergunta": "Qual desculpa Safira vai inventar?",
+      "legenda": "Otávio confronta Safira sobre a reunião secreta. Qual desculpa Safira vai inventar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Otavio"
+      ]
+    },
+    "cena_19": {
+      "inicio": 918.83,
+      "fim": 941.83,
+      "capa_segundos": 3,
+      "titulo": "Safira tenta justificar a armação contra Rebeca",
+      "pergunta": "Você acredita nessa versão?",
+      "legenda": "Safira tenta justificar a armação contra Rebeca. Você acredita nessa versão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Otavio",
+        "#Rebeca"
+      ]
+    },
+    "cena_20": {
+      "inicio": 942.75,
+      "fim": 958.15,
+      "capa_segundos": 3,
+      "titulo": "Otávio perde a paciência e demite Safira 😱",
+      "pergunta": "Ela mereceu ser demitida?",
+      "legenda": "Otávio perde a paciência e demite Safira. Ela mereceu ser demitida?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Otavio"
+      ]
+    },
+    "cena_21": {
+      "inicio": 975.46,
+      "fim": 992.7,
+      "capa_segundos": 3,
+      "titulo": "Os meninos encontram uma carta importante",
+      "pergunta": "O que será que a carta revela?",
+      "legenda": "Os meninos encontram uma carta importante. O que será que a carta revela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Cumplices",
+        "#Flora",
+        "#Carta"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1000.21,
+      "fim": 1023.71,
+      "capa_segundos": 3,
+      "titulo": "Uma visita inesperada coloca os meninos em alerta 👀",
+      "pergunta": "Como eles vão lidar com a visita?",
+      "legenda": "Uma visita inesperada coloca os meninos em alerta. Como eles vão lidar com a visita?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Cumplices"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1028.02,
+      "fim": 1055.98,
+      "capa_segundos": 3,
+      "titulo": "Safira se revolta com a demissão",
+      "pergunta": "Otávio deveria voltar atrás?",
+      "legenda": "Safira se revolta com a demissão. Otávio deveria voltar atrás?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Otavio",
+        "#Demissao"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1060.8,
+      "fim": 1075.8,
+      "capa_segundos": 3,
+      "titulo": "Otávio questiona a amizade de Safira 👀",
+      "pergunta": "Ainda existe amizade depois disso?",
+      "legenda": "Otávio questiona a amizade de Safira. Ainda existe amizade depois disso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Otavio"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1078.48,
+      "fim": 1095.72,
+      "capa_segundos": 3,
+      "titulo": "Safira implora para não perder o emprego",
+      "pergunta": "Ela está realmente arrependida?",
+      "legenda": "Safira implora para não perder o emprego. Ela está realmente arrependida?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Otavio",
+        "#Desespero"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1095.76,
+      "fim": 1112.86,
+      "capa_segundos": 3,
+      "titulo": "Safira promete nunca mais decepcionar Otávio 👀",
+      "pergunta": "Você acreditaria nessa promessa?",
+      "legenda": "Safira promete nunca mais decepcionar Otávio. Você acreditaria nessa promessa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Safira"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1113.0,
+      "fim": 1142.43,
+      "capa_segundos": 3,
+      "titulo": "Otávio dá uma última chance a Safira",
+      "pergunta": "Ela vai cumprir a condição de Otávio?",
+      "legenda": "Otávio dá uma última chance a Safira. Ela vai cumprir a condição de Otávio?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Safira",
+        "#Rebeca"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1174.73,
+      "fim": 1189.73,
+      "capa_segundos": 3,
+      "titulo": "Isabela é chamada de mentirosa 👀",
+      "pergunta": "Quando a verdade vai aparecer?",
+      "legenda": "Isabela é chamada de mentirosa. Quando a verdade vai aparecer?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1191.33,
+      "fim": 1208.73,
+      "capa_segundos": 3,
+      "titulo": "A mudança de visual aumenta as suspeitas sobre Isabela",
+      "pergunta": "O novo estilo pode revelar a troca?",
+      "legenda": "A mudança de visual aumenta as suspeitas sobre Isabela. O novo estilo pode revelar a troca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Antonela",
+        "#Desconfianca"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1210.03,
+      "fim": 1230.67,
+      "capa_segundos": 3,
+      "titulo": "Antonela tenta descobrir o que Regina queria 👀",
+      "pergunta": "Por que ela está tão interessada?",
+      "legenda": "Antonela tenta descobrir o que Regina queria. Por que ela está tão interessada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Antonela"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1231.23,
+      "fim": 1252.32,
+      "capa_segundos": 3,
+      "titulo": "Isabela diz que não confia em Antonela",
+      "pergunta": "Ela deveria revelar sua identidade?",
+      "legenda": "Isabela diz que não confia em Antonela. Ela deveria revelar sua identidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Antonela",
+        "#Segredo"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1269.07,
+      "fim": 1290.18,
+      "capa_segundos": 3,
+      "titulo": "A irmã questiona a decisão de Helena 👀",
+      "pergunta": "Helena vai mesmo embora?",
+      "legenda": "A irmã questiona a decisão de Helena. Helena vai mesmo embora?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1290.52,
+      "fim": 1324.4,
+      "capa_segundos": 3,
+      "titulo": "Helena admite que precisa esquecer Pedro",
+      "pergunta": "Você entende a decisão dela?",
+      "legenda": "Helena admite que precisa esquecer Pedro. Você entende a decisão dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Pedro",
+        "#Amor"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1326.14,
+      "fim": 1348.1,
+      "capa_segundos": 3,
+      "titulo": "Os amigos estranham o novo visual de Isabela 👀",
+      "pergunta": "Será que eles vão perceber a troca?",
+      "legenda": "Os amigos estranham o novo visual de Isabela. Será que eles vão perceber a troca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1349.02,
+      "fim": 1364.16,
+      "capa_segundos": 3,
+      "titulo": "Isabela chama Rebeca de chata diante dos amigos",
+      "pergunta": "Por que ela trata Rebeca assim?",
+      "legenda": "Isabela chama Rebeca de chata diante dos amigos. Por que ela trata Rebeca assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Confronto"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1366.6,
+      "fim": 1381.88,
+      "capa_segundos": 3,
+      "titulo": "Os amigos descobrem que Helena está de partida 👀",
+      "pergunta": "Pedro ainda pode impedir a despedida?",
+      "legenda": "Os amigos descobrem que Helena está de partida. Pedro ainda pode impedir a despedida?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1388.65,
+      "fim": 1424.54,
+      "capa_segundos": 3,
+      "titulo": "Helena entrega um presente a Pedro",
+      "pergunta": "Ele vai gostar da surpresa?",
+      "legenda": "Helena entrega um presente a Pedro. Ele vai gostar da surpresa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Pedro",
+        "#Presente"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1448.67,
+      "fim": 1475.31,
+      "capa_segundos": 3,
+      "titulo": "Helena se decepciona com a reação de Pedro 👀",
+      "pergunta": "Pedro deveria ter reagido de outra forma?",
+      "legenda": "Helena se decepciona com a reação de Pedro. Pedro deveria ter reagido de outra forma?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1485.0,
+      "fim": 1511.22,
+      "capa_segundos": 3,
+      "titulo": "Pedro lamenta a saída de Helena",
+      "pergunta": "Ele vai perceber o que perdeu?",
+      "legenda": "Pedro lamenta a saída de Helena. Ele vai perceber o que perdeu?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Helena",
+        "#Saudade"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1514.44,
+      "fim": 1536.72,
+      "capa_segundos": 3,
+      "titulo": "Os meninos temem ser separados pelo assistente social 👀",
+      "pergunta": "Eles conseguirão continuar juntos?",
+      "legenda": "Os meninos temem ser separados pelo assistente social. Eles conseguirão continuar juntos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Cumplices"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1536.88,
+      "fim": 1554.94,
+      "capa_segundos": 3,
+      "titulo": "Os meninos tentam encontrar uma saída",
+      "pergunta": "O que eles deveriam fazer agora?",
+      "legenda": "Os meninos tentam encontrar uma saída. O que eles deveriam fazer agora?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Cumplices",
+        "#Flora",
+        "#Plano"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1555.42,
+      "fim": 1579.06,
+      "capa_segundos": 3,
+      "titulo": "A bagunça do apartamento vira um problema 👀",
+      "pergunta": "Eles vão conseguir arrumar tudo a tempo?",
+      "legenda": "A bagunça do apartamento vira um problema. Eles vão conseguir arrumar tudo a tempo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Cumplices"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1660.13,
+      "fim": 1694.13,
+      "capa_segundos": 3,
+      "titulo": "Uma declaração termina em rejeição",
+      "pergunta": "Você acha que ele confundiu os sinais?",
+      "legenda": "Uma declaração termina em rejeição. Você acha que ele confundiu os sinais?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Leticia",
+        "#Romance",
+        "#Desencontro"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1716.86,
+      "fim": 1742.02,
+      "capa_segundos": 3,
+      "titulo": "Safira explode de raiva após quase perder o emprego 👀",
+      "pergunta": "Ela vai assumir a responsabilidade pelo que fez?",
+      "legenda": "Safira explode de raiva após quase perder o emprego. Ela vai assumir a responsabilidade pelo que fez?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Safira"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1742.24,
+      "fim": 1765.64,
+      "capa_segundos": 3,
+      "titulo": "Thomas cobra o cargo e Safira perde o controle",
+      "pergunta": "Thomas vai conseguir a promoção?",
+      "legenda": "Thomas cobra o cargo e Safira perde o controle. Thomas vai conseguir a promoção?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Thomas",
+        "#Safira",
+        "#Discussao"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1903.26,
+      "fim": 1936.0,
+      "capa_segundos": 3,
+      "titulo": "As crianças imploram para Pedro impedir a partida de Helena 👀",
+      "pergunta": "Ele deveria tentar mais uma vez?",
+      "legenda": "As crianças imploram para Pedro impedir a partida de Helena. Ele deveria tentar mais uma vez?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Pedro"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1936.6,
+      "fim": 1966.16,
+      "capa_segundos": 3,
+      "titulo": "As crianças tentam convencer Helena a ficar",
+      "pergunta": "Será que elas vão mudar a decisão dela?",
+      "legenda": "As crianças tentam convencer Helena a ficar. Será que elas vão mudar a decisão dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Doris",
+        "#Banda"
+      ]
+    },
+    "cena_48": {
+      "inicio": 1966.32,
+      "fim": 1991.84,
+      "capa_segundos": 3,
+      "titulo": "Teo conta a Helena como Pedro está triste 👀",
+      "pergunta": "Ela vai dar outra chance a Pedro?",
+      "legenda": "Teo conta a Helena como Pedro está triste. Ela vai dar outra chance a Pedro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Teo"
+      ]
+    },
+    "cena_49": {
+      "inicio": 1992.22,
+      "fim": 2012.62,
+      "capa_segundos": 3,
+      "titulo": "Helena explica por que precisa ir embora",
+      "pergunta": "Você acha que a distância vai ajudar?",
+      "legenda": "Helena explica por que precisa ir embora. Você acha que a distância vai ajudar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Pedro",
+        "#Despedida"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2013.22,
+      "fim": 2037.64,
+      "capa_segundos": 3,
+      "titulo": "A banda consegue uma promessa de Helena 👀",
+      "pergunta": "Você gostou do acordo que fizeram?",
+      "legenda": "A banda consegue uma promessa de Helena. Você gostou do acordo que fizeram?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2084.06,
+      "fim": 2110.75,
+      "capa_segundos": 3,
+      "titulo": "Os amigos terminam a arrumação do apartamento",
+      "pergunta": "Será que está tudo pronto para a visita?",
+      "legenda": "Os amigos terminam a arrumação do apartamento. Será que está tudo pronto para a visita?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Cumplices",
+        "#Amigos",
+        "#Apartamento"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2111.29,
+      "fim": 2126.53,
+      "capa_segundos": 3,
+      "titulo": "Os meninos alertam Felipe para não estragar o plano 👀",
+      "pergunta": "Felipe conseguirá guardar o segredo?",
+      "legenda": "Os meninos alertam Felipe para não estragar o plano. Felipe conseguirá guardar o segredo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Felipe"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2126.53,
+      "fim": 2151.43,
+      "capa_segundos": 3,
+      "titulo": "Felipe troca a preocupação pela fome",
+      "pergunta": "Quem também ficaria pensando em comida?",
+      "legenda": "Felipe troca a preocupação pela fome. Quem também ficaria pensando em comida?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Cumplices",
+        "#Humor"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2156.09,
+      "fim": 2188.51,
+      "capa_segundos": 3,
+      "titulo": "Geraldo confronta Regina por deixar a prova ao alcance de Manuela 😱",
+      "pergunta": "Regina deveria ter tomado mais cuidado?",
+      "legenda": "Geraldo confronta Regina por deixar a prova ao alcance de Manuela. Regina deveria ter tomado mais cuidado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Geraldo"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2188.51,
+      "fim": 2212.33,
+      "capa_segundos": 3,
+      "titulo": "Geraldo teme que Manuela consiga escapar",
+      "pergunta": "O que acontecerá se ela continuar reagindo?",
+      "legenda": "Geraldo teme que Manuela consiga escapar. O que acontecerá se ela continuar reagindo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Geraldo",
+        "#Regina",
+        "#Manuela"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2212.61,
+      "fim": 2234.29,
+      "capa_segundos": 3,
+      "titulo": "Regina se revolta porque Manuela gostou do castigo 😱",
+      "pergunta": "O castigo saiu pela culatra?",
+      "legenda": "Regina se revolta porque Manuela gostou do castigo. O castigo saiu pela culatra?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Regina"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2240.77,
+      "fim": 2264.96,
+      "capa_segundos": 3,
+      "titulo": "Manuela teme nunca mais ver a família",
+      "pergunta": "Ela conseguirá reencontrar quem ama?",
+      "legenda": "Manuela teme nunca mais ver a família. Ela conseguirá reencontrar quem ama?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Esperanca",
+        "#Familia"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2495.76,
+      "fim": 2517.46,
+      "capa_segundos": 3,
+      "titulo": "Manuela acorda feliz depois de um sonho 👀",
+      "pergunta": "Será que o sonho vai se tornar realidade?",
+      "legenda": "Manuela acorda feliz depois de um sonho. Será que o sonho vai se tornar realidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2518.04,
+      "fim": 2544.05,
+      "capa_segundos": 3,
+      "titulo": "Regina exige que Manuela sirva o café da manhã",
+      "pergunta": "O que Regina vai aprontar desta vez?",
+      "legenda": "Regina exige que Manuela sirva o café da manhã. O que Regina vai aprontar desta vez?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Castigo"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2579.51,
+      "fim": 2608.62,
+      "capa_segundos": 3,
+      "titulo": "Isabela enfrenta a professora por causa do uniforme 👀",
+      "pergunta": "A diretora vai aceitar esse visual?",
+      "legenda": "Isabela enfrenta a professora por causa do uniforme. A diretora vai aceitar esse visual?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2633.04,
+      "fim": 2656.32,
+      "capa_segundos": 3,
+      "titulo": "Regina humilha Manuela durante o café da manhã",
+      "pergunta": "Até quando Manuela vai suportar esse tratamento?",
+      "legenda": "Regina humilha Manuela durante o café da manhã. Até quando Manuela vai suportar esse tratamento?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Confronto"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 70.38,
+      "motivo": "Recapitulação do final do capítulo 132 e transição para novo núcleo."
+    },
+    {
+      "inicio": 87.7,
+      "fim": 119.07,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 141.31,
+      "fim": 143.56,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 158.58,
+      "fim": 193.64,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 212.35,
+      "fim": 216.35,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 236.4,
+      "fim": 345.05,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 360.49,
+      "fim": 432.42,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 466.88,
+      "fim": 482.56,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 499.03,
+      "fim": 505.28,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 533.4,
+      "fim": 534.64,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 555.6,
+      "fim": 572.89,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 596.81,
+      "fim": 597.53,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 630.93,
+      "fim": 635.46,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 656.44,
+      "fim": 665.49,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 683.09,
+      "fim": 683.37,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 703.19,
+      "fim": 703.47,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 718.47,
+      "fim": 776.03,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 805.97,
+      "fim": 896.43,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 918.53,
+      "fim": 918.83,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 941.83,
+      "fim": 942.75,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 958.15,
+      "fim": 975.46,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 992.7,
+      "fim": 1000.21,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1023.71,
+      "fim": 1028.02,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1055.98,
+      "fim": 1060.8,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1075.8,
+      "fim": 1078.48,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1095.72,
+      "fim": 1095.76,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1112.86,
+      "fim": 1113.0,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1142.43,
+      "fim": 1174.73,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1189.73,
+      "fim": 1191.33,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1208.73,
+      "fim": 1210.03,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1230.67,
+      "fim": 1231.23,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1252.32,
+      "fim": 1269.07,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1290.18,
+      "fim": 1290.52,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1324.4,
+      "fim": 1326.14,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1348.1,
+      "fim": 1349.02,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1364.16,
+      "fim": 1366.6,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1381.88,
+      "fim": 1388.65,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1424.54,
+      "fim": 1448.67,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1475.31,
+      "fim": 1485.0,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1511.22,
+      "fim": 1514.44,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1536.72,
+      "fim": 1536.88,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1554.94,
+      "fim": 1555.42,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1579.06,
+      "fim": 1660.13,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1694.13,
+      "fim": 1716.86,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1742.02,
+      "fim": 1742.24,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1765.64,
+      "fim": 1903.26,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1936.0,
+      "fim": 1936.6,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1966.16,
+      "fim": 1966.32,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1991.84,
+      "fim": 1992.22,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2012.62,
+      "fim": 2013.22,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2037.64,
+      "fim": 2084.06,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2110.75,
+      "fim": 2111.29,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2151.43,
+      "fim": 2156.09,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2212.33,
+      "fim": 2212.61,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2234.29,
+      "fim": 2240.77,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2264.96,
+      "fim": 2495.76,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2517.46,
+      "fim": 2518.04,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2544.05,
+      "fim": 2579.51,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2608.62,
+      "fim": 2633.04,
+      "motivo": "Pausa, transição, música ou trecho de menor interesse narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2656.32,
+      "fim": 2670.535,
+      "motivo": "Encerramento sem diálogo reconhecido."
+    }
+  ]
+}
