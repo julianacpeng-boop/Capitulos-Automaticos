@@ -1,0 +1,1097 @@
+{
+  "capitulo": 136,
+  "execucao": "50383598575",
+  "duracao": 2711.957,
+  "cenas": {
+    "cena_01": {
+      "inicio": 100.77,
+      "fim": 118.81,
+      "capa_segundos": 3,
+      "titulo": "Regina reclama da internação de Manuela",
+      "pergunta": "Por que Geraldo só pensa na banda?",
+      "legenda": "Regina reclama da internação de Manuela. Por que Geraldo só pensa na banda?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Hospital"
+      ]
+    },
+    "cena_02": {
+      "inicio": 123.46,
+      "fim": 146.98,
+      "capa_segundos": 3,
+      "titulo": "A banda decide trocar a vocalista 👀",
+      "pergunta": "Priscila vai dar conta sozinha?",
+      "legenda": "A banda decide trocar a vocalista. Priscila vai dar conta sozinha?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_03": {
+      "inicio": 189.34,
+      "fim": 233.6,
+      "capa_segundos": 3,
+      "titulo": "Letícia convida o rapaz para o cinema e recebe um fora",
+      "pergunta": "Por que ele recusou o convite?",
+      "legenda": "Letícia convida o rapaz para o cinema e recebe um fora. Por que ele recusou o convite?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Leticia",
+        "#Convite",
+        "#Romance"
+      ]
+    },
+    "cena_04": {
+      "inicio": 254.8,
+      "fim": 274.14,
+      "capa_segundos": 3,
+      "titulo": "Rebeca se assusta com o peixe cru 👀",
+      "pergunta": "Você também estranharia o sashimi?",
+      "legenda": "Rebeca se assusta com o peixe cru. Você também estranharia o sashimi?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Rebeca"
+      ]
+    },
+    "cena_05": {
+      "inicio": 278.13,
+      "fim": 307.57,
+      "capa_segundos": 3,
+      "titulo": "Rebeca fica com vergonha no restaurante",
+      "pergunta": "Você experimentaria algo novo assim?",
+      "legenda": "Rebeca fica com vergonha no restaurante. Você experimentaria algo novo assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Otavio",
+        "#Restaurante"
+      ]
+    },
+    "cena_06": {
+      "inicio": 357.92,
+      "fim": 374.98,
+      "capa_segundos": 3,
+      "titulo": "Manuela recebe um alerta depois do susto no hospital 👀",
+      "pergunta": "Será que ela vai se recuperar logo?",
+      "legenda": "Manuela recebe um alerta depois do susto no hospital. Será que ela vai se recuperar logo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_07": {
+      "inicio": 379.95,
+      "fim": 408.11,
+      "capa_segundos": 3,
+      "titulo": "Regina ameaça Manuela até no hospital",
+      "pergunta": "Como Manuela pode escapar dessa vigilância?",
+      "legenda": "Regina ameaça Manuela até no hospital. Como Manuela pode escapar dessa vigilância?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Regina",
+        "#Manuela",
+        "#Ameaca"
+      ]
+    },
+    "cena_08": {
+      "inicio": 445.72,
+      "fim": 478.38,
+      "capa_segundos": 3,
+      "titulo": "Omar apresenta músicas à falsa Manuela 👀",
+      "pergunta": "Será que Isabela está gostando da companhia dele?",
+      "legenda": "Omar apresenta músicas à falsa Manuela. Será que Isabela está gostando da companhia dele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Omar"
+      ]
+    },
+    "cena_09": {
+      "inicio": 491.73,
+      "fim": 510.58,
+      "capa_segundos": 3,
+      "titulo": "Mateus vê Manuela bem perto de Omar",
+      "pergunta": "Teo deveria ficar preocupado?",
+      "legenda": "Mateus vê Manuela bem perto de Omar. Teo deveria ficar preocupado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Mateus",
+        "#Teo",
+        "#Omar"
+      ]
+    },
+    "cena_10": {
+      "inicio": 516.49,
+      "fim": 532.61,
+      "capa_segundos": 3,
+      "titulo": "Omar faz uma piada cruel com Teo 😱",
+      "pergunta": "Você acha que ele passou dos limites?",
+      "legenda": "Omar faz uma piada cruel com Teo. Você acha que ele passou dos limites?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Omar"
+      ]
+    },
+    "cena_11": {
+      "inicio": 570.64,
+      "fim": 615.02,
+      "capa_segundos": 3,
+      "titulo": "Otávio faz uma declaração durante o almoço",
+      "pergunta": "Será que Rebeca vai experimentar outro prato?",
+      "legenda": "Otávio faz uma declaração durante o almoço. Será que Rebeca vai experimentar outro prato?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Rebeca",
+        "#Romance"
+      ]
+    },
+    "cena_12": {
+      "inicio": 628.12,
+      "fim": 653.86,
+      "capa_segundos": 3,
+      "titulo": "Helena descobre os desafios do trabalho no zoológico 👀",
+      "pergunta": "Ela está preparada para essa nova fase?",
+      "legenda": "Helena descobre os desafios do trabalho no zoológico. Ela está preparada para essa nova fase?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_13": {
+      "inicio": 727.19,
+      "fim": 763.35,
+      "capa_segundos": 3,
+      "titulo": "Safira vê Rebeca e Otávio voltarem do almoço",
+      "pergunta": "O que Safira achou desse encontro?",
+      "legenda": "Safira vê Rebeca e Otávio voltarem do almoço. O que Safira achou desse encontro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_14": {
+      "inicio": 764.55,
+      "fim": 790.63,
+      "capa_segundos": 3,
+      "titulo": "Rebeca confunde os nomes dos pratos japoneses 👀",
+      "pergunta": "Você já passou por uma situação assim?",
+      "legenda": "Rebeca confunde os nomes dos pratos japoneses. Você já passou por uma situação assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Rebeca"
+      ]
+    },
+    "cena_15": {
+      "inicio": 791.25,
+      "fim": 818.16,
+      "capa_segundos": 3,
+      "titulo": "Rebeca convida Safira para almoçar com o casal",
+      "pergunta": "Safira aceitaria mesmo esse convite?",
+      "legenda": "Rebeca convida Safira para almoçar com o casal. Safira aceitaria mesmo esse convite?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Safira",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_16": {
+      "inicio": 825.02,
+      "fim": 866.31,
+      "capa_segundos": 3,
+      "titulo": "A banda recebe a notícia da pneumonia 👀",
+      "pergunta": "Os amigos vão conseguir visitar Manuela?",
+      "legenda": "A banda recebe a notícia da pneumonia. Os amigos vão conseguir visitar Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Banda"
+      ]
+    },
+    "cena_17": {
+      "inicio": 880.33,
+      "fim": 905.58,
+      "capa_segundos": 3,
+      "titulo": "Joaquim pede flores para uma garota",
+      "pergunta": "Será que ela vai gostar da surpresa?",
+      "legenda": "Joaquim pede flores para uma garota. Será que ela vai gostar da surpresa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Joaquim",
+        "#Flores",
+        "#Romance"
+      ]
+    },
+    "cena_18": {
+      "inicio": 913.23,
+      "fim": 955.39,
+      "capa_segundos": 3,
+      "titulo": "Mateus perde a paciência com as provocações de Omar 👀",
+      "pergunta": "Será que Manuela gosta de Omar?",
+      "legenda": "Mateus perde a paciência com as provocações de Omar. Será que Manuela gosta de Omar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Mateus"
+      ]
+    },
+    "cena_19": {
+      "inicio": 958.36,
+      "fim": 981.8,
+      "capa_segundos": 3,
+      "titulo": "Isabela tenta tranquilizar Teo depois da provocação",
+      "pergunta": "Você acredita que ela valoriza essa amizade?",
+      "legenda": "Isabela tenta tranquilizar Teo depois da provocação. Você acredita que ela valoriza essa amizade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Teo",
+        "#Amizade"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1009.84,
+      "fim": 1034.1,
+      "capa_segundos": 3,
+      "titulo": "Dinho reencontra Helena e pergunta pelo apartamento 👀",
+      "pergunta": "Por que ela desistiu de morar no condomínio?",
+      "legenda": "Dinho reencontra Helena e pergunta pelo apartamento. Por que ela desistiu de morar no condomínio?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Dinho"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1035.28,
+      "fim": 1068.88,
+      "capa_segundos": 3,
+      "titulo": "Helena revela que disseram que o apartamento estava ocupado",
+      "pergunta": "Quem atrapalhou os planos de Dinho?",
+      "legenda": "Helena revela que disseram que o apartamento estava ocupado. Quem atrapalhou os planos de Dinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Dinho",
+        "#Apartamento"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1150.68,
+      "fim": 1188.78,
+      "capa_segundos": 3,
+      "titulo": "Os amigos denunciam a crueldade de Regina 😱",
+      "pergunta": "Como eles vão proteger Manuela?",
+      "legenda": "Os amigos denunciam a crueldade de Regina. Como eles vão proteger Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Regina"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1225.98,
+      "fim": 1256.84,
+      "capa_segundos": 3,
+      "titulo": "Fred comemora a reconciliação de Rebeca e Otávio",
+      "pergunta": "Você acha que ele ajudou o casal?",
+      "legenda": "Fred comemora a reconciliação de Rebeca e Otávio. Você acha que ele ajudou o casal?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Frederico",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1306.26,
+      "fim": 1328.02,
+      "capa_segundos": 3,
+      "titulo": "Fred alerta Rebeca sobre o ciúme de Safira 👀",
+      "pergunta": "Safira ainda gosta de Otávio?",
+      "legenda": "Fred alerta Rebeca sobre o ciúme de Safira. Safira ainda gosta de Otávio?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Safira"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1331.26,
+      "fim": 1364.7,
+      "capa_segundos": 3,
+      "titulo": "Otávio revela a demissão do diretor financeiro",
+      "pergunta": "Thomas vai aproveitar essa oportunidade?",
+      "legenda": "Otávio revela a demissão do diretor financeiro. Thomas vai aproveitar essa oportunidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Otavio",
+        "#Thomas",
+        "#Empresa"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1364.86,
+      "fim": 1398.49,
+      "capa_segundos": 3,
+      "titulo": "Thomas recebe a chance de assumir a diretoria 👀",
+      "pergunta": "Ele vai conseguir provar que merece o cargo?",
+      "legenda": "Thomas recebe a chance de assumir a diretoria. Ele vai conseguir provar que merece o cargo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Thomas"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1405.47,
+      "fim": 1432.58,
+      "capa_segundos": 3,
+      "titulo": "Joaquim surpreende Manuela com flores",
+      "pergunta": "Você gostou da atitude dele?",
+      "legenda": "Joaquim surpreende Manuela com flores. Você gostou da atitude dele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Joaquim",
+        "#Manuela",
+        "#Hospital"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1434.28,
+      "fim": 1479.26,
+      "capa_segundos": 3,
+      "titulo": "Os amigos são obrigados a sair do quarto de Manuela 👀",
+      "pergunta": "O que Joaquim pretende fazer para protegê-la?",
+      "legenda": "Os amigos são obrigados a sair do quarto de Manuela. O que Joaquim pretende fazer para protegê-la?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1487.93,
+      "fim": 1518.53,
+      "capa_segundos": 3,
+      "titulo": "Helena comemora o novo emprego",
+      "pergunta": "Você teria coragem de trabalhar com animais selvagens?",
+      "legenda": "Helena comemora o novo emprego. Você teria coragem de trabalhar com animais selvagens?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Rebeca",
+        "#Zoologico"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1520.19,
+      "fim": 1539.73,
+      "capa_segundos": 3,
+      "titulo": "Helena revela que pegou carona de moto 👀",
+      "pergunta": "Como Rebeca vai reagir à novidade?",
+      "legenda": "Helena revela que pegou carona de moto. Como Rebeca vai reagir à novidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1541.71,
+      "fim": 1579.99,
+      "capa_segundos": 3,
+      "titulo": "Rebeca alerta Helena sobre Fausto",
+      "pergunta": "Helena está fugindo dos próprios sentimentos?",
+      "legenda": "Rebeca alerta Helena sobre Fausto. Helena está fugindo dos próprios sentimentos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Helena",
+        "#Fausto"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1582.29,
+      "fim": 1614.56,
+      "capa_segundos": 3,
+      "titulo": "Helena admite que ainda ama Pedro 👀",
+      "pergunta": "Ela vai conseguir esquecê-lo?",
+      "legenda": "Helena admite que ainda ama Pedro. Ela vai conseguir esquecê-lo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Helena"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1626.52,
+      "fim": 1648.3,
+      "capa_segundos": 3,
+      "titulo": "Fred provoca a colega por causa de um pacote",
+      "pergunta": "Será curiosidade ou ciúmes?",
+      "legenda": "Fred provoca a colega por causa de um pacote. Será curiosidade ou ciúmes?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Frederico",
+        "#Ciumes",
+        "#Humor"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1648.8,
+      "fim": 1673.86,
+      "capa_segundos": 3,
+      "titulo": "Thomas estraga a alegria de Fred com uma notícia 👀",
+      "pergunta": "O que ele pretende mudar na empresa?",
+      "legenda": "Thomas estraga a alegria de Fred com uma notícia. O que ele pretende mudar na empresa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Thomas"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1675.72,
+      "fim": 1696.56,
+      "capa_segundos": 3,
+      "titulo": "Thomas anuncia que vai assumir o cargo financeiro",
+      "pergunta": "Será que os colegas vão aceitar essa mudança?",
+      "legenda": "Thomas anuncia que vai assumir o cargo financeiro. Será que os colegas vão aceitar essa mudança?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Thomas",
+        "#Diretoria",
+        "#Empresa"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1702.64,
+      "fim": 1730.84,
+      "capa_segundos": 3,
+      "titulo": "Os colegas ficam em choque com a notícia de Thomas 😱",
+      "pergunta": "Você também desconfiaria dessa promoção?",
+      "legenda": "Os colegas ficam em choque com a notícia de Thomas. Você também desconfiaria dessa promoção?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Thomas"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1784.06,
+      "fim": 1818.84,
+      "capa_segundos": 3,
+      "titulo": "Dinho confronta Meire por afastar Helena",
+      "pergunta": "Meire tinha o direito de decidir por ele?",
+      "legenda": "Dinho confronta Meire por afastar Helena. Meire tinha o direito de decidir por ele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Meire",
+        "#Helena"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1820.16,
+      "fim": 1837.5,
+      "capa_segundos": 3,
+      "titulo": "Dinho acusa Meire de acabar com sua chance de namorar 😱",
+      "pergunta": "Será que ele vai parar de obedecer à tia?",
+      "legenda": "Dinho acusa Meire de acabar com sua chance de namorar. Será que ele vai parar de obedecer à tia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Dinho"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1844.66,
+      "fim": 1862.8,
+      "capa_segundos": 3,
+      "titulo": "Meire reclama que Dinho saiu batendo a porta",
+      "pergunta": "Ele fez bem em enfrentar a tia?",
+      "legenda": "Meire reclama que Dinho saiu batendo a porta. Ele fez bem em enfrentar a tia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Dinho",
+        "#Bartolomeu"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1863.06,
+      "fim": 1899.16,
+      "capa_segundos": 3,
+      "titulo": "Regina se irrita com perguntas sobre a doença de Manuela 👀",
+      "pergunta": "O médico vai desconfiar da versão dela?",
+      "legenda": "Regina se irrita com perguntas sobre a doença de Manuela. O médico vai desconfiar da versão dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Regina"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1948.49,
+      "fim": 1966.03,
+      "capa_segundos": 3,
+      "titulo": "Pedro recebe o livro devolvido por Helena",
+      "pergunta": "Será que ele ainda sente falta dela?",
+      "legenda": "Pedro recebe o livro devolvido por Helena. Será que ele ainda sente falta dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Helena",
+        "#Saudade"
+      ]
+    },
+    "cena_42": {
+      "inicio": 2020.73,
+      "fim": 2041.64,
+      "capa_segundos": 3,
+      "titulo": "Dinho planeja dar o troco em Meire 👀",
+      "pergunta": "O que vai acontecer com Bartolomeu?",
+      "legenda": "Dinho planeja dar o troco em Meire. O que vai acontecer com Bartolomeu?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Dinho"
+      ]
+    },
+    "cena_43": {
+      "inicio": 2042.56,
+      "fim": 2068.72,
+      "capa_segundos": 3,
+      "titulo": "Bartolomeu desconfia da armadilha de Dinho",
+      "pergunta": "Ele vai resistir ao petisco?",
+      "legenda": "Bartolomeu desconfia da armadilha de Dinho. Ele vai resistir ao petisco?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Bartolomeu",
+        "#Dinho",
+        "#Armadilha"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2106.44,
+      "fim": 2140.24,
+      "capa_segundos": 3,
+      "titulo": "Isabela critica a igreja e os moradores 👀",
+      "pergunta": "Por que ela está provocando todo mundo?",
+      "legenda": "Isabela critica a igreja e os moradores. Por que ela está provocando todo mundo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2141.26,
+      "fim": 2179.36,
+      "capa_segundos": 3,
+      "titulo": "Isabela insiste que o pastor deveria cobrar dinheiro",
+      "pergunta": "Você concorda com a resposta do pastor?",
+      "legenda": "Isabela insiste que o pastor deveria cobrar dinheiro. Você concorda com a resposta do pastor?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Pastor",
+        "#Dizimo"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2179.66,
+      "fim": 2198.66,
+      "capa_segundos": 3,
+      "titulo": "Isabela insiste na reforma e irrita os amigos 👀",
+      "pergunta": "Ela vai conseguir esconder sua identidade?",
+      "legenda": "Isabela insiste na reforma e irrita os amigos. Ela vai conseguir esconder sua identidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2225.24,
+      "fim": 2241.24,
+      "capa_segundos": 3,
+      "titulo": "Os fiéis fazem pedidos durante a oração",
+      "pergunta": "Será que vão perceber a mudança de Manuela?",
+      "legenda": "Os fiéis fazem pedidos durante a oração. Será que vão perceber a mudança de Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Oracao",
+        "#Pastor"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2338.56,
+      "fim": 2370.42,
+      "capa_segundos": 3,
+      "titulo": "Isabela insiste que a igreja precisa de reforma 👀",
+      "pergunta": "Como o pastor vai responder?",
+      "legenda": "Isabela insiste que a igreja precisa de reforma. Como o pastor vai responder?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2371.18,
+      "fim": 2399.48,
+      "capa_segundos": 3,
+      "titulo": "Isabela critica a decoração da igreja",
+      "pergunta": "Ela está exagerando nas críticas?",
+      "legenda": "Isabela critica a decoração da igreja. Ela está exagerando nas críticas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Pastor",
+        "#Dizimo"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2400.42,
+      "fim": 2431.38,
+      "capa_segundos": 3,
+      "titulo": "O pastor explica a verdadeira finalidade do dízimo 👀",
+      "pergunta": "O que você achou da lição dele?",
+      "legenda": "O pastor explica a verdadeira finalidade do dízimo. O que você achou da lição dele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Pastor"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2449.11,
+      "fim": 2492.85,
+      "capa_segundos": 3,
+      "titulo": "Ofélio surpreende Manuela no hospital",
+      "pergunta": "Você também gostaria de ter um amigo assim?",
+      "legenda": "Ofélio surpreende Manuela no hospital. Você também gostaria de ter um amigo assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Ofelio",
+        "#Manuela",
+        "#Hospital"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2496.65,
+      "fim": 2513.25,
+      "capa_segundos": 3,
+      "titulo": "Manuela ganha uma noite de filme e pipoca 👀",
+      "pergunta": "O carinho de Ofélio vai animá-la?",
+      "legenda": "Manuela ganha uma noite de filme e pipoca. O carinho de Ofélio vai animá-la?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Manuela"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2541.36,
+      "fim": 2562.09,
+      "capa_segundos": 3,
+      "titulo": "Pedro tenta esconder a própria tristeza",
+      "pergunta": "Será que ele sente falta de Helena?",
+      "legenda": "Pedro tenta esconder a própria tristeza. Será que ele sente falta de Helena?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Pedro",
+        "#Helena",
+        "#Familia"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2564.41,
+      "fim": 2591.83,
+      "capa_segundos": 3,
+      "titulo": "Pedro ouve que Helena fará muita falta 👀",
+      "pergunta": "Será que ele vai atrás dela?",
+      "legenda": "Pedro ouve que Helena fará muita falta. Será que ele vai atrás dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Pedro"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2596.18,
+      "fim": 2621.22,
+      "capa_segundos": 3,
+      "titulo": "Antonela aparece com um chá para os irmãos",
+      "pergunta": "Será que eles vão conseguir descansar?",
+      "legenda": "Antonela aparece com um chá para os irmãos. Será que eles vão conseguir descansar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Antonela",
+        "#Pedro",
+        "#Familia"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2632.86,
+      "fim": 2656.84,
+      "capa_segundos": 3,
+      "titulo": "Meire começa a procurar Bartolomeu 👀",
+      "pergunta": "Onde será que o gato foi parar?",
+      "legenda": "Meire começa a procurar Bartolomeu. Onde será que o gato foi parar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Meire"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2659.76,
+      "fim": 2682.52,
+      "capa_segundos": 3,
+      "titulo": "Meire encontra Bartolomeu debaixo do sofá",
+      "pergunta": "Será que ela vai conseguir tirá-lo dali?",
+      "legenda": "Meire encontra Bartolomeu debaixo do sofá. Será que ela vai conseguir tirá-lo dali?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Bartolomeu",
+        "#Suspense"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 100.77,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 118.81,
+      "fim": 123.46,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 146.98,
+      "fim": 189.34,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 233.6,
+      "fim": 254.8,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 274.14,
+      "fim": 278.13,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 307.57,
+      "fim": 357.92,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 374.98,
+      "fim": 379.95,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 408.11,
+      "fim": 445.72,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 478.38,
+      "fim": 491.73,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 510.58,
+      "fim": 516.49,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 532.61,
+      "fim": 570.64,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 615.02,
+      "fim": 628.12,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 653.86,
+      "fim": 727.19,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 763.35,
+      "fim": 764.55,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 790.63,
+      "fim": 791.25,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 818.16,
+      "fim": 825.02,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 866.31,
+      "fim": 880.33,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 905.58,
+      "fim": 913.23,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 955.39,
+      "fim": 958.36,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 981.8,
+      "fim": 1009.84,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1034.1,
+      "fim": 1035.28,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1068.88,
+      "fim": 1150.68,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1188.78,
+      "fim": 1225.98,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1256.84,
+      "fim": 1306.26,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1328.02,
+      "fim": 1331.26,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1364.7,
+      "fim": 1364.86,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1398.49,
+      "fim": 1405.47,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1432.58,
+      "fim": 1434.28,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1479.26,
+      "fim": 1487.93,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1518.53,
+      "fim": 1520.19,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1539.73,
+      "fim": 1541.71,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1579.99,
+      "fim": 1582.29,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1614.56,
+      "fim": 1626.52,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1648.3,
+      "fim": 1648.8,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1673.86,
+      "fim": 1675.72,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1696.56,
+      "fim": 1702.64,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1730.84,
+      "fim": 1784.06,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1818.84,
+      "fim": 1820.16,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1837.5,
+      "fim": 1844.66,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1862.8,
+      "fim": 1863.06,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1899.16,
+      "fim": 1948.49,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 1966.03,
+      "fim": 2020.73,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2041.64,
+      "fim": 2042.56,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2068.72,
+      "fim": 2106.44,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2140.24,
+      "fim": 2141.26,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2179.36,
+      "fim": 2179.66,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2198.66,
+      "fim": 2225.24,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2241.24,
+      "fim": 2338.56,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2370.42,
+      "fim": 2371.18,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2399.48,
+      "fim": 2400.42,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2431.38,
+      "fim": 2449.11,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2492.85,
+      "fim": 2496.65,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2513.25,
+      "fim": 2541.36,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2562.09,
+      "fim": 2564.41,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2591.83,
+      "fim": 2596.18,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2621.22,
+      "fim": 2632.86,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2656.84,
+      "fim": 2659.76,
+      "motivo": "Abertura, transição ou diálogo de menor impacto; seleção narrativa baseada na transcrição."
+    },
+    {
+      "inicio": 2682.52,
+      "fim": 2711.957,
+      "motivo": "Encerramento com fala pouco inteligível ou sem diálogo selecionado."
+    }
+  ]
+}
