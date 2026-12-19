@@ -1,0 +1,1154 @@
+{
+  "capitulo": 137,
+  "execucao": "50503000818",
+  "duracao": 2698.863,
+  "cenas": {
+    "cena_01": {
+      "inicio": 245.25,
+      "fim": 273.42,
+      "capa_segundos": 3,
+      "titulo": "Uma ameaça de unhada e o gato preso no sofá",
+      "pergunta": "Será que ela vai conseguir tirar o gato daí?",
+      "legenda": "Uma ameaça de unhada e o gato preso no sofá. Será que ela vai conseguir tirar o gato daí?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#meire",
+        "#bartolomeu",
+        "#confusao"
+      ]
+    },
+    "cena_02": {
+      "inicio": 284.18,
+      "fim": 306.58,
+      "capa_segundos": 3,
+      "titulo": "Dinho descobre a enrascada do gato 😂",
+      "pergunta": "Como o gato conseguiu ficar preso?",
+      "legenda": "Dinho descobre a enrascada do gato. Como o gato conseguiu ficar preso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#dinho"
+      ]
+    },
+    "cena_03": {
+      "inicio": 308.0,
+      "fim": 323.14,
+      "capa_segundos": 3,
+      "titulo": "Meire perde a paciência e manda levantar o sofá",
+      "pergunta": "Dinho vai conseguir ajudar?",
+      "legenda": "Meire perde a paciência e manda levantar o sofá. Dinho vai conseguir ajudar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#meire",
+        "#dinho",
+        "#humor"
+      ]
+    },
+    "cena_04": {
+      "inicio": 339.48,
+      "fim": 358.8,
+      "capa_segundos": 3,
+      "titulo": "Geraldo manda Ofélio calar a boca 👀",
+      "pergunta": "Por que Geraldo está tão irritado?",
+      "legenda": "Geraldo manda Ofélio calar a boca. Por que Geraldo está tão irritado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#geraldo"
+      ]
+    },
+    "cena_05": {
+      "inicio": 358.96,
+      "fim": 385.18,
+      "capa_segundos": 3,
+      "titulo": "Manuela defende Ofélio no hospital",
+      "pergunta": "Ele deveria poder ficar com ela?",
+      "legenda": "Manuela defende Ofélio no hospital. Ele deveria poder ficar com ela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#manuela",
+        "#ofelio",
+        "#hospital"
+      ]
+    },
+    "cena_06": {
+      "inicio": 385.68,
+      "fim": 407.33,
+      "capa_segundos": 3,
+      "titulo": "Geraldo expulsa Ofélio do quarto de Manuela 😱",
+      "pergunta": "Você concorda com essa atitude?",
+      "legenda": "Geraldo expulsa Ofélio do quarto de Manuela. Você concorda com essa atitude?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#geraldo"
+      ]
+    },
+    "cena_07": {
+      "inicio": 432.07,
+      "fim": 456.61,
+      "capa_segundos": 3,
+      "titulo": "Joaquim tenta transformar seus sentimentos em música",
+      "pergunta": "Para quem será essa canção?",
+      "legenda": "Joaquim tenta transformar seus sentimentos em música. Para quem será essa canção?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#joaquim",
+        "#romance",
+        "#musica"
+      ]
+    },
+    "cena_08": {
+      "inicio": 474.23,
+      "fim": 497.63,
+      "capa_segundos": 3,
+      "titulo": "Júlia desconfia que Joaquim compõe para alguém especial 👀",
+      "pergunta": "Ele vai admitir para quem é a música?",
+      "legenda": "Júlia desconfia que Joaquim compõe para alguém especial. Ele vai admitir para quem é a música?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#julia"
+      ]
+    },
+    "cena_09": {
+      "inicio": 507.96,
+      "fim": 532.97,
+      "capa_segundos": 3,
+      "titulo": "Regina ameaça descobrir se Manuela contou o segredo",
+      "pergunta": "Manuela vai conseguir esconder a verdade?",
+      "legenda": "Regina ameaça descobrir se Manuela contou o segredo. Manuela vai conseguir esconder a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#regina",
+        "#manuela",
+        "#segredo"
+      ]
+    },
+    "cena_10": {
+      "inicio": 533.43,
+      "fim": 561.09,
+      "capa_segundos": 3,
+      "titulo": "Regina ameaça medicar Manuela para calá-la 😱",
+      "pergunta": "Até quando Manuela vai suportar isso?",
+      "legenda": "Regina ameaça medicar Manuela para calá-la. Até quando Manuela vai suportar isso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_11": {
+      "inicio": 573.78,
+      "fim": 603.04,
+      "capa_segundos": 3,
+      "titulo": "Flávia surpreende Augusto com uma visita",
+      "pergunta": "O que você acha dos dois juntos?",
+      "legenda": "Flávia surpreende Augusto com uma visita. O que você acha dos dois juntos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#flavia",
+        "#augusto",
+        "#romance"
+      ]
+    },
+    "cena_12": {
+      "inicio": 609.02,
+      "fim": 636.12,
+      "capa_segundos": 3,
+      "titulo": "Flávia sente falta das crianças e dos ensaios 👀",
+      "pergunta": "Será que eles vão montar outra peça?",
+      "legenda": "Flávia sente falta das crianças e dos ensaios. Será que eles vão montar outra peça?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#flavia"
+      ]
+    },
+    "cena_13": {
+      "inicio": 636.88,
+      "fim": 658.7,
+      "capa_segundos": 3,
+      "titulo": "Augusto comenta o carinho de Flávia pelas crianças",
+      "pergunta": "Você também sente falta da infância?",
+      "legenda": "Augusto comenta o carinho de Flávia pelas crianças. Você também sente falta da infância?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#augusto",
+        "#flavia",
+        "#emocao"
+      ]
+    },
+    "cena_14": {
+      "inicio": 659.68,
+      "fim": 686.98,
+      "capa_segundos": 3,
+      "titulo": "Flávia ouve uma reflexão sobre os monstros dos contos 👀",
+      "pergunta": "Você concorda com essa reflexão?",
+      "legenda": "Flávia ouve uma reflexão sobre os monstros dos contos. Você concorda com essa reflexão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#flavia"
+      ]
+    },
+    "cena_15": {
+      "inicio": 689.2,
+      "fim": 716.76,
+      "capa_segundos": 3,
+      "titulo": "Flávia surpreende Augusto ao falar sobre filhos",
+      "pergunta": "Quatro filhos é muito para você?",
+      "legenda": "Flávia surpreende Augusto ao falar sobre filhos. Quatro filhos é muito para você?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#flavia",
+        "#augusto",
+        "#familia"
+      ]
+    },
+    "cena_16": {
+      "inicio": 757.07,
+      "fim": 786.61,
+      "capa_segundos": 3,
+      "titulo": "Navarro surpreende Ofélio de pijama 😂",
+      "pergunta": "Será que Ofélio vai conseguir se explicar?",
+      "legenda": "Navarro surpreende Ofélio de pijama. Será que Ofélio vai conseguir se explicar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#navarro"
+      ]
+    },
+    "cena_17": {
+      "inicio": 788.45,
+      "fim": 827.79,
+      "capa_segundos": 3,
+      "titulo": "Ofélio inventa uma desculpa para a folga",
+      "pergunta": "Navarro vai acreditar nele?",
+      "legenda": "Ofélio inventa uma desculpa para a folga. Navarro vai acreditar nele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#ofelio",
+        "#navarro",
+        "#segredo"
+      ]
+    },
+    "cena_18": {
+      "inicio": 827.87,
+      "fim": 847.49,
+      "capa_segundos": 3,
+      "titulo": "Navarro debocha da vida amorosa de Ofélio 👀",
+      "pergunta": "Ele precisava falar desse jeito?",
+      "legenda": "Navarro debocha da vida amorosa de Ofélio. Ele precisava falar desse jeito?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#navarro"
+      ]
+    },
+    "cena_19": {
+      "inicio": 849.33,
+      "fim": 867.91,
+      "capa_segundos": 3,
+      "titulo": "Ofélio defende o pijama que ganhou de presente",
+      "pergunta": "Você guardaria um presente assim?",
+      "legenda": "Ofélio defende o pijama que ganhou de presente. Você guardaria um presente assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#ofelio",
+        "#navarro",
+        "#humor"
+      ]
+    },
+    "cena_20": {
+      "inicio": 878.65,
+      "fim": 909.89,
+      "capa_segundos": 3,
+      "titulo": "Meire finalmente resgata Bartolomeu 👀",
+      "pergunta": "O gato vai se recuperar do susto?",
+      "legenda": "Meire finalmente resgata Bartolomeu. O gato vai se recuperar do susto?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_21": {
+      "inicio": 986.24,
+      "fim": 1011.14,
+      "capa_segundos": 3,
+      "titulo": "Isabela recebe o carinho de Rebeca antes de dormir",
+      "pergunta": "Será que ela vai sentir falta desse carinho?",
+      "legenda": "Isabela recebe o carinho de Rebeca antes de dormir. Será que ela vai sentir falta desse carinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#rebeca",
+        "#emocao"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1104.2,
+      "fim": 1123.88,
+      "capa_segundos": 3,
+      "titulo": "O dia começa com uma surpresa inesperada 👀",
+      "pergunta": "O que ela encontrou na cama?",
+      "legenda": "O dia começa com uma surpresa inesperada. O que ela encontrou na cama?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1132.38,
+      "fim": 1153.44,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe é acordado aos gritos",
+      "pergunta": "Como você reagiria a esse despertar?",
+      "legenda": "Giuseppe é acordado aos gritos. Como você reagiria a esse despertar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#giuseppe",
+        "#humor",
+        "#confusao"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1193.58,
+      "fim": 1228.17,
+      "capa_segundos": 3,
+      "titulo": "Os amigos se revoltam ao ver Isabela se afastar 😱",
+      "pergunta": "Como eles vão recuperar a amizade?",
+      "legenda": "Os amigos se revoltam ao ver Isabela se afastar. Como eles vão recuperar a amizade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1241.31,
+      "fim": 1265.49,
+      "capa_segundos": 3,
+      "titulo": "Geraldo conta a Regina que flagrou Ofélio no hospital",
+      "pergunta": "Eles vão desconfiar do motorista?",
+      "legenda": "Geraldo conta a Regina que flagrou Ofélio no hospital. Eles vão desconfiar do motorista?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#geraldo",
+        "#regina",
+        "#ofelio"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1265.89,
+      "fim": 1283.71,
+      "capa_segundos": 3,
+      "titulo": "Regina promete conversar com Ofélio sobre Manuela 👀",
+      "pergunta": "Será que ela vai descobrir o que ele sabe?",
+      "legenda": "Regina promete conversar com Ofélio sobre Manuela. Será que ela vai descobrir o que ele sabe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1287.27,
+      "fim": 1318.57,
+      "capa_segundos": 3,
+      "titulo": "Regina teme que Joaquim descubra a verdade",
+      "pergunta": "Manuela vai contar o segredo a Joaquim?",
+      "legenda": "Regina teme que Joaquim descubra a verdade. Manuela vai contar o segredo a Joaquim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#regina",
+        "#joaquim",
+        "#manuela"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1323.18,
+      "fim": 1361.53,
+      "capa_segundos": 3,
+      "titulo": "Dinho reclama da destruição causada pelo gato 😂",
+      "pergunta": "O gato aprontou tudo isso sozinho?",
+      "legenda": "Dinho reclama da destruição causada pelo gato. O gato aprontou tudo isso sozinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#dinho"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1405.1,
+      "fim": 1440.84,
+      "capa_segundos": 3,
+      "titulo": "Omar debocha de Teo e Isabela precisa escolher",
+      "pergunta": "Com quem você acha que ela deveria ir?",
+      "legenda": "Omar debocha de Teo e Isabela precisa escolher. Com quem você acha que ela deveria ir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#omar",
+        "#teo",
+        "#isabela"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1446.62,
+      "fim": 1461.62,
+      "capa_segundos": 3,
+      "titulo": "Isabela escolhe Teo e deixa Omar para trás 👀",
+      "pergunta": "Omar vai aceitar a rejeição?",
+      "legenda": "Isabela escolhe Teo e deixa Omar para trás. Omar vai aceitar a rejeição?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1466.88,
+      "fim": 1492.34,
+      "capa_segundos": 3,
+      "titulo": "Priscila quer ocupar o lugar de Isabela na banda",
+      "pergunta": "Ela está aproveitando a ausência da vocalista?",
+      "legenda": "Priscila quer ocupar o lugar de Isabela na banda. Ela está aproveitando a ausência da vocalista?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#priscila",
+        "#isabela",
+        "#cumplices"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1497.81,
+      "fim": 1524.73,
+      "capa_segundos": 3,
+      "titulo": "A banda chega à rádio sem a vocalista principal 👀",
+      "pergunta": "A apresentação vai dar certo sem ela?",
+      "legenda": "A banda chega à rádio sem a vocalista principal. A apresentação vai dar certo sem ela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#cumplices"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1525.17,
+      "fim": 1550.16,
+      "capa_segundos": 3,
+      "titulo": "Os Cúmplices se preparam para entrar no ar",
+      "pergunta": "Você estaria nervoso nessa estreia?",
+      "legenda": "Os Cúmplices se preparam para entrar no ar. Você estaria nervoso nessa estreia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#cumplices",
+        "#radio",
+        "#bastidores"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1555.96,
+      "fim": 1592.14,
+      "capa_segundos": 3,
+      "titulo": "Os locutores apresentam os Cúmplices e lembram o show 👀",
+      "pergunta": "Você acompanharia essa entrevista?",
+      "legenda": "Os locutores apresentam os Cúmplices e lembram o show. Você acompanharia essa entrevista?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#cumplices"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1601.38,
+      "fim": 1633.26,
+      "capa_segundos": 3,
+      "titulo": "Os amigos mandam um recado para Isabela na rádio",
+      "pergunta": "Ela vai ficar feliz com a homenagem?",
+      "legenda": "Os amigos mandam um recado para Isabela na rádio. Ela vai ficar feliz com a homenagem?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#cumplices",
+        "#isabela",
+        "#radio"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1634.92,
+      "fim": 1657.02,
+      "capa_segundos": 3,
+      "titulo": "A banda revela como os Cúmplices se conheceram 👀",
+      "pergunta": "Você já conhecia essa história?",
+      "legenda": "A banda revela como os Cúmplices se conheceram. Você já conhecia essa história?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#cumplices"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1657.6,
+      "fim": 1682.44,
+      "capa_segundos": 3,
+      "titulo": "As crianças descobrem que o pintinho ficará bem",
+      "pergunta": "Que nome você daria ao pintinho?",
+      "legenda": "As crianças descobrem que o pintinho ficará bem. Que nome você daria ao pintinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#criancas",
+        "#pintinho",
+        "#vilarejo"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1683.56,
+      "fim": 1710.52,
+      "capa_segundos": 3,
+      "titulo": "Isabela rejeita um nome simples para o pintinho 😱",
+      "pergunta": "Qual nome combina com essa ave importante?",
+      "legenda": "Isabela rejeita um nome simples para o pintinho. Qual nome combina com essa ave importante?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1710.74,
+      "fim": 1732.52,
+      "capa_segundos": 3,
+      "titulo": "Isabela se assusta com a ideia de limpar a igreja",
+      "pergunta": "Ela vai aceitar ajudar o pastor?",
+      "legenda": "Isabela se assusta com a ideia de limpar a igreja. Ela vai aceitar ajudar o pastor?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#teo",
+        "#igreja"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1733.4,
+      "fim": 1748.4,
+      "capa_segundos": 3,
+      "titulo": "Os amigos estranham a falta de vontade de Isabela 👀",
+      "pergunta": "Eles vão perceber que ela mudou?",
+      "legenda": "Os amigos estranham a falta de vontade de Isabela. Eles vão perceber que ela mudou?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1756.56,
+      "fim": 1773.28,
+      "capa_segundos": 3,
+      "titulo": "Os amigos comemoram o progresso do plano",
+      "pergunta": "Será que o plano vai funcionar?",
+      "legenda": "Os amigos comemoram o progresso do plano. Será que o plano vai funcionar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#doris",
+        "#amizade",
+        "#plano"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1786.68,
+      "fim": 1823.0,
+      "capa_segundos": 3,
+      "titulo": "O público pede mais uma música dos Cúmplices 👀",
+      "pergunta": "Qual música você pediria?",
+      "legenda": "O público pede mais uma música dos Cúmplices. Qual música você pediria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#cumplices"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1882.99,
+      "fim": 1913.63,
+      "capa_segundos": 3,
+      "titulo": "Isabela critica a decoração da igreja",
+      "pergunta": "Era mesmo necessário criticar a cortina?",
+      "legenda": "Isabela critica a decoração da igreja. Era mesmo necessário criticar a cortina?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#igreja",
+        "#humor"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1926.38,
+      "fim": 1944.54,
+      "capa_segundos": 3,
+      "titulo": "Uma brincadeira na igreja termina em bronca 😂",
+      "pergunta": "Você achou a brincadeira engraçada?",
+      "legenda": "Uma brincadeira na igreja termina em bronca. Você achou a brincadeira engraçada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#igreja"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1981.68,
+      "fim": 2006.54,
+      "capa_segundos": 3,
+      "titulo": "Priscila visita Manuela e diz que ela não faz falta",
+      "pergunta": "Foi gentileza ou provocação?",
+      "legenda": "Priscila visita Manuela e diz que ela não faz falta. Foi gentileza ou provocação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#priscila",
+        "#manuela",
+        "#joaquim"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2057.4,
+      "fim": 2083.88,
+      "capa_segundos": 3,
+      "titulo": "Regina ameaça o emprego de Ofélio por se aproximar de Manuela 😱",
+      "pergunta": "Ele vai arriscar o emprego para proteger Manuela?",
+      "legenda": "Regina ameaça o emprego de Ofélio por se aproximar de Manuela. Ele vai arriscar o emprego para proteger Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2092.55,
+      "fim": 2112.17,
+      "capa_segundos": 3,
+      "titulo": "Priscila diz que tem muita química com Joaquim",
+      "pergunta": "Manuela conseguiu esconder o ciúme?",
+      "legenda": "Priscila diz que tem muita química com Joaquim. Manuela conseguiu esconder o ciúme?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#priscila",
+        "#joaquim",
+        "#manuela"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2117.83,
+      "fim": 2145.77,
+      "capa_segundos": 3,
+      "titulo": "Priscila recebe elogios pela visita ao hospital 👀",
+      "pergunta": "Será que a família sabe o que realmente aconteceu?",
+      "legenda": "Priscila recebe elogios pela visita ao hospital. Será que a família sabe o que realmente aconteceu?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#priscila"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2145.95,
+      "fim": 2160.95,
+      "capa_segundos": 3,
+      "titulo": "A família brinca sobre o mau humor do avô",
+      "pergunta": "Você também fica irritado quando está com fome?",
+      "legenda": "A família brinca sobre o mau humor do avô. Você também fica irritado quando está com fome?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#familia",
+        "#humor",
+        "#priscila"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2197.77,
+      "fim": 2228.64,
+      "capa_segundos": 3,
+      "titulo": "Isabela tenta disfarçar que não conhece os livros de Manuela 👀",
+      "pergunta": "Dóris vai perceber o disfarce?",
+      "legenda": "Isabela tenta disfarçar que não conhece os livros de Manuela. Dóris vai perceber o disfarce?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2310.53,
+      "fim": 2336.45,
+      "capa_segundos": 3,
+      "titulo": "No conto, Orlando sonha com a chegada de um herdeiro",
+      "pergunta": "O que ele ainda não sabe?",
+      "legenda": "No conto, Orlando sonha com a chegada de um herdeiro. O que ele ainda não sabe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#orlando",
+        "#conto",
+        "#herdeiro"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2358.39,
+      "fim": 2373.39,
+      "capa_segundos": 3,
+      "titulo": "No conto, a rainha revela que a gravidez é uma farsa 😱",
+      "pergunta": "Como ela pretende enganar Orlando?",
+      "legenda": "No conto, a rainha revela que a gravidez é uma farsa. Como ela pretende enganar Orlando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#rainha"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2392.51,
+      "fim": 2407.51,
+      "capa_segundos": 3,
+      "titulo": "No conto, a rainha exige que o médico consiga um bebê",
+      "pergunta": "O que o médico vai fazer?",
+      "legenda": "No conto, a rainha exige que o médico consiga um bebê. O que o médico vai fazer?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#rainha",
+        "#conto",
+        "#segredo"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2446.05,
+      "fim": 2463.28,
+      "capa_segundos": 3,
+      "titulo": "No conto, a rainha humilha o criado por causa das roupas 👀",
+      "pergunta": "Por que nada agrada à rainha?",
+      "legenda": "No conto, a rainha humilha o criado por causa das roupas. Por que nada agrada à rainha?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#rainha"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2467.98,
+      "fim": 2489.56,
+      "capa_segundos": 3,
+      "titulo": "No conto, Rebeca dá à luz duas meninas",
+      "pergunta": "O que vai acontecer com as gêmeas?",
+      "legenda": "No conto, Rebeca dá à luz duas meninas. O que vai acontecer com as gêmeas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#rebeca",
+        "#conto",
+        "#gemeas"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2491.46,
+      "fim": 2511.76,
+      "capa_segundos": 3,
+      "titulo": "No conto, o médico exige que uma das gêmeas seja escondida 😱",
+      "pergunta": "Alguém vai conseguir revelar a verdade?",
+      "legenda": "No conto, o médico exige que uma das gêmeas seja escondida. Alguém vai conseguir revelar a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#rebeca"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2566.55,
+      "fim": 2599.52,
+      "capa_segundos": 3,
+      "titulo": "No conto, Helena estranha que Rebeca tenha apenas uma bebê",
+      "pergunta": "Ela vai descobrir o que aconteceu com a outra?",
+      "legenda": "No conto, Helena estranha que Rebeca tenha apenas uma bebê. Ela vai descobrir o que aconteceu com a outra?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#helena",
+        "#rebeca",
+        "#conto"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2602.62,
+      "fim": 2619.46,
+      "capa_segundos": 3,
+      "titulo": "No conto, Rebeca escolhe o nome Manuela 👀",
+      "pergunta": "Você gosta do significado desse nome?",
+      "legenda": "No conto, Rebeca escolhe o nome Manuela. Você gosta do significado desse nome?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#rebeca"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2627.54,
+      "fim": 2642.54,
+      "capa_segundos": 3,
+      "titulo": "No conto, a rainha expulsa quem tenta examiná-la",
+      "pergunta": "A farsa vai ser descoberta?",
+      "legenda": "No conto, a rainha expulsa quem tenta examiná-la. A farsa vai ser descoberta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#rainha",
+        "#conto",
+        "#segredo"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2652.76,
+      "fim": 2688.07,
+      "capa_segundos": 3,
+      "titulo": "No conto, a rainha rejeita a bebê e Isabela se irrita com a história 😱",
+      "pergunta": "Por que essa história incomodou tanto Isabela?",
+      "legenda": "No conto, a rainha rejeita a bebê e Isabela se irrita com a história. Por que essa história incomodou tanto Isabela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#rainha"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 245.25,
+      "motivo": "Abertura e falas esparsas antes da sequência selecionada."
+    },
+    {
+      "inicio": 273.42,
+      "fim": 284.18,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 306.58,
+      "fim": 308.0,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 323.14,
+      "fim": 339.48,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 358.8,
+      "fim": 358.96,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 385.18,
+      "fim": 385.68,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 407.33,
+      "fim": 432.07,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 456.61,
+      "fim": 474.23,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 497.63,
+      "fim": 507.96,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 532.97,
+      "fim": 533.43,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 561.09,
+      "fim": 573.78,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 603.04,
+      "fim": 609.02,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 636.12,
+      "fim": 636.88,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 658.7,
+      "fim": 659.68,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 686.98,
+      "fim": 689.2,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 716.76,
+      "fim": 757.07,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 786.61,
+      "fim": 788.45,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 827.79,
+      "fim": 827.87,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 847.49,
+      "fim": 849.33,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 867.91,
+      "fim": 878.65,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 909.89,
+      "fim": 986.24,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1011.14,
+      "fim": 1104.2,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1123.88,
+      "fim": 1132.38,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1153.44,
+      "fim": 1193.58,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1228.17,
+      "fim": 1241.31,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1265.49,
+      "fim": 1265.89,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1283.71,
+      "fim": 1287.27,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1318.57,
+      "fim": 1323.18,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1361.53,
+      "fim": 1405.1,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1440.84,
+      "fim": 1446.62,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1461.62,
+      "fim": 1466.88,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1492.34,
+      "fim": 1497.81,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1524.73,
+      "fim": 1525.17,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1550.16,
+      "fim": 1555.96,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1592.14,
+      "fim": 1601.38,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1633.26,
+      "fim": 1634.92,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1657.02,
+      "fim": 1657.6,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1682.44,
+      "fim": 1683.56,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1710.52,
+      "fim": 1710.74,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1732.52,
+      "fim": 1733.4,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1748.4,
+      "fim": 1756.56,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1773.28,
+      "fim": 1786.68,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1823.0,
+      "fim": 1882.99,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1913.63,
+      "fim": 1926.38,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 1944.54,
+      "fim": 1981.68,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2006.54,
+      "fim": 2057.4,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2083.88,
+      "fim": 2092.55,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2112.17,
+      "fim": 2117.83,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2145.77,
+      "fim": 2145.95,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2160.95,
+      "fim": 2197.77,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2228.64,
+      "fim": 2310.53,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2336.45,
+      "fim": 2358.39,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2373.39,
+      "fim": 2392.51,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2407.51,
+      "fim": 2446.05,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2463.28,
+      "fim": 2467.98,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2489.56,
+      "fim": 2491.46,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2511.76,
+      "fim": 2566.55,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2599.52,
+      "fim": 2602.62,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2619.46,
+      "fim": 2627.54,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2642.54,
+      "fim": 2652.76,
+      "motivo": "Intervalo entre recortes narrativos; transições, pausas ou falas de menor interesse segundo a transcrição."
+    },
+    {
+      "inicio": 2688.07,
+      "fim": 2698.863,
+      "motivo": "Encerramento após a última fala selecionada."
+    }
+  ]
+}
