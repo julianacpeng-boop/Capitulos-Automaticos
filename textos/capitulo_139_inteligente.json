@@ -1,0 +1,934 @@
+{
+  "capitulo": 139,
+  "execucao": "50677375831",
+  "duracao": 2499.597,
+  "cenas": {
+    "cena_01": {
+      "inicio": 201.96,
+      "fim": 229.57,
+      "capa_segundos": 3,
+      "titulo": "Thomas perde a paciência com Frederico",
+      "pergunta": "O novo cargo subiu à cabeça de Thomas?",
+      "legenda": "Thomas perde a paciência com Frederico. O novo cargo subiu à cabeça de Thomas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#thomas",
+        "#frederico",
+        "#trabalho"
+      ]
+    },
+    "cena_02": {
+      "inicio": 252.07,
+      "fim": 286.37,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe prevê dificuldades e recebe uma indireta 👀",
+      "pergunta": "Quem tem razão nessa discussão?",
+      "legenda": "Giuseppe prevê dificuldades e recebe uma indireta. Quem tem razão nessa discussão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#giuseppe"
+      ]
+    },
+    "cena_03": {
+      "inicio": 286.37,
+      "fim": 325.75,
+      "capa_segundos": 3,
+      "titulo": "A discussão sobre dinheiro toma conta da mesa",
+      "pergunta": "Será que eles vão conseguir se entender?",
+      "legenda": "A discussão sobre dinheiro toma conta da mesa. Será que eles vão conseguir se entender?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#giuseppe",
+        "#discussao"
+      ]
+    },
+    "cena_04": {
+      "inicio": 326.01,
+      "fim": 364.26,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe quer fechar a sorveteria da família 👀",
+      "pergunta": "Você fecharia a sorveteria nessa situação?",
+      "legenda": "Giuseppe quer fechar a sorveteria da família. Você fecharia a sorveteria nessa situação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#giuseppe"
+      ]
+    },
+    "cena_05": {
+      "inicio": 364.7,
+      "fim": 391.18,
+      "capa_segundos": 3,
+      "titulo": "Fiorina defende o sustento da família",
+      "pergunta": "A sorveteria ainda tem salvação?",
+      "legenda": "Fiorina defende o sustento da família. A sorveteria ainda tem salvação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#giuseppe",
+        "#conflito"
+      ]
+    },
+    "cena_06": {
+      "inicio": 413.46,
+      "fim": 457.34,
+      "capa_segundos": 3,
+      "titulo": "Otávio conquista a simpatia de Isabela 👀",
+      "pergunta": "Será que Isabela está mudando de ideia?",
+      "legenda": "Otávio conquista a simpatia de Isabela. Será que Isabela está mudando de ideia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#otavio"
+      ]
+    },
+    "cena_07": {
+      "inicio": 464.48,
+      "fim": 485.72,
+      "capa_segundos": 3,
+      "titulo": "Isabela acusa a mãe de tê-la trocado por dinheiro",
+      "pergunta": "Ela vai descobrir a verdade sobre a mãe?",
+      "legenda": "Isabela acusa a mãe de tê-la trocado por dinheiro. Ela vai descobrir a verdade sobre a mãe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#rebeca",
+        "#segredo"
+      ]
+    },
+    "cena_08": {
+      "inicio": 489.68,
+      "fim": 524.11,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe revela a Pedro que está gastando as economias 👀",
+      "pergunta": "Como eles vão resolver esse prejuízo?",
+      "legenda": "Giuseppe revela a Pedro que está gastando as economias. Como eles vão resolver esse prejuízo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#giuseppe"
+      ]
+    },
+    "cena_09": {
+      "inicio": 524.11,
+      "fim": 561.13,
+      "capa_segundos": 3,
+      "titulo": "Pedro tem uma ideia para salvar a sorveteria",
+      "pergunta": "Fiorina vai aceitar essa proposta?",
+      "legenda": "Pedro tem uma ideia para salvar a sorveteria. Fiorina vai aceitar essa proposta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#pedro",
+        "#sorveteria",
+        "#giuseppe"
+      ]
+    },
+    "cena_10": {
+      "inicio": 568.51,
+      "fim": 596.95,
+      "capa_segundos": 3,
+      "titulo": "Fiorina acusa Pedro de traí-la 😤",
+      "pergunta": "Pedro foi injusto com a mãe?",
+      "legenda": "Fiorina acusa Pedro de traí-la. Pedro foi injusto com a mãe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_11": {
+      "inicio": 597.81,
+      "fim": 620.46,
+      "capa_segundos": 3,
+      "titulo": "Pedro tenta fazer a mãe enxergar o problema",
+      "pergunta": "Ela vai ouvir o conselho do filho?",
+      "legenda": "Pedro tenta fazer a mãe enxergar o problema. Ela vai ouvir o conselho do filho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#pedro",
+        "#fiorina",
+        "#giuseppe"
+      ]
+    },
+    "cena_12": {
+      "inicio": 627.18,
+      "fim": 654.06,
+      "capa_segundos": 3,
+      "titulo": "Fiorina chama os dois de traidores e os expulsa 👀",
+      "pergunta": "Essa briga foi longe demais?",
+      "legenda": "Fiorina chama os dois de traidores e os expulsa. Essa briga foi longe demais?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_13": {
+      "inicio": 763.04,
+      "fim": 786.08,
+      "capa_segundos": 3,
+      "titulo": "Rebeca desconfia da bolinha que a filha esconde",
+      "pergunta": "O que essa bolinha significa?",
+      "legenda": "Rebeca desconfia da bolinha que a filha esconde. O que essa bolinha significa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#rebeca",
+        "#isabela",
+        "#misterio"
+      ]
+    },
+    "cena_14": {
+      "inicio": 786.08,
+      "fim": 821.28,
+      "capa_segundos": 3,
+      "titulo": "Rebeca acredita que Isabela está gostando de Omar 👀",
+      "pergunta": "Será que ela acreditou na desculpa?",
+      "legenda": "Rebeca acredita que Isabela está gostando de Omar. Será que ela acreditou na desculpa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_15": {
+      "inicio": 848.34,
+      "fim": 889.76,
+      "capa_segundos": 3,
+      "titulo": "Meire tenta intimidar a funcionária com suas influências",
+      "pergunta": "A ameaça vai funcionar?",
+      "legenda": "Meire tenta intimidar a funcionária com suas influências. A ameaça vai funcionar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#meire",
+        "#delegacia",
+        "#humor"
+      ]
+    },
+    "cena_16": {
+      "inicio": 889.82,
+      "fim": 928.86,
+      "capa_segundos": 3,
+      "titulo": "Meire ameaça e recebe uma resposta debochada 😱",
+      "pergunta": "Você acha que ela conseguiu intimidar alguém?",
+      "legenda": "Meire ameaça e recebe uma resposta debochada. Você acha que ela conseguiu intimidar alguém?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_17": {
+      "inicio": 1018.44,
+      "fim": 1036.54,
+      "capa_segundos": 3,
+      "titulo": "A música de Joaquim não sai da cabeça de Manuela",
+      "pergunta": "Você também torce pelos dois?",
+      "legenda": "A música de Joaquim não sai da cabeça de Manuela. Você também torce pelos dois?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#manuela",
+        "#joaquim",
+        "#romance"
+      ]
+    },
+    "cena_18": {
+      "inicio": 1044.94,
+      "fim": 1074.64,
+      "capa_segundos": 3,
+      "titulo": "Regina prepara um teatro para enganar Laura 👀",
+      "pergunta": "Laura vai perceber a farsa?",
+      "legenda": "Regina prepara um teatro para enganar Laura. Laura vai perceber a farsa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_19": {
+      "inicio": 1091.18,
+      "fim": 1113.77,
+      "capa_segundos": 3,
+      "titulo": "Laura diz que o castigo de Manuela pode dar cadeia",
+      "pergunta": "Regina está mesmo arrependida?",
+      "legenda": "Laura diz que o castigo de Manuela pode dar cadeia. Regina está mesmo arrependida?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#laura",
+        "#regina",
+        "#manuela"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1114.07,
+      "fim": 1139.54,
+      "capa_segundos": 3,
+      "titulo": "Regina obriga Manuela a fingir que está tudo bem 😤",
+      "pergunta": "Até quando essa farsa vai durar?",
+      "legenda": "Regina obriga Manuela a fingir que está tudo bem. Até quando essa farsa vai durar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1151.37,
+      "fim": 1196.28,
+      "capa_segundos": 3,
+      "titulo": "O telefone toca e Dinho teme a vingança da tia",
+      "pergunta": "Eles deveriam atender a ligação?",
+      "legenda": "O telefone toca e Dinho teme a vingança da tia. Eles deveriam atender a ligação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#dinho",
+        "#meire",
+        "#humor"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1199.67,
+      "fim": 1238.93,
+      "capa_segundos": 3,
+      "titulo": "Meire revela que está presa na cadeia 😱",
+      "pergunta": "Quem vai ajudar Meire agora?",
+      "legenda": "Meire revela que está presa na cadeia. Quem vai ajudar Meire agora?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1238.93,
+      "fim": 1289.18,
+      "capa_segundos": 3,
+      "titulo": "Meire exige que Vicente investigue o sobrinho",
+      "pergunta": "Vicente vai descobrir o que Dinho fez?",
+      "legenda": "Meire exige que Vicente investigue o sobrinho. Vicente vai descobrir o que Dinho fez?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#meire",
+        "#vicente",
+        "#dinho"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1320.75,
+      "fim": 1357.11,
+      "capa_segundos": 3,
+      "titulo": "Felipe se acha uma celebridade e os irmãos debocham 👀",
+      "pergunta": "A fama mudou Felipe?",
+      "legenda": "Felipe se acha uma celebridade e os irmãos debocham. A fama mudou Felipe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#felipe"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1373.06,
+      "fim": 1399.42,
+      "capa_segundos": 3,
+      "titulo": "Vicente chega e revela que Meire foi presa",
+      "pergunta": "Como Dinho vai explicar isso?",
+      "legenda": "Vicente chega e revela que Meire foi presa. Como Dinho vai explicar isso?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#vicente",
+        "#meire",
+        "#dinho"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1400.08,
+      "fim": 1442.96,
+      "capa_segundos": 3,
+      "titulo": "Vicente cobra Dinho por não ajudar a tia 👀",
+      "pergunta": "Dinho deveria ir até a delegacia?",
+      "legenda": "Vicente cobra Dinho por não ajudar a tia. Dinho deveria ir até a delegacia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#dinho"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1459.67,
+      "fim": 1479.11,
+      "capa_segundos": 3,
+      "titulo": "André se impressiona com a fama nas redes sociais",
+      "pergunta": "Como ele vai lidar com tanta atenção?",
+      "legenda": "André se impressiona com a fama nas redes sociais. Como ele vai lidar com tanta atenção?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#andre",
+        "#fama",
+        "#cumplices"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1479.59,
+      "fim": 1503.91,
+      "capa_segundos": 3,
+      "titulo": "A mãe de André impõe limites na internet 👀",
+      "pergunta": "Você concorda com a atitude dela?",
+      "legenda": "A mãe de André impõe limites na internet. Você concorda com a atitude dela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#andre"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1504.19,
+      "fim": 1537.96,
+      "capa_segundos": 3,
+      "titulo": "André rejeita a brincadeira porque virou celebridade",
+      "pergunta": "A fama é desculpa para tratar a família assim?",
+      "legenda": "André rejeita a brincadeira porque virou celebridade. A fama é desculpa para tratar a família assim?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#andre",
+        "#familia",
+        "#fama"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1579.11,
+      "fim": 1597.09,
+      "capa_segundos": 3,
+      "titulo": "Meire perde a paciência com Dinho na delegacia 👀",
+      "pergunta": "Ela vai perdoar o sobrinho?",
+      "legenda": "Meire perde a paciência com Dinho na delegacia. Ela vai perdoar o sobrinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1602.94,
+      "fim": 1619.42,
+      "capa_segundos": 3,
+      "titulo": "Meire é alertada para não voltar à cadeia",
+      "pergunta": "Ela vai conseguir controlar a raiva?",
+      "legenda": "Meire é alertada para não voltar à cadeia. Ela vai conseguir controlar a raiva?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#meire",
+        "#dinho",
+        "#delegacia"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1682.83,
+      "fim": 1714.91,
+      "capa_segundos": 3,
+      "titulo": "Omar despreza o vilarejo e Rebeca faz perguntas 👀",
+      "pergunta": "Omar vai acabar entregando o segredo?",
+      "legenda": "Omar despreza o vilarejo e Rebeca faz perguntas. Omar vai acabar entregando o segredo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#omar"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1715.21,
+      "fim": 1732.71,
+      "capa_segundos": 3,
+      "titulo": "Omar nega ter dado uma bolinha à filha de Rebeca",
+      "pergunta": "Rebeca vai desconfiar da mentira?",
+      "legenda": "Omar nega ter dado uma bolinha à filha de Rebeca. Rebeca vai desconfiar da mentira?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#omar",
+        "#rebeca",
+        "#segredo"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1748.82,
+      "fim": 1768.32,
+      "capa_segundos": 3,
+      "titulo": "Isabela e Omar comentam as perguntas de Rebeca 👀",
+      "pergunta": "O que Rebeca está tentando descobrir?",
+      "legenda": "Isabela e Omar comentam as perguntas de Rebeca. O que Rebeca está tentando descobrir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1789.14,
+      "fim": 1821.22,
+      "capa_segundos": 3,
+      "titulo": "Fiorina exige que Nico compre ingredientes para o sorvete",
+      "pergunta": "Nico vai conseguir cumprir a ordem?",
+      "legenda": "Fiorina exige que Nico compre ingredientes para o sorvete. Nico vai conseguir cumprir a ordem?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#nico",
+        "#sorveteria"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1821.48,
+      "fim": 1863.58,
+      "capa_segundos": 3,
+      "titulo": "Nico se recusa a obedecer Fiorina por ordem de Giuseppe 👀",
+      "pergunta": "De que lado Nico deveria ficar?",
+      "legenda": "Nico se recusa a obedecer Fiorina por ordem de Giuseppe. De que lado Nico deveria ficar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1866.16,
+      "fim": 1883.91,
+      "capa_segundos": 3,
+      "titulo": "Fiorina questiona de que lado Antonela está",
+      "pergunta": "Antonela deveria se meter nessa briga?",
+      "legenda": "Fiorina questiona de que lado Antonela está. Antonela deveria se meter nessa briga?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#antonela",
+        "#discussao"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1884.25,
+      "fim": 1906.05,
+      "capa_segundos": 3,
+      "titulo": "Regina finge carinho por Manuela diante de Laura 👀",
+      "pergunta": "Laura vai acreditar nesse carinho repentino?",
+      "legenda": "Regina finge carinho por Manuela diante de Laura. Laura vai acreditar nesse carinho repentino?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#regina"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1937.19,
+      "fim": 1972.03,
+      "capa_segundos": 3,
+      "titulo": "Laura desconfia da mudança de comportamento de Regina",
+      "pergunta": "Ofélio vai contar o que sabe?",
+      "legenda": "Laura desconfia da mudança de comportamento de Regina. Ofélio vai contar o que sabe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#laura",
+        "#ofelio",
+        "#regina"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1979.08,
+      "fim": 2005.03,
+      "capa_segundos": 3,
+      "titulo": "Os amigos percebem que Manuela não é mais a mesma 👀",
+      "pergunta": "Eles vão descobrir a troca das gêmeas?",
+      "legenda": "Os amigos percebem que Manuela não é mais a mesma. Eles vão descobrir a troca das gêmeas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_41": {
+      "inicio": 2011.41,
+      "fim": 2038.34,
+      "capa_segundos": 3,
+      "titulo": "Isabela se gaba de ir à escola de carro",
+      "pergunta": "Os amigos vão perceber a diferença?",
+      "legenda": "Isabela se gaba de ir à escola de carro. Os amigos vão perceber a diferença?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#escola",
+        "#omar"
+      ]
+    },
+    "cena_42": {
+      "inicio": 2038.84,
+      "fim": 2053.9,
+      "capa_segundos": 3,
+      "titulo": "Sabrina confronta Omar por causa de Manuela 😤",
+      "pergunta": "Omar está deixando Sabrina de lado?",
+      "legenda": "Sabrina confronta Omar por causa de Manuela. Omar está deixando Sabrina de lado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#sabrina"
+      ]
+    },
+    "cena_43": {
+      "inicio": 2080.97,
+      "fim": 2115.86,
+      "capa_segundos": 3,
+      "titulo": "Fiorina explode ao receber a conta do congelador",
+      "pergunta": "Ela vai conseguir pagar essa conta?",
+      "legenda": "Fiorina explode ao receber a conta do congelador. Ela vai conseguir pagar essa conta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#sorveteria",
+        "#humor"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2127.13,
+      "fim": 2143.51,
+      "capa_segundos": 3,
+      "titulo": "Uma despedida após a notícia de um novo emprego 👀",
+      "pergunta": "Será que eles vão se encontrar novamente?",
+      "legenda": "Uma despedida após a notícia de um novo emprego. Será que eles vão se encontrar novamente?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#emprego"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2192.97,
+      "fim": 2238.68,
+      "capa_segundos": 3,
+      "titulo": "Dinho oferece dinheiro para André assumir a portaria",
+      "pergunta": "André vai conseguir cumprir o combinado?",
+      "legenda": "Dinho oferece dinheiro para André assumir a portaria. André vai conseguir cumprir o combinado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#dinho",
+        "#andre",
+        "#condominio"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2264.33,
+      "fim": 2302.37,
+      "capa_segundos": 3,
+      "titulo": "Fiorina enfrenta Giuseppe e defende sua autoridade 😤",
+      "pergunta": "Quem manda na sorveteria?",
+      "legenda": "Fiorina enfrenta Giuseppe e defende sua autoridade. Quem manda na sorveteria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2302.37,
+      "fim": 2339.85,
+      "capa_segundos": 3,
+      "titulo": "A briga sobre dinheiro termina em mal-estar",
+      "pergunta": "O que aconteceu com Fiorina?",
+      "legenda": "A briga sobre dinheiro termina em mal-estar. O que aconteceu com Fiorina?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#giuseppe",
+        "#familia"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2339.85,
+      "fim": 2375.51,
+      "capa_segundos": 3,
+      "titulo": "Fiorina passa mal e a família se desespera 😱",
+      "pergunta": "A discussão foi longe demais?",
+      "legenda": "Fiorina passa mal e a família se desespera. A discussão foi longe demais?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2376.25,
+      "fim": 2394.45,
+      "capa_segundos": 3,
+      "titulo": "A família tenta entender o que aconteceu com Fiorina",
+      "pergunta": "Eles vão finalmente parar de brigar?",
+      "legenda": "A família tenta entender o que aconteceu com Fiorina. Eles vão finalmente parar de brigar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#familia",
+        "#preocupacao"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2458.72,
+      "fim": 2488.27,
+      "capa_segundos": 3,
+      "titulo": "André tenta pagar o troco da pizza com um chiclete 👀",
+      "pergunta": "Você aceitaria essa troca?",
+      "legenda": "André tenta pagar o troco da pizza com um chiclete. Você aceitaria essa troca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#andre"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 201.96,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 229.57,
+      "fim": 252.07,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 325.75,
+      "fim": 326.01,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 364.26,
+      "fim": 364.7,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 391.18,
+      "fim": 413.46,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 457.34,
+      "fim": 464.48,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 485.72,
+      "fim": 489.68,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 561.13,
+      "fim": 568.51,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 596.95,
+      "fim": 597.81,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 620.46,
+      "fim": 627.18,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 654.06,
+      "fim": 763.04,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 821.28,
+      "fim": 848.34,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 889.76,
+      "fim": 889.82,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 928.86,
+      "fim": 1018.44,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1036.54,
+      "fim": 1044.94,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1074.64,
+      "fim": 1091.18,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1113.77,
+      "fim": 1114.07,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1139.54,
+      "fim": 1151.37,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1196.28,
+      "fim": 1199.67,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1289.18,
+      "fim": 1320.75,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1357.11,
+      "fim": 1373.06,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1399.42,
+      "fim": 1400.08,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1442.96,
+      "fim": 1459.67,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1479.11,
+      "fim": 1479.59,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1503.91,
+      "fim": 1504.19,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1537.96,
+      "fim": 1579.11,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1597.09,
+      "fim": 1602.94,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1619.42,
+      "fim": 1682.83,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1714.91,
+      "fim": 1715.21,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1732.71,
+      "fim": 1748.82,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1768.32,
+      "fim": 1789.14,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1821.22,
+      "fim": 1821.48,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1863.58,
+      "fim": 1866.16,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1883.91,
+      "fim": 1884.25,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1906.05,
+      "fim": 1937.19,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 1972.03,
+      "fim": 1979.08,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2005.03,
+      "fim": 2011.41,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2038.34,
+      "fim": 2038.84,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2053.9,
+      "fim": 2080.97,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2115.86,
+      "fim": 2127.13,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2143.51,
+      "fim": 2192.97,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2238.68,
+      "fim": 2264.33,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2375.51,
+      "fim": 2376.25,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2394.45,
+      "fim": 2458.72,
+      "motivo": "Abertura, transição, intervalo sem diálogo relevante ou trecho de menor interesse narrativo."
+    },
+    {
+      "inicio": 2488.27,
+      "fim": 2499.597,
+      "motivo": "Encerramento e intervalo final sem diálogo selecionado."
+    }
+  ]
+}
