@@ -1,0 +1,1272 @@
+{
+  "capitulo": 140,
+  "execucao": "50756566406",
+  "duracao": 2722.253,
+  "cenas": {
+    "cena_01": {
+      "inicio": 142.03,
+      "fim": 161.99,
+      "capa_segundos": 3,
+      "titulo": "Teo revela que os pais não param de brigar",
+      "pergunta": "Será que a sorveteria vai fechar?",
+      "legenda": "Teo revela que os pais não param de brigar. Será que a sorveteria vai fechar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Teo",
+        "#Fiorina",
+        "#Giuseppe"
+      ]
+    },
+    "cena_02": {
+      "inicio": 162.43,
+      "fim": 186.61,
+      "capa_segundos": 3,
+      "titulo": "Os amigos decidem ajudar a salvar a sorveteria ✨",
+      "pergunta": "Você ajudaria com essa ideia?",
+      "legenda": "Os amigos decidem ajudar a salvar a sorveteria. Você ajudaria com essa ideia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Teo"
+      ]
+    },
+    "cena_03": {
+      "inicio": 248.9,
+      "fim": 264.82,
+      "capa_segundos": 3,
+      "titulo": "Rebeca confronta Isabela por causa da mentira",
+      "pergunta": "Por que Isabela escondeu a verdade?",
+      "legenda": "Rebeca confronta Isabela por causa da mentira. Por que Isabela escondeu a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Mentira"
+      ]
+    },
+    "cena_04": {
+      "inicio": 278.78,
+      "fim": 300.46,
+      "capa_segundos": 3,
+      "titulo": "Priscila prefere fazer compras com a mãe ✨",
+      "pergunta": "A avó ficou magoada?",
+      "legenda": "Priscila prefere fazer compras com a mãe. A avó ficou magoada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_05": {
+      "inicio": 301.22,
+      "fim": 328.12,
+      "capa_segundos": 3,
+      "titulo": "Priscila tranquiliza a avó enquanto espera Safira",
+      "pergunta": "Será que Safira vai chegar a tempo?",
+      "legenda": "Priscila tranquiliza a avó enquanto espera Safira. Será que Safira vai chegar a tempo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Familia",
+        "#Carinho"
+      ]
+    },
+    "cena_06": {
+      "inicio": 332.73,
+      "fim": 352.87,
+      "capa_segundos": 3,
+      "titulo": "Isabela inventa uma explicação para a bolinha ✨",
+      "pergunta": "Você acredita nessa versão?",
+      "legenda": "Isabela inventa uma explicação para a bolinha. Você acredita nessa versão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_07": {
+      "inicio": 353.63,
+      "fim": 387.24,
+      "capa_segundos": 3,
+      "titulo": "Rebeca exige que a filha devolva a bolinha perdida",
+      "pergunta": "Isabela vai devolver a bolinha?",
+      "legenda": "Rebeca exige que a filha devolva a bolinha perdida. Isabela vai devolver a bolinha?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Isabela",
+        "#Desconfianca"
+      ]
+    },
+    "cena_08": {
+      "inicio": 431.66,
+      "fim": 451.48,
+      "capa_segundos": 3,
+      "titulo": "Dinho finge surpresa ao encontrar Helena no zoológico ✨",
+      "pergunta": "Será mesmo coincidência?",
+      "legenda": "Dinho finge surpresa ao encontrar Helena no zoológico. Será mesmo coincidência?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Dinho"
+      ]
+    },
+    "cena_09": {
+      "inicio": 455.02,
+      "fim": 481.64,
+      "capa_segundos": 3,
+      "titulo": "Dinho tenta convencer Helena a passear com ele",
+      "pergunta": "Será que ela vai aceitar?",
+      "legenda": "Dinho tenta convencer Helena a passear com ele. Será que ela vai aceitar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Dinho",
+        "#Helena",
+        "#Zoologico"
+      ]
+    },
+    "cena_10": {
+      "inicio": 487.98,
+      "fim": 509.84,
+      "capa_segundos": 3,
+      "titulo": "As crianças anunciam uma promoção de sorvetes ✨",
+      "pergunta": "A promoção vai salvar a sorveteria?",
+      "legenda": "As crianças anunciam uma promoção de sorvetes. A promoção vai salvar a sorveteria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Sorveteria"
+      ]
+    },
+    "cena_11": {
+      "inicio": 510.66,
+      "fim": 534.72,
+      "capa_segundos": 3,
+      "titulo": "Omar debocha do plano para salvar a sorveteria",
+      "pergunta": "Omar deveria ajudar em vez de criticar?",
+      "legenda": "Omar debocha do plano para salvar a sorveteria. Omar deveria ajudar em vez de criticar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Teo",
+        "#Discussao"
+      ]
+    },
+    "cena_12": {
+      "inicio": 542.22,
+      "fim": 567.12,
+      "capa_segundos": 3,
+      "titulo": "Rebeca questiona a origem do empréstimo 👀",
+      "pergunta": "Quem ajudou a conseguir o dinheiro?",
+      "legenda": "Rebeca questiona a origem do empréstimo. Quem ajudou a conseguir o dinheiro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Rebeca"
+      ]
+    },
+    "cena_13": {
+      "inicio": 567.12,
+      "fim": 593.36,
+      "capa_segundos": 3,
+      "titulo": "Rebeca descobre que Otávio ajudou a confecção",
+      "pergunta": "O que você achou da atitude dele?",
+      "legenda": "Rebeca descobre que Otávio ajudou a confecção. O que você achou da atitude dele?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Rebeca",
+        "#Otavio",
+        "#Revelacao"
+      ]
+    },
+    "cena_14": {
+      "inicio": 593.8,
+      "fim": 614.5,
+      "capa_segundos": 3,
+      "titulo": "Rebeca desconfia do investidor secreto de Berta 😱",
+      "pergunta": "Por que o investidor quer ficar anônimo?",
+      "legenda": "Rebeca desconfia do investidor secreto de Berta. Por que o investidor quer ficar anônimo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Rebeca"
+      ]
+    },
+    "cena_15": {
+      "inicio": 630.75,
+      "fim": 652.93,
+      "capa_segundos": 3,
+      "titulo": "A banda recebe um convite para cantar no vilarejo",
+      "pergunta": "Será que Isabela vai conseguir cantar?",
+      "legenda": "A banda recebe um convite para cantar no vilarejo. Será que Isabela vai conseguir cantar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Banda",
+        "#Teo",
+        "#Surpresa"
+      ]
+    },
+    "cena_16": {
+      "inicio": 653.71,
+      "fim": 679.55,
+      "capa_segundos": 3,
+      "titulo": "Isabela é pressionada a participar do próximo show 👀",
+      "pergunta": "Ela vai conseguir disfarçar?",
+      "legenda": "Isabela é pressionada a participar do próximo show. Ela vai conseguir disfarçar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_17": {
+      "inicio": 707.23,
+      "fim": 740.06,
+      "capa_segundos": 3,
+      "titulo": "Felipe se atrapalha com as entregas do condomínio",
+      "pergunta": "Quem vai resolver essa confusão?",
+      "legenda": "Felipe se atrapalha com as entregas do condomínio. Quem vai resolver essa confusão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Portaria",
+        "#Humor"
+      ]
+    },
+    "cena_18": {
+      "inicio": 768.88,
+      "fim": 798.78,
+      "capa_segundos": 3,
+      "titulo": "Regina anuncia a volta de Isabela aos palcos ✨",
+      "pergunta": "O que Regina está planejando?",
+      "legenda": "Regina anuncia a volta de Isabela aos palcos. O que Regina está planejando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Regina"
+      ]
+    },
+    "cena_19": {
+      "inicio": 827.0,
+      "fim": 846.26,
+      "capa_segundos": 3,
+      "titulo": "Helena percebe que Dinho tem medo dos animais",
+      "pergunta": "Ele vai admitir que ficou com medo?",
+      "legenda": "Helena percebe que Dinho tem medo dos animais. Ele vai admitir que ficou com medo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Helena",
+        "#Dinho",
+        "#Humor"
+      ]
+    },
+    "cena_20": {
+      "inicio": 846.72,
+      "fim": 877.19,
+      "capa_segundos": 3,
+      "titulo": "Dinho convida Helena para sair e recebe um fora 😬",
+      "pergunta": "Será que Dinho vai desistir?",
+      "legenda": "Dinho convida Helena para sair e recebe um fora. Será que Dinho vai desistir?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Dinho"
+      ]
+    },
+    "cena_21": {
+      "inicio": 894.77,
+      "fim": 910.79,
+      "capa_segundos": 3,
+      "titulo": "Moradores reclamam e Meire manda todos calarem a boca",
+      "pergunta": "Como ela vai resolver tudo?",
+      "legenda": "Moradores reclamam e Meire manda todos calarem a boca. Como ela vai resolver tudo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Condominio",
+        "#Discussao"
+      ]
+    },
+    "cena_22": {
+      "inicio": 936.42,
+      "fim": 956.1,
+      "capa_segundos": 3,
+      "titulo": "Priscila se gaba do dueto com Joaquim ✨",
+      "pergunta": "Manuela faria um dueto melhor?",
+      "legenda": "Priscila se gaba do dueto com Joaquim. Manuela faria um dueto melhor?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1038.9,
+      "fim": 1058.7,
+      "capa_segundos": 3,
+      "titulo": "Letícia tenta se aproximar do rapaz",
+      "pergunta": "Ele vai aceitar o convite?",
+      "legenda": "Letícia tenta se aproximar do rapaz. Ele vai aceitar o convite?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Leticia",
+        "#Romance",
+        "#Encontro"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1073.32,
+      "fim": 1089.86,
+      "capa_segundos": 3,
+      "titulo": "Letícia percebe que perdeu a atenção do rapaz 😬",
+      "pergunta": "Ela deveria ter agido antes?",
+      "legenda": "Letícia percebe que perdeu a atenção do rapaz. Ela deveria ter agido antes?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Leticia"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1104.07,
+      "fim": 1124.75,
+      "capa_segundos": 3,
+      "titulo": "Berta acusa Rebeca de vigiar seu trabalho",
+      "pergunta": "Por que Berta está tão defensiva?",
+      "legenda": "Berta acusa Rebeca de vigiar seu trabalho. Por que Berta está tão defensiva?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Berta",
+        "#Rebeca",
+        "#Confronto"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1128.77,
+      "fim": 1153.35,
+      "capa_segundos": 3,
+      "titulo": "Rebeca questiona o preço das máquinas de Berta 👀",
+      "pergunta": "Será que ela vai descobrir algo?",
+      "legenda": "Rebeca questiona o preço das máquinas de Berta. Será que ela vai descobrir algo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Rebeca"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1154.97,
+      "fim": 1181.61,
+      "capa_segundos": 3,
+      "titulo": "Berta se irrita quando Rebeca pergunta pelo investidor",
+      "pergunta": "O que Berta está escondendo?",
+      "legenda": "Berta se irrita quando Rebeca pergunta pelo investidor. O que Berta está escondendo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Berta",
+        "#Rebeca",
+        "#Segredo"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1209.04,
+      "fim": 1225.28,
+      "capa_segundos": 3,
+      "titulo": "Priscila reclama da pressa de Safira 👀",
+      "pergunta": "Safira deveria dar mais atenção à filha?",
+      "legenda": "Priscila reclama da pressa de Safira. Safira deveria dar mais atenção à filha?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1236.46,
+      "fim": 1265.43,
+      "capa_segundos": 3,
+      "titulo": "Isabela teme ser desmascarada se cantar",
+      "pergunta": "Como ela vai escapar do show?",
+      "legenda": "Isabela teme ser desmascarada se cantar. Como ela vai escapar do show?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Banda",
+        "#Suspense"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1266.01,
+      "fim": 1281.59,
+      "capa_segundos": 3,
+      "titulo": "Isabela diz que não quer cantar no show ✨",
+      "pergunta": "Qual será a reação da família?",
+      "legenda": "Isabela diz que não quer cantar no show. Qual será a reação da família?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1282.41,
+      "fim": 1308.25,
+      "capa_segundos": 3,
+      "titulo": "Isabela exige que os amigos respeitem sua decisão",
+      "pergunta": "Ela está sendo egoísta?",
+      "legenda": "Isabela exige que os amigos respeitem sua decisão. Ela está sendo egoísta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Banda",
+        "#Discussao"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1358.46,
+      "fim": 1374.87,
+      "capa_segundos": 3,
+      "titulo": "Priscila se declara a melhor vocalista da banda ✨",
+      "pergunta": "Quem canta melhor na sua opinião?",
+      "legenda": "Priscila se declara a melhor vocalista da banda. Quem canta melhor na sua opinião?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1400.9,
+      "fim": 1420.38,
+      "capa_segundos": 3,
+      "titulo": "Felipe revela que foi contratado como porteiro",
+      "pergunta": "Quem colocou uma criança na portaria?",
+      "legenda": "Felipe revela que foi contratado como porteiro. Quem colocou uma criança na portaria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Meire",
+        "#Condominio"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1421.48,
+      "fim": 1446.1,
+      "capa_segundos": 3,
+      "titulo": "Moradores acusam a síndica e Felipe entrega Dinho 😱",
+      "pergunta": "Dinho vai conseguir se explicar?",
+      "legenda": "Moradores acusam a síndica e Felipe entrega Dinho. Dinho vai conseguir se explicar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Meire"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1446.1,
+      "fim": 1463.3,
+      "capa_segundos": 3,
+      "titulo": "Meire assume a portaria para conter a confusão",
+      "pergunta": "Ela vai conseguir acalmar os moradores?",
+      "legenda": "Meire assume a portaria para conter a confusão. Ela vai conseguir acalmar os moradores?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Felipe",
+        "#Portaria"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1484.95,
+      "fim": 1500.09,
+      "capa_segundos": 3,
+      "titulo": "Priscila confronta Safira por sair correndo 😱",
+      "pergunta": "O que assustou Safira?",
+      "legenda": "Priscila confronta Safira por sair correndo. O que assustou Safira?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Priscila"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1500.21,
+      "fim": 1522.43,
+      "capa_segundos": 3,
+      "titulo": "Priscila questiona a reação exagerada de Safira",
+      "pergunta": "Safira está escondendo alguma coisa?",
+      "legenda": "Priscila questiona a reação exagerada de Safira. Safira está escondendo alguma coisa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Priscila",
+        "#Safira",
+        "#Discussao"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1522.49,
+      "fim": 1540.83,
+      "capa_segundos": 3,
+      "titulo": "Safira perde a paciência com as perguntas de Priscila 😬",
+      "pergunta": "Por que ela não conta a verdade?",
+      "legenda": "Safira perde a paciência com as perguntas de Priscila. Por que ela não conta a verdade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Safira"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1549.26,
+      "fim": 1567.16,
+      "capa_segundos": 3,
+      "titulo": "Letícia volta a demonstrar interesse pelo rapaz",
+      "pergunta": "Ele vai convidá-la para sair?",
+      "legenda": "Letícia volta a demonstrar interesse pelo rapaz. Ele vai convidá-la para sair?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Leticia",
+        "#Romance",
+        "#Conselho"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1567.2,
+      "fim": 1587.92,
+      "capa_segundos": 3,
+      "titulo": "O rapaz é aconselhado a não correr atrás de Letícia ✨",
+      "pergunta": "Esse conselho vai funcionar?",
+      "legenda": "O rapaz é aconselhado a não correr atrás de Letícia. Esse conselho vai funcionar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Leticia"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1590.66,
+      "fim": 1610.58,
+      "capa_segundos": 3,
+      "titulo": "Felipe decide cobrar mais para trabalhar na portaria",
+      "pergunta": "Quanto você cobraria por esse trabalho?",
+      "legenda": "Felipe decide cobrar mais para trabalhar na portaria. Quanto você cobraria por esse trabalho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Dinho",
+        "#Humor"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1610.9,
+      "fim": 1635.68,
+      "capa_segundos": 3,
+      "titulo": "Felipe tenta convencer Lola a virar sua auxiliar ✨",
+      "pergunta": "Lola vai aceitar a proposta?",
+      "legenda": "Felipe tenta convencer Lola a virar sua auxiliar. Lola vai aceitar a proposta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Felipe"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1635.68,
+      "fim": 1652.54,
+      "capa_segundos": 3,
+      "titulo": "Felipe admite que extraviou a pizza e as cartas",
+      "pergunta": "Dinho vai pagar por essa bagunça?",
+      "legenda": "Felipe admite que extraviou a pizza e as cartas. Dinho vai pagar por essa bagunça?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Felipe",
+        "#Portaria",
+        "#Confusao"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1704.86,
+      "fim": 1721.71,
+      "capa_segundos": 3,
+      "titulo": "Meire chama Dinho de decepção em pessoa ✨",
+      "pergunta": "A desculpa dele vai convencer Meire?",
+      "legenda": "Meire chama Dinho de decepção em pessoa. A desculpa dele vai convencer Meire?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Meire"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1722.03,
+      "fim": 1744.11,
+      "capa_segundos": 3,
+      "titulo": "Meire explode com as reclamações do condomínio",
+      "pergunta": "Dinho merece essa bronca?",
+      "legenda": "Meire explode com as reclamações do condomínio. Dinho merece essa bronca?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Meire",
+        "#Dinho",
+        "#Discussao"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1777.63,
+      "fim": 1806.27,
+      "capa_segundos": 3,
+      "titulo": "A equipe discute a festa de aniversário da empresa ✨",
+      "pergunta": "A festa vai acontecer como planejado?",
+      "legenda": "A equipe discute a festa de aniversário da empresa. A festa vai acontecer como planejado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Frederico"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1806.37,
+      "fim": 1831.03,
+      "capa_segundos": 3,
+      "titulo": "Thomas restringe os gastos e a equipe protesta",
+      "pergunta": "Thomas está exagerando na economia?",
+      "legenda": "Thomas restringe os gastos e a equipe protesta. Thomas está exagerando na economia?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Thomas",
+        "#Frederico",
+        "#Confronto"
+      ]
+    },
+    "cena_48": {
+      "inicio": 1831.81,
+      "fim": 1855.57,
+      "capa_segundos": 3,
+      "titulo": "Frederico se irrita com as restrições de Thomas 😬",
+      "pergunta": "Eles vão conseguir mudar essa decisão?",
+      "legenda": "Frederico se irrita com as restrições de Thomas. Eles vão conseguir mudar essa decisão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Frederico"
+      ]
+    },
+    "cena_49": {
+      "inicio": 1905.69,
+      "fim": 1931.4,
+      "capa_segundos": 3,
+      "titulo": "Isabela propõe uma viagem com Otávio",
+      "pergunta": "Rebeca vai aceitar o pedido?",
+      "legenda": "Isabela propõe uma viagem com Otávio. Rebeca vai aceitar o pedido?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Otavio"
+      ]
+    },
+    "cena_50": {
+      "inicio": 1931.72,
+      "fim": 1955.72,
+      "capa_segundos": 3,
+      "titulo": "Isabela insiste que Otávio tem dinheiro de sobra ✨",
+      "pergunta": "Ela está interessada no dinheiro?",
+      "legenda": "Isabela insiste que Otávio tem dinheiro de sobra. Ela está interessada no dinheiro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Isabela"
+      ]
+    },
+    "cena_51": {
+      "inicio": 1956.26,
+      "fim": 1975.6,
+      "capa_segundos": 3,
+      "titulo": "A família percebe que Isabela quer fugir do show",
+      "pergunta": "A desculpa da viagem vai funcionar?",
+      "legenda": "A família percebe que Isabela quer fugir do show. A desculpa da viagem vai funcionar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Isabela",
+        "#Rebeca",
+        "#Banda"
+      ]
+    },
+    "cena_52": {
+      "inicio": 1995.98,
+      "fim": 2014.32,
+      "capa_segundos": 3,
+      "titulo": "Fiorina se irrita enquanto organiza a sorveteria 😬",
+      "pergunta": "Por que ela está tão nervosa?",
+      "legenda": "Fiorina se irrita enquanto organiza a sorveteria. Por que ela está tão nervosa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Fiorina"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2028.22,
+      "fim": 2069.03,
+      "capa_segundos": 3,
+      "titulo": "Fiorina desabafa sobre o medo de perder a sorveteria",
+      "pergunta": "O que ela faria sem a sorveteria?",
+      "legenda": "Fiorina desabafa sobre o medo de perder a sorveteria. O que ela faria sem a sorveteria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Sorveteria",
+        "#Tristeza"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2069.25,
+      "fim": 2102.8,
+      "capa_segundos": 3,
+      "titulo": "Fiorina admite que Giuseppe tem razão ✨",
+      "pergunta": "Ela vai aceitar fechar o negócio?",
+      "legenda": "Fiorina admite que Giuseppe tem razão. Ela vai aceitar fechar o negócio?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Fiorina"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2117.43,
+      "fim": 2153.07,
+      "capa_segundos": 3,
+      "titulo": "Fiorina admite que a sorveteria dá prejuízo",
+      "pergunta": "Será que ainda existe uma solução?",
+      "legenda": "Fiorina admite que a sorveteria dá prejuízo. Será que ainda existe uma solução?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Giuseppe",
+        "#Familia"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2168.22,
+      "fim": 2188.98,
+      "capa_segundos": 3,
+      "titulo": "A equipe decide não enfrentar Thomas por enquanto ✨",
+      "pergunta": "O plano da festa vai dar certo?",
+      "legenda": "A equipe decide não enfrentar Thomas por enquanto. O plano da festa vai dar certo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Thomas"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2301.34,
+      "fim": 2316.9,
+      "capa_segundos": 3,
+      "titulo": "Manuela lembra Regina de que elas precisam fingir carinho",
+      "pergunta": "Regina vai continuar fingindo carinho?",
+      "legenda": "Manuela lembra Regina de que elas precisam fingir carinho. Regina vai continuar fingindo carinho?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Manuela",
+        "#Regina",
+        "#Confronto"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2338.03,
+      "fim": 2356.91,
+      "capa_segundos": 3,
+      "titulo": "Ofélio impede Joaquim de entrar na mansão ✨",
+      "pergunta": "Joaquim vai conseguir ver Manuela?",
+      "legenda": "Ofélio impede Joaquim de entrar na mansão. Joaquim vai conseguir ver Manuela?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Ofelio"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2357.91,
+      "fim": 2383.17,
+      "capa_segundos": 3,
+      "titulo": "Joaquim insiste em visitar Manuela escondido",
+      "pergunta": "Como ele vai entrar sem ser visto?",
+      "legenda": "Joaquim insiste em visitar Manuela escondido. Como ele vai entrar sem ser visto?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Joaquim",
+        "#Ofelio",
+        "#Suspense"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2396.48,
+      "fim": 2428.66,
+      "capa_segundos": 3,
+      "titulo": "Ofélio tem uma ideia para Joaquim entrar na mansão ✨",
+      "pergunta": "Será que o plano vai funcionar?",
+      "legenda": "Ofélio tem uma ideia para Joaquim entrar na mansão. Será que o plano vai funcionar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Ofelio"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2445.82,
+      "fim": 2467.68,
+      "capa_segundos": 3,
+      "titulo": "A promoção aumenta o movimento da sorveteria",
+      "pergunta": "A sorveteria vai se recuperar?",
+      "legenda": "A promoção aumenta o movimento da sorveteria. A sorveteria vai se recuperar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Sorveteria",
+        "#Promocao"
+      ]
+    },
+    "cena_62": {
+      "inicio": 2480.53,
+      "fim": 2501.29,
+      "capa_segundos": 3,
+      "titulo": "Omar exige cinco sorvetes grátis 👀",
+      "pergunta": "Omar está abusando da promoção?",
+      "legenda": "Omar exige cinco sorvetes grátis. Omar está abusando da promoção?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Omar"
+      ]
+    },
+    "cena_63": {
+      "inicio": 2502.07,
+      "fim": 2529.15,
+      "capa_segundos": 3,
+      "titulo": "Omar ameaça processar a sorveteria",
+      "pergunta": "Você acha justa essa ameaça?",
+      "legenda": "Omar ameaça processar a sorveteria. Você acha justa essa ameaça?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Omar",
+        "#Sorveteria",
+        "#Discussao"
+      ]
+    },
+    "cena_64": {
+      "inicio": 2565.31,
+      "fim": 2598.47,
+      "capa_segundos": 3,
+      "titulo": "Fiorina comemora o sucesso mas percebe a tristeza de Pedro ✨",
+      "pergunta": "Por que Pedro não consegue ficar feliz?",
+      "legenda": "Fiorina comemora o sucesso mas percebe a tristeza de Pedro. Por que Pedro não consegue ficar feliz?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Fiorina"
+      ]
+    },
+    "cena_65": {
+      "inicio": 2605.1,
+      "fim": 2643.66,
+      "capa_segundos": 3,
+      "titulo": "Fiorina culpa a teimosia de Pedro pela partida de Helena",
+      "pergunta": "Pedro deveria ir atrás de Helena?",
+      "legenda": "Fiorina culpa a teimosia de Pedro pela partida de Helena. Pedro deveria ir atrás de Helena?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Pedro",
+        "#Helena"
+      ]
+    },
+    "cena_66": {
+      "inicio": 2644.62,
+      "fim": 2672.82,
+      "capa_segundos": 3,
+      "titulo": "Fiorina manda Pedro deixar o orgulho e declarar seu amor 💙",
+      "pergunta": "Ele vai seguir o conselho da mãe?",
+      "legenda": "Fiorina manda Pedro deixar o orgulho e declarar seu amor. Ele vai seguir o conselho da mãe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#Fiorina"
+      ]
+    },
+    "cena_67": {
+      "inicio": 2673.32,
+      "fim": 2704.46,
+      "capa_segundos": 3,
+      "titulo": "Fiorina insiste que Pedro lute pelo amor de Helena",
+      "pergunta": "Será que ele ainda tem uma chance?",
+      "legenda": "Fiorina insiste que Pedro lute pelo amor de Helena. Será que ele ainda tem uma chance?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#Fiorina",
+        "#Pedro",
+        "#Romance"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 142.03,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 161.99,
+      "fim": 162.43,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 186.61,
+      "fim": 248.9,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 264.82,
+      "fim": 278.78,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 300.46,
+      "fim": 301.22,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 328.12,
+      "fim": 332.73,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 352.87,
+      "fim": 353.63,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 387.24,
+      "fim": 431.66,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 451.48,
+      "fim": 455.02,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 481.64,
+      "fim": 487.98,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 509.84,
+      "fim": 510.66,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 534.72,
+      "fim": 542.22,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 593.36,
+      "fim": 593.8,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 614.5,
+      "fim": 630.75,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 652.93,
+      "fim": 653.71,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 679.55,
+      "fim": 707.23,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 740.06,
+      "fim": 768.88,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 798.78,
+      "fim": 827.0,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 846.26,
+      "fim": 846.72,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 877.19,
+      "fim": 894.77,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 910.79,
+      "fim": 936.42,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 956.1,
+      "fim": 1038.9,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1058.7,
+      "fim": 1073.32,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1089.86,
+      "fim": 1104.07,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1124.75,
+      "fim": 1128.77,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1153.35,
+      "fim": 1154.97,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1181.61,
+      "fim": 1209.04,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1225.28,
+      "fim": 1236.46,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1265.43,
+      "fim": 1266.01,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1281.59,
+      "fim": 1282.41,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1308.25,
+      "fim": 1358.46,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1374.87,
+      "fim": 1400.9,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1420.38,
+      "fim": 1421.48,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1463.3,
+      "fim": 1484.95,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1500.09,
+      "fim": 1500.21,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1522.43,
+      "fim": 1522.49,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1540.83,
+      "fim": 1549.26,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1567.16,
+      "fim": 1567.2,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1587.92,
+      "fim": 1590.66,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1610.58,
+      "fim": 1610.9,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1652.54,
+      "fim": 1704.86,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1721.71,
+      "fim": 1722.03,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1744.11,
+      "fim": 1777.63,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1806.27,
+      "fim": 1806.37,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1831.03,
+      "fim": 1831.81,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1855.57,
+      "fim": 1905.69,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1931.4,
+      "fim": 1931.72,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1955.72,
+      "fim": 1956.26,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 1975.6,
+      "fim": 1995.98,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2014.32,
+      "fim": 2028.22,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2069.03,
+      "fim": 2069.25,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2102.8,
+      "fim": 2117.43,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2153.07,
+      "fim": 2168.22,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2188.98,
+      "fim": 2301.34,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2316.9,
+      "fim": 2338.03,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2356.91,
+      "fim": 2357.91,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2383.17,
+      "fim": 2396.48,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2428.66,
+      "fim": 2445.82,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2467.68,
+      "fim": 2480.53,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2501.29,
+      "fim": 2502.07,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2529.15,
+      "fim": 2565.31,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2598.47,
+      "fim": 2605.1,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2643.66,
+      "fim": 2644.62,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2672.82,
+      "fim": 2673.32,
+      "motivo": "Abertura ou trecho não selecionado: transição, pausa, música ou diálogo de menor interesse."
+    },
+    {
+      "inicio": 2704.46,
+      "fim": 2722.253,
+      "motivo": "Encerramento não selecionado."
+    }
+  ]
+}
