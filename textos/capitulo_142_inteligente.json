@@ -1,0 +1,1348 @@
+{
+  "capitulo": 142,
+  "execucao": "51767876399",
+  "duracao": 2677.994,
+  "cenas": {
+    "cena_01": {
+      "inicio": 191.69,
+      "fim": 214.79,
+      "capa_segundos": 3,
+      "titulo": "Safira confronta Rebeca e ameaça defender a empresa",
+      "pergunta": "Por que Safira está tão irritada?",
+      "legenda": "Safira confronta Rebeca e ameaça defender a empresa. Por que Safira está tão irritada?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#safira",
+        "#rebeca",
+        "#novela"
+      ]
+    },
+    "cena_02": {
+      "inicio": 215.39,
+      "fim": 232.72,
+      "capa_segundos": 3,
+      "titulo": "Rebeca tenta conter Safira durante a festa 👀",
+      "pergunta": "Será que Safira vai se arrepender?",
+      "legenda": "Rebeca tenta conter Safira durante a festa. Será que Safira vai se arrepender?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#rebeca"
+      ]
+    },
+    "cena_03": {
+      "inicio": 245.6,
+      "fim": 260.7,
+      "capa_segundos": 3,
+      "titulo": "Joaquim se machuca e Manuela quer ajudá-lo",
+      "pergunta": "Como ele vai sair dessa situação?",
+      "legenda": "Joaquim se machuca e Manuela quer ajudá-lo. Como ele vai sair dessa situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#manuela",
+        "#novela"
+      ]
+    },
+    "cena_04": {
+      "inicio": 280.0,
+      "fim": 308.1,
+      "capa_segundos": 3,
+      "titulo": "Sandra ouve Manuela chamar por Joaquim 👀",
+      "pergunta": "Será que ela descobriu a visita?",
+      "legenda": "Sandra ouve Manuela chamar por Joaquim. Será que ela descobriu a visita?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#manuela"
+      ]
+    },
+    "cena_05": {
+      "inicio": 308.98,
+      "fim": 336.5,
+      "capa_segundos": 3,
+      "titulo": "Manuela improvisa uma desculpa para Sandra",
+      "pergunta": "Sandra acreditou nessa história?",
+      "legenda": "Manuela improvisa uma desculpa para Sandra. Sandra acreditou nessa história?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_06": {
+      "inicio": 369.46,
+      "fim": 389.72,
+      "capa_segundos": 3,
+      "titulo": "Navarro e Vargas discutem por uma casca de laranja 👀",
+      "pergunta": "Quem tem razão nessa discussão?",
+      "legenda": "Navarro e Vargas discutem por uma casca de laranja. Quem tem razão nessa discussão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#navarro"
+      ]
+    },
+    "cena_07": {
+      "inicio": 407.66,
+      "fim": 437.1,
+      "capa_segundos": 3,
+      "titulo": "Ofélio tenta afastar os homens com um convite para o café",
+      "pergunta": "O plano vai funcionar?",
+      "legenda": "Ofélio tenta afastar os homens com um convite para o café. O plano vai funcionar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#ofelio",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_08": {
+      "inicio": 450.64,
+      "fim": 477.42,
+      "capa_segundos": 3,
+      "titulo": "Joaquim recebe ajuda depois da queda 👀",
+      "pergunta": "Ele conseguirá sair sem ser descoberto?",
+      "legenda": "Joaquim recebe ajuda depois da queda. Ele conseguirá sair sem ser descoberto?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_09": {
+      "inicio": 488.46,
+      "fim": 512.1,
+      "capa_segundos": 3,
+      "titulo": "Meire fiscaliza a aparência do sobrinho antes do trabalho",
+      "pergunta": "Ela está exagerando nas exigências?",
+      "legenda": "Meire fiscaliza a aparência do sobrinho antes do trabalho. Ela está exagerando nas exigências?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#dinho",
+        "#novela"
+      ]
+    },
+    "cena_10": {
+      "inicio": 513.06,
+      "fim": 535.62,
+      "capa_segundos": 3,
+      "titulo": "Meire explica por que o porteiro precisa estar impecável 👀",
+      "pergunta": "Você concorda com ela?",
+      "legenda": "Meire explica por que o porteiro precisa estar impecável. Você concorda com ela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_11": {
+      "inicio": 539.6,
+      "fim": 564.18,
+      "capa_segundos": 3,
+      "titulo": "Meire percebe que sua bolsa de moedas desapareceu",
+      "pergunta": "Onde será que ela deixou a bolsa?",
+      "legenda": "Meire percebe que sua bolsa de moedas desapareceu. Onde será que ela deixou a bolsa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#misterio",
+        "#novela"
+      ]
+    },
+    "cena_12": {
+      "inicio": 568.63,
+      "fim": 604.06,
+      "capa_segundos": 3,
+      "titulo": "Meire suspeita de um ladrão no condomínio 👀",
+      "pergunta": "Será que existe mesmo um ladrão?",
+      "legenda": "Meire suspeita de um ladrão no condomínio. Será que existe mesmo um ladrão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_13": {
+      "inicio": 611.93,
+      "fim": 651.87,
+      "capa_segundos": 3,
+      "titulo": "Ofélio tenta justificar o acidente de Joaquim",
+      "pergunta": "Os funcionários vão acreditar na explicação?",
+      "legenda": "Ofélio tenta justificar o acidente de Joaquim. Os funcionários vão acreditar na explicação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#ofelio",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_14": {
+      "inicio": 660.08,
+      "fim": 694.65,
+      "capa_segundos": 3,
+      "titulo": "Isabela entra em desespero com a apresentação da banda 👀",
+      "pergunta": "Como ela vai cantar no lugar da irmã?",
+      "legenda": "Isabela entra em desespero com a apresentação da banda. Como ela vai cantar no lugar da irmã?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_15": {
+      "inicio": 696.21,
+      "fim": 725.98,
+      "capa_segundos": 3,
+      "titulo": "Isabela decide descobrir se também tem talento para cantar",
+      "pergunta": "Será que ela consegue aprender?",
+      "legenda": "Isabela decide descobrir se também tem talento para cantar. Será que ela consegue aprender?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#isabela",
+        "#banda",
+        "#novela"
+      ]
+    },
+    "cena_16": {
+      "inicio": 732.1,
+      "fim": 750.59,
+      "capa_segundos": 3,
+      "titulo": "Rebeca comenta o constrangimento de Safira na festa 👀",
+      "pergunta": "O episódio vai virar assunto na empresa?",
+      "legenda": "Rebeca comenta o constrangimento de Safira na festa. O episódio vai virar assunto na empresa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#rebeca"
+      ]
+    },
+    "cena_17": {
+      "inicio": 751.39,
+      "fim": 773.89,
+      "capa_segundos": 3,
+      "titulo": "Helena suspeita que Safira quis competir com Rebeca",
+      "pergunta": "Foi ciúme ou coincidência?",
+      "legenda": "Helena suspeita que Safira quis competir com Rebeca. Foi ciúme ou coincidência?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#helena",
+        "#rebeca",
+        "#novela"
+      ]
+    },
+    "cena_18": {
+      "inicio": 773.89,
+      "fim": 798.97,
+      "capa_segundos": 3,
+      "titulo": "Helena descobre que a banda fará uma apresentação especial 👀",
+      "pergunta": "Por que ninguém avisou Helena?",
+      "legenda": "Helena descobre que a banda fará uma apresentação especial. Por que ninguém avisou Helena?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#helena"
+      ]
+    },
+    "cena_19": {
+      "inicio": 799.17,
+      "fim": 816.01,
+      "capa_segundos": 3,
+      "titulo": "Helena decide esclarecer a situação da banda",
+      "pergunta": "O que ela vai descobrir no vilarejo?",
+      "legenda": "Helena decide esclarecer a situação da banda. O que ela vai descobrir no vilarejo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#helena",
+        "#pedro",
+        "#novela"
+      ]
+    },
+    "cena_20": {
+      "inicio": 817.43,
+      "fim": 833.0,
+      "capa_segundos": 3,
+      "titulo": "Safira volta a provocar Rebeca na festa 👀",
+      "pergunta": "O que você achou da atitude dela?",
+      "legenda": "Safira volta a provocar Rebeca na festa. O que você achou da atitude dela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#safira"
+      ]
+    },
+    "cena_21": {
+      "inicio": 912.0,
+      "fim": 941.74,
+      "capa_segundos": 3,
+      "titulo": "Meire procura pistas com o porteiro",
+      "pergunta": "Dinho viu alguma coisa suspeita?",
+      "legenda": "Meire procura pistas com o porteiro. Dinho viu alguma coisa suspeita?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#dinho",
+        "#novela"
+      ]
+    },
+    "cena_22": {
+      "inicio": 942.48,
+      "fim": 968.26,
+      "capa_segundos": 3,
+      "titulo": "Meire se recusa a admitir que pode ter perdido a bolsa 👀",
+      "pergunta": "Será que ela está certa?",
+      "legenda": "Meire se recusa a admitir que pode ter perdido a bolsa. Será que ela está certa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_23": {
+      "inicio": 978.84,
+      "fim": 995.1,
+      "capa_segundos": 3,
+      "titulo": "Joaquim aparece machucado no condomínio",
+      "pergunta": "A queda vai levantar suspeitas?",
+      "legenda": "Joaquim aparece machucado no condomínio. A queda vai levantar suspeitas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#meire",
+        "#novela"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1003.14,
+      "fim": 1020.7,
+      "capa_segundos": 3,
+      "titulo": "Meire acredita que Joaquim está escondendo alguma coisa 👀",
+      "pergunta": "O que ela imagina que aconteceu?",
+      "legenda": "Meire acredita que Joaquim está escondendo alguma coisa. O que ela imagina que aconteceu?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1024.12,
+      "fim": 1048.64,
+      "capa_segundos": 3,
+      "titulo": "Joaquim conta como conseguiu entrar na mansão",
+      "pergunta": "Você teria coragem de fazer o mesmo?",
+      "legenda": "Joaquim conta como conseguiu entrar na mansão. Você teria coragem de fazer o mesmo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#manuela",
+        "#novela"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1056.98,
+      "fim": 1077.88,
+      "capa_segundos": 3,
+      "titulo": "Meire decide investigar o que Joaquim está escondendo 👀",
+      "pergunta": "Até onde ela vai com essa investigação?",
+      "legenda": "Meire decide investigar o que Joaquim está escondendo. Até onde ela vai com essa investigação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1083.38,
+      "fim": 1098.48,
+      "capa_segundos": 3,
+      "titulo": "Joaquim explica aos amigos como se machucou",
+      "pergunta": "Ele correu riscos demais?",
+      "legenda": "Joaquim explica aos amigos como se machucou. Ele correu riscos demais?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#julia",
+        "#novela"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1101.0,
+      "fim": 1135.02,
+      "capa_segundos": 3,
+      "titulo": "Meire conclui que Joaquim roubou sua bolsa 👀",
+      "pergunta": "Ela tem alguma prova dessa acusação?",
+      "legenda": "Meire conclui que Joaquim roubou sua bolsa. Ela tem alguma prova dessa acusação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1135.88,
+      "fim": 1161.02,
+      "capa_segundos": 3,
+      "titulo": "Meire promete impedir Joaquim de agir no condomínio",
+      "pergunta": "Que confusão ela vai arrumar agora?",
+      "legenda": "Meire promete impedir Joaquim de agir no condomínio. Que confusão ela vai arrumar agora?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1172.14,
+      "fim": 1194.62,
+      "capa_segundos": 3,
+      "titulo": "Manuela fica aflita sem notícias de Joaquim 👀",
+      "pergunta": "Quando ela vai saber que ele está bem?",
+      "legenda": "Manuela fica aflita sem notícias de Joaquim. Quando ela vai saber que ele está bem?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#manuela"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1197.85,
+      "fim": 1230.57,
+      "capa_segundos": 3,
+      "titulo": "Sandra estranha o nervosismo de Manuela",
+      "pergunta": "Ela vai perceber que a menina esconde algo?",
+      "legenda": "Sandra estranha o nervosismo de Manuela. Ela vai perceber que a menina esconde algo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#sandra",
+        "#novela"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1230.95,
+      "fim": 1252.85,
+      "capa_segundos": 3,
+      "titulo": "Sandra avisa que Regina está chamando Manuela 👀",
+      "pergunta": "Por que Manuela ficou tão assustada?",
+      "legenda": "Sandra avisa que Regina está chamando Manuela. Por que Manuela ficou tão assustada?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#sandra"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1273.1,
+      "fim": 1304.21,
+      "capa_segundos": 3,
+      "titulo": "Manuela tenta descobrir se Regina está desconfiada",
+      "pergunta": "Regina percebeu o nervosismo dela?",
+      "legenda": "Manuela tenta descobrir se Regina está desconfiada. Regina percebeu o nervosismo dela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#regina",
+        "#novela"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1307.02,
+      "fim": 1328.64,
+      "capa_segundos": 3,
+      "titulo": "Ofélio avisa que a entrega da frutaria terminou bem 👀",
+      "pergunta": "Manuela entendeu o recado?",
+      "legenda": "Ofélio avisa que a entrega da frutaria terminou bem. Manuela entendeu o recado?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#ofelio"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1337.26,
+      "fim": 1358.6,
+      "capa_segundos": 3,
+      "titulo": "A banda recebe jaquetas de uma marca de roupas",
+      "pergunta": "O que os integrantes acharam da surpresa?",
+      "legenda": "A banda recebe jaquetas de uma marca de roupas. O que os integrantes acharam da surpresa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#felipe",
+        "#novela"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1360.22,
+      "fim": 1395.16,
+      "capa_segundos": 3,
+      "titulo": "A banda descobre como funciona a parceria com a marca 👀",
+      "pergunta": "Você aceitaria essa proposta?",
+      "legenda": "A banda descobre como funciona a parceria com a marca. Você aceitaria essa proposta?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#banda"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1404.66,
+      "fim": 1430.72,
+      "capa_segundos": 3,
+      "titulo": "Fiorina percebe que as vendas não cobrem o conserto",
+      "pergunta": "Como a sorveteria vai sair dessa crise?",
+      "legenda": "Fiorina percebe que as vendas não cobrem o conserto. Como a sorveteria vai sair dessa crise?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#sorveteria",
+        "#novela"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1433.64,
+      "fim": 1460.06,
+      "capa_segundos": 3,
+      "titulo": "Fiorina faz as contas e se preocupa com as dívidas 👀",
+      "pergunta": "Será que ainda dá para salvar o negócio?",
+      "legenda": "Fiorina faz as contas e se preocupa com as dívidas. Será que ainda dá para salvar o negócio?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1460.32,
+      "fim": 1476.14,
+      "capa_segundos": 3,
+      "titulo": "Fiorina teme as consequências de não pagar Durval",
+      "pergunta": "Giuseppe vai descobrir a situação?",
+      "legenda": "Fiorina teme as consequências de não pagar Durval. Giuseppe vai descobrir a situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#durval",
+        "#novela"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1478.78,
+      "fim": 1509.86,
+      "capa_segundos": 3,
+      "titulo": "As economias viram a última esperança da sorveteria 👀",
+      "pergunta": "As vendas do dia seguinte serão suficientes?",
+      "legenda": "As economias viram a última esperança da sorveteria. As vendas do dia seguinte serão suficientes?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1526.51,
+      "fim": 1559.18,
+      "capa_segundos": 3,
+      "titulo": "Flávia procura o tio na igreja para desabafar",
+      "pergunta": "O que ela está querendo confessar?",
+      "legenda": "Flávia procura o tio na igreja para desabafar. O que ela está querendo confessar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#flavia",
+        "#confissao",
+        "#novela"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1562.58,
+      "fim": 1583.63,
+      "capa_segundos": 3,
+      "titulo": "Flávia revela que está apaixonada por um evangélico 👀",
+      "pergunta": "O tio vai aceitar esse amor?",
+      "legenda": "Flávia revela que está apaixonada por um evangélico. O tio vai aceitar esse amor?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#flavia"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1599.46,
+      "fim": 1633.5,
+      "capa_segundos": 3,
+      "titulo": "Meire interpreta as jaquetas da banda como prova de um crime",
+      "pergunta": "Até onde vai essa imaginação?",
+      "legenda": "Meire interpreta as jaquetas da banda como prova de um crime. Até onde vai essa imaginação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#banda",
+        "#novela"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1638.61,
+      "fim": 1664.87,
+      "capa_segundos": 3,
+      "titulo": "O padre desaprova os sentimentos de Flávia 👀",
+      "pergunta": "Ela deveria abrir mão desse amor?",
+      "legenda": "O padre desaprova os sentimentos de Flávia. Ela deveria abrir mão desse amor?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#flavia"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1665.29,
+      "fim": 1680.49,
+      "capa_segundos": 3,
+      "titulo": "Flávia questiona o tio e recebe uma penitência",
+      "pergunta": "Você concorda com a reação dele?",
+      "legenda": "Flávia questiona o tio e recebe uma penitência. Você concorda com a reação dele?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#flavia",
+        "#padre",
+        "#novela"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1691.05,
+      "fim": 1724.95,
+      "capa_segundos": 3,
+      "titulo": "Fiorina tenta evitar falar da crise durante o jantar 👀",
+      "pergunta": "A família vai conseguir jantar em paz?",
+      "legenda": "Fiorina tenta evitar falar da crise durante o jantar. A família vai conseguir jantar em paz?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1726.45,
+      "fim": 1757.01,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe toca no assunto das dívidas e irrita Fiorina",
+      "pergunta": "Ele precisava falar disso no jantar?",
+      "legenda": "Giuseppe toca no assunto das dívidas e irrita Fiorina. Ele precisava falar disso no jantar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#giuseppe",
+        "#fiorina",
+        "#novela"
+      ]
+    },
+    "cena_48": {
+      "inicio": 1758.17,
+      "fim": 1793.87,
+      "capa_segundos": 3,
+      "titulo": "Fiorina abandona o jantar depois da discussão 👀",
+      "pergunta": "Será que o casal vai se entender?",
+      "legenda": "Fiorina abandona o jantar depois da discussão. Será que o casal vai se entender?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_49": {
+      "inicio": 1796.51,
+      "fim": 1811.51,
+      "capa_segundos": 3,
+      "titulo": "Pedro tranquiliza o irmão sobre a briga dos pais",
+      "pergunta": "O amor deles vai superar essa fase?",
+      "legenda": "Pedro tranquiliza o irmão sobre a briga dos pais. O amor deles vai superar essa fase?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#pedro",
+        "#familia",
+        "#novela"
+      ]
+    },
+    "cena_50": {
+      "inicio": 1824.39,
+      "fim": 1849.66,
+      "capa_segundos": 3,
+      "titulo": "O padre tenta conversar depois de se despedir de Flávia 👀",
+      "pergunta": "O que ele queria dizer?",
+      "legenda": "O padre tenta conversar depois de se despedir de Flávia. O que ele queria dizer?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#flavia"
+      ]
+    },
+    "cena_51": {
+      "inicio": 1864.6,
+      "fim": 1892.38,
+      "capa_segundos": 3,
+      "titulo": "Otávio convida Rebeca para tomar café com ele",
+      "pergunta": "Ela vai conseguir passar mais tempo com ele?",
+      "legenda": "Otávio convida Rebeca para tomar café com ele. Ela vai conseguir passar mais tempo com ele?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#otavio",
+        "#rebeca",
+        "#novela"
+      ]
+    },
+    "cena_52": {
+      "inicio": 1899.1,
+      "fim": 1933.82,
+      "capa_segundos": 3,
+      "titulo": "Safira cria outra confusão na despedida da festa 👀",
+      "pergunta": "Como Otávio vai lidar com a situação?",
+      "legenda": "Safira cria outra confusão na despedida da festa. Como Otávio vai lidar com a situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#safira"
+      ]
+    },
+    "cena_53": {
+      "inicio": 1961.04,
+      "fim": 1989.99,
+      "capa_segundos": 3,
+      "titulo": "Joaquim é surpreendido por Meire e Dinho",
+      "pergunta": "Como ele vai sair dessa situação?",
+      "legenda": "Joaquim é surpreendido por Meire e Dinho. Como ele vai sair dessa situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#meire",
+        "#novela"
+      ]
+    },
+    "cena_54": {
+      "inicio": 1990.45,
+      "fim": 2020.23,
+      "capa_segundos": 3,
+      "titulo": "Meire acusa Joaquim de roubo e exige uma confissão 👀",
+      "pergunta": "Como ele vai provar sua inocência?",
+      "legenda": "Meire acusa Joaquim de roubo e exige uma confissão. Como ele vai provar sua inocência?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2043.64,
+      "fim": 2063.3,
+      "capa_segundos": 3,
+      "titulo": "Os irmãos percebem que Joaquim não voltou para casa",
+      "pergunta": "Onde será que ele está?",
+      "legenda": "Os irmãos percebem que Joaquim não voltou para casa. Onde será que ele está?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#joaquim",
+        "#irmaos",
+        "#novela"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2075.21,
+      "fim": 2098.87,
+      "capa_segundos": 3,
+      "titulo": "O gorro de Joaquim vira uma pista do desaparecimento 👀",
+      "pergunta": "Os irmãos vão encontrá-lo?",
+      "legenda": "O gorro de Joaquim vira uma pista do desaparecimento. Os irmãos vão encontrá-lo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2114.7,
+      "fim": 2134.52,
+      "capa_segundos": 3,
+      "titulo": "Meire insiste em interrogar Joaquim",
+      "pergunta": "Será que alguém vai ajudá-lo?",
+      "legenda": "Meire insiste em interrogar Joaquim. Será que alguém vai ajudá-lo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2135.06,
+      "fim": 2159.64,
+      "capa_segundos": 3,
+      "titulo": "Os irmãos chegam para defender Joaquim de Meire 👀",
+      "pergunta": "Ela vai deixar Joaquim em paz?",
+      "legenda": "Os irmãos chegam para defender Joaquim de Meire. Ela vai deixar Joaquim em paz?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2159.64,
+      "fim": 2175.94,
+      "capa_segundos": 3,
+      "titulo": "Os irmãos exigem provas e Joaquim nega o roubo",
+      "pergunta": "Quem será o responsável pelo sumiço da bolsa?",
+      "legenda": "Os irmãos exigem provas e Joaquim nega o roubo. Quem será o responsável pelo sumiço da bolsa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#joaquim",
+        "#novela"
+      ]
+    },
+    "cena_60": {
+      "inicio": 2191.87,
+      "fim": 2206.97,
+      "capa_segundos": 3,
+      "titulo": "Joaquim agradece aos irmãos pelo resgate 👀",
+      "pergunta": "O que você achou da união deles?",
+      "legenda": "Joaquim agradece aos irmãos pelo resgate. O que você achou da união deles?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_61": {
+      "inicio": 2217.68,
+      "fim": 2243.58,
+      "capa_segundos": 3,
+      "titulo": "Regina questiona Ofélio sobre a treliça quebrada",
+      "pergunta": "Ela vai descobrir como Joaquim entrou?",
+      "legenda": "Regina questiona Ofélio sobre a treliça quebrada. Ela vai descobrir como Joaquim entrou?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#regina",
+        "#ofelio",
+        "#novela"
+      ]
+    },
+    "cena_62": {
+      "inicio": 2246.22,
+      "fim": 2268.16,
+      "capa_segundos": 3,
+      "titulo": "Ofélio tenta defender a treliça mas Regina toma uma decisão 👀",
+      "pergunta": "O que vai acontecer com a janela de Manuela?",
+      "legenda": "Ofélio tenta defender a treliça mas Regina toma uma decisão. O que vai acontecer com a janela de Manuela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#ofelio"
+      ]
+    },
+    "cena_63": {
+      "inicio": 2296.39,
+      "fim": 2325.91,
+      "capa_segundos": 3,
+      "titulo": "Frederico provoca o chefe por causa da ressaca",
+      "pergunta": "O clima no trabalho vai piorar?",
+      "legenda": "Frederico provoca o chefe por causa da ressaca. O clima no trabalho vai piorar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#frederico",
+        "#ressaca",
+        "#novela"
+      ]
+    },
+    "cena_64": {
+      "inicio": 2344.36,
+      "fim": 2373.26,
+      "capa_segundos": 3,
+      "titulo": "O chefe pede a Lurdinha notícias sobre os comentários da festa 👀",
+      "pergunta": "O que os funcionários estão falando?",
+      "legenda": "O chefe pede a Lurdinha notícias sobre os comentários da festa. O que os funcionários estão falando?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#lurdinha"
+      ]
+    },
+    "cena_65": {
+      "inicio": 2373.56,
+      "fim": 2399.47,
+      "capa_segundos": 3,
+      "titulo": "Lurdinha tenta escapar das perguntas sobre a festa",
+      "pergunta": "Ela vai contar o que ouviu?",
+      "legenda": "Lurdinha tenta escapar das perguntas sobre a festa. Ela vai contar o que ouviu?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#lurdinha",
+        "#festa",
+        "#novela"
+      ]
+    },
+    "cena_66": {
+      "inicio": 2400.51,
+      "fim": 2430.51,
+      "capa_segundos": 3,
+      "titulo": "Uma hashtag deixa o chefe desesperado depois da festa 👀",
+      "pergunta": "Será que alguém publicou imagens dele?",
+      "legenda": "Uma hashtag deixa o chefe desesperado depois da festa. Será que alguém publicou imagens dele?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#festa"
+      ]
+    },
+    "cena_67": {
+      "inicio": 2479.96,
+      "fim": 2506.16,
+      "capa_segundos": 3,
+      "titulo": "Regina desconfia de Manuela e decide retirar a treliça",
+      "pergunta": "Como Joaquim vai voltar a visitá-la?",
+      "legenda": "Regina desconfia de Manuela e decide retirar a treliça. Como Joaquim vai voltar a visitá-la?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#regina",
+        "#manuela",
+        "#novela"
+      ]
+    },
+    "cena_68": {
+      "inicio": 2534.18,
+      "fim": 2558.05,
+      "capa_segundos": 3,
+      "titulo": "Isabela se prepara para aprender a cantar sozinha 👀",
+      "pergunta": "O treino vai dar resultado?",
+      "legenda": "Isabela se prepara para aprender a cantar sozinha. O treino vai dar resultado?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_69": {
+      "inicio": 2593.8,
+      "fim": 2618.02,
+      "capa_segundos": 3,
+      "titulo": "Uma ligação de Bertha surpreende Safira",
+      "pergunta": "Qual é a notícia tão urgente?",
+      "legenda": "Uma ligação de Bertha surpreende Safira. Qual é a notícia tão urgente?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#bertha",
+        "#safira",
+        "#novela"
+      ]
+    },
+    "cena_70": {
+      "inicio": 2619.22,
+      "fim": 2637.96,
+      "capa_segundos": 3,
+      "titulo": "Bertha avisa que Rebeca investiga um antigo investidor 👀",
+      "pergunta": "Que segredo Rebeca está prestes a descobrir?",
+      "legenda": "Bertha avisa que Rebeca investiga um antigo investidor. Que segredo Rebeca está prestes a descobrir?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#novela",
+        "#ftv",
+        "#bertha"
+      ]
+    },
+    "cena_71": {
+      "inicio": 2638.48,
+      "fim": 2677.994,
+      "capa_segundos": 3,
+      "titulo": "Bertha garante que manteve o segredo e Safira se irrita com Rebeca",
+      "pergunta": "O que Safira vai fazer agora?",
+      "legenda": "Bertha garante que manteve o segredo e Safira se irrita com Rebeca. O que Safira vai fazer agora?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#bertha",
+        "#safira",
+        "#novela"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 191.69,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 214.79,
+      "fim": 215.39,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 232.72,
+      "fim": 245.6,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 260.7,
+      "fim": 280.0,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 308.1,
+      "fim": 308.98,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 336.5,
+      "fim": 369.46,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 389.72,
+      "fim": 407.66,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 437.1,
+      "fim": 450.64,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 477.42,
+      "fim": 488.46,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 512.1,
+      "fim": 513.06,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 535.62,
+      "fim": 539.6,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 564.18,
+      "fim": 568.63,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 604.06,
+      "fim": 611.93,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 651.87,
+      "fim": 660.08,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 694.65,
+      "fim": 696.21,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 725.98,
+      "fim": 732.1,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 750.59,
+      "fim": 751.39,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 798.97,
+      "fim": 799.17,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 816.01,
+      "fim": 817.43,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 833.0,
+      "fim": 912.0,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 941.74,
+      "fim": 942.48,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 968.26,
+      "fim": 978.84,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 995.1,
+      "fim": 1003.14,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1020.7,
+      "fim": 1024.12,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1048.64,
+      "fim": 1056.98,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1077.88,
+      "fim": 1083.38,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1098.48,
+      "fim": 1101.0,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1135.02,
+      "fim": 1135.88,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1161.02,
+      "fim": 1172.14,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1194.62,
+      "fim": 1197.85,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1230.57,
+      "fim": 1230.95,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1252.85,
+      "fim": 1273.1,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1304.21,
+      "fim": 1307.02,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1328.64,
+      "fim": 1337.26,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1358.6,
+      "fim": 1360.22,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1395.16,
+      "fim": 1404.66,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1430.72,
+      "fim": 1433.64,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1460.06,
+      "fim": 1460.32,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1476.14,
+      "fim": 1478.78,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1509.86,
+      "fim": 1526.51,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1559.18,
+      "fim": 1562.58,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1583.63,
+      "fim": 1599.46,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1633.5,
+      "fim": 1638.61,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1664.87,
+      "fim": 1665.29,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1680.49,
+      "fim": 1691.05,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1724.95,
+      "fim": 1726.45,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1757.01,
+      "fim": 1758.17,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1793.87,
+      "fim": 1796.51,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1811.51,
+      "fim": 1824.39,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1849.66,
+      "fim": 1864.6,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1892.38,
+      "fim": 1899.1,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1933.82,
+      "fim": 1961.04,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 1989.99,
+      "fim": 1990.45,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2020.23,
+      "fim": 2043.64,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2063.3,
+      "fim": 2075.21,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2098.87,
+      "fim": 2114.7,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2134.52,
+      "fim": 2135.06,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2175.94,
+      "fim": 2191.87,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2206.97,
+      "fim": 2217.68,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2243.58,
+      "fim": 2246.22,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2268.16,
+      "fim": 2296.39,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2325.91,
+      "fim": 2344.36,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2373.26,
+      "fim": 2373.56,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2399.47,
+      "fim": 2400.51,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2430.51,
+      "fim": 2479.96,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2506.16,
+      "fim": 2534.18,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2558.05,
+      "fim": 2593.8,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2618.02,
+      "fim": 2619.22,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    },
+    {
+      "inicio": 2637.96,
+      "fim": 2638.48,
+      "motivo": "Intervalo não selecionado na análise narrativa da transcrição (pausa, transição, música ou fala secundária)."
+    }
+  ]
+}
