@@ -1,0 +1,902 @@
+{
+  "capitulo": 141,
+  "execucao": "51552739805",
+  "duracao": 2704.368,
+  "cenas": {
+    "cena_01": {
+      "inicio": 125.64,
+      "fim": 156.76,
+      "capa_segundos": 3,
+      "titulo": "Fiorina aconselha Pedro a fazer uma loucura por amor",
+      "pergunta": "Pedro deveria seguir o conselho da mãe?",
+      "legenda": "Fiorina aconselha Pedro a fazer uma loucura por amor. Pedro deveria seguir o conselho da mãe?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#pedro",
+        "#fiorina",
+        "#helena"
+      ]
+    },
+    "cena_02": {
+      "inicio": 197.14,
+      "fim": 228.44,
+      "capa_segundos": 3,
+      "titulo": "Otávio surpreende Safira com uma pergunta sobre o carro 👀",
+      "pergunta": "Será que ele acreditou na desculpa?",
+      "legenda": "Otávio surpreende Safira com uma pergunta sobre o carro. Será que ele acreditou na desculpa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#safira"
+      ]
+    },
+    "cena_03": {
+      "inicio": 229.12,
+      "fim": 252.22,
+      "capa_segundos": 3,
+      "titulo": "Otávio quer saber quem estava ao lado de Safira",
+      "pergunta": "Por que Safira ficou tão nervosa?",
+      "legenda": "Otávio quer saber quem estava ao lado de Safira. Por que Safira ficou tão nervosa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#safira",
+        "#otavio",
+        "#misterio"
+      ]
+    },
+    "cena_04": {
+      "inicio": 278.02,
+      "fim": 297.88,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe perde a paciência com Nico 👀",
+      "pergunta": "Por que ele não comemora as vendas?",
+      "legenda": "Giuseppe perde a paciência com Nico. Por que ele não comemora as vendas?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#giuseppe"
+      ]
+    },
+    "cena_05": {
+      "inicio": 301.34,
+      "fim": 324.46,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe alerta que um dia de vendas não salva o negócio",
+      "pergunta": "Você acha que ele tem razão?",
+      "legenda": "Giuseppe alerta que um dia de vendas não salva o negócio. Você acha que ele tem razão?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#giuseppe",
+        "#nico",
+        "#negocios"
+      ]
+    },
+    "cena_06": {
+      "inicio": 325.12,
+      "fim": 346.48,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe conta como começou a negociar aos dois anos 👀",
+      "pergunta": "Você acreditou nessa história?",
+      "legenda": "Giuseppe conta como começou a negociar aos dois anos. Você acreditou nessa história?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#giuseppe"
+      ]
+    },
+    "cena_07": {
+      "inicio": 347.16,
+      "fim": 377.28,
+      "capa_segundos": 3,
+      "titulo": "Nico acusa Giuseppe de pessimismo",
+      "pergunta": "A sorveteria vai conseguir sobreviver?",
+      "legenda": "Nico acusa Giuseppe de pessimismo. A sorveteria vai conseguir sobreviver?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#giuseppe",
+        "#nico",
+        "#fiorina"
+      ]
+    },
+    "cena_08": {
+      "inicio": 379.42,
+      "fim": 409.18,
+      "capa_segundos": 3,
+      "titulo": "A banda se reúne e Pedro traz uma notícia inesperada 👀",
+      "pergunta": "Como será a banda sem Helena?",
+      "legenda": "A banda se reúne e Pedro traz uma notícia inesperada. Como será a banda sem Helena?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#pedro"
+      ]
+    },
+    "cena_09": {
+      "inicio": 412.44,
+      "fim": 437.4,
+      "capa_segundos": 3,
+      "titulo": "A banda questiona a saída de Helena",
+      "pergunta": "O grupo deveria continuar ensaiando?",
+      "legenda": "A banda questiona a saída de Helena. O grupo deveria continuar ensaiando?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#helena",
+        "#pedro",
+        "#banda"
+      ]
+    },
+    "cena_10": {
+      "inicio": 437.9,
+      "fim": 469.64,
+      "capa_segundos": 3,
+      "titulo": "Pedro insiste que o show precisa acontecer 👀",
+      "pergunta": "A banda vai superar essa mudança?",
+      "legenda": "Pedro insiste que o show precisa acontecer. A banda vai superar essa mudança?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#pedro"
+      ]
+    },
+    "cena_11": {
+      "inicio": 486.74,
+      "fim": 509.42,
+      "capa_segundos": 3,
+      "titulo": "Frederico provoca o colega sobre seu ego",
+      "pergunta": "Quem levou a melhor na provocação?",
+      "legenda": "Frederico provoca o colega sobre seu ego. Quem levou a melhor na provocação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#frederico",
+        "#festa",
+        "#humor"
+      ]
+    },
+    "cena_12": {
+      "inicio": 527.27,
+      "fim": 555.39,
+      "capa_segundos": 3,
+      "titulo": "Otávio faz uma promessa aos funcionários 👀",
+      "pergunta": "Ele vai honrar o legado da família?",
+      "legenda": "Otávio faz uma promessa aos funcionários. Ele vai honrar o legado da família?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#otavio"
+      ]
+    },
+    "cena_13": {
+      "inicio": 618.68,
+      "fim": 641.74,
+      "capa_segundos": 3,
+      "titulo": "Um garoto surpreende o comerciante ao pedir trabalho",
+      "pergunta": "Será que ele vai conseguir a oportunidade?",
+      "legenda": "Um garoto surpreende o comerciante ao pedir trabalho. Será que ele vai conseguir a oportunidade?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#joaquim",
+        "#trabalho",
+        "#frutaria"
+      ]
+    },
+    "cena_14": {
+      "inicio": 642.2,
+      "fim": 681.68,
+      "capa_segundos": 3,
+      "titulo": "O comerciante hesita antes de dar uma chance ao garoto 👀",
+      "pergunta": "Você contrataria alguém tão determinado?",
+      "legenda": "O comerciante hesita antes de dar uma chance ao garoto. Você contrataria alguém tão determinado?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_15": {
+      "inicio": 696.08,
+      "fim": 726.6,
+      "capa_segundos": 3,
+      "titulo": "Isabela alega não estar preparada para cantar",
+      "pergunta": "Os amigos vão perceber o disfarce?",
+      "legenda": "Isabela alega não estar preparada para cantar. Os amigos vão perceber o disfarce?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#isabela",
+        "#banda",
+        "#segredo"
+      ]
+    },
+    "cena_16": {
+      "inicio": 727.24,
+      "fim": 760.46,
+      "capa_segundos": 3,
+      "titulo": "Isabela promete cantar mas impõe uma condição 👀",
+      "pergunta": "Até quando ela vai adiar a apresentação?",
+      "legenda": "Isabela promete cantar mas impõe uma condição. Até quando ela vai adiar a apresentação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#isabela"
+      ]
+    },
+    "cena_17": {
+      "inicio": 797.46,
+      "fim": 835.06,
+      "capa_segundos": 3,
+      "titulo": "Helena teme não se encaixar na festa da empresa",
+      "pergunta": "Ela vai conseguir se enturmar?",
+      "legenda": "Helena teme não se encaixar na festa da empresa. Ela vai conseguir se enturmar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#helena",
+        "#rebeca",
+        "#festa"
+      ]
+    },
+    "cena_18": {
+      "inicio": 837.22,
+      "fim": 874.38,
+      "capa_segundos": 3,
+      "titulo": "Os convidados discutem quem vai estrear o karaokê 👀",
+      "pergunta": "Quem deveria cantar primeiro?",
+      "legenda": "Os convidados discutem quem vai estrear o karaokê. Quem deveria cantar primeiro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#festa"
+      ]
+    },
+    "cena_19": {
+      "inicio": 947.88,
+      "fim": 966.11,
+      "capa_segundos": 3,
+      "titulo": "Rebeca aceita cantar uma música romântica",
+      "pergunta": "Você cantaria na frente de todos?",
+      "legenda": "Rebeca aceita cantar uma música romântica. Você cantaria na frente de todos?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#rebeca",
+        "#festa",
+        "#karaoke"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1036.72,
+      "fim": 1067.3,
+      "capa_segundos": 3,
+      "titulo": "Júlia prepara uma armação e garante que vai funcionar 👀",
+      "pergunta": "O plano vai dar certo?",
+      "legenda": "Júlia prepara uma armação e garante que vai funcionar. O plano vai dar certo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#julia"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1117.44,
+      "fim": 1139.98,
+      "capa_segundos": 3,
+      "titulo": "Uma suposta amiga de Bira deixa um recado suspeito",
+      "pergunta": "Letícia vai cair nessa armação?",
+      "legenda": "Uma suposta amiga de Bira deixa um recado suspeito. Letícia vai cair nessa armação?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#bira",
+        "#leticia",
+        "#ciumes"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1155.24,
+      "fim": 1170.6,
+      "capa_segundos": 3,
+      "titulo": "André entrega uma carta que desperta o ciúme de Letícia 👀",
+      "pergunta": "Quem será a admiradora misteriosa?",
+      "legenda": "André entrega uma carta que desperta o ciúme de Letícia. Quem será a admiradora misteriosa?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#andre"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1171.04,
+      "fim": 1186.38,
+      "capa_segundos": 3,
+      "titulo": "Letícia tenta ficar com a carta destinada a Bira",
+      "pergunta": "Ela vai entregar mesmo a carta?",
+      "legenda": "Letícia tenta ficar com a carta destinada a Bira. Ela vai entregar mesmo a carta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#leticia",
+        "#bira",
+        "#ciumes"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1337.5,
+      "fim": 1357.1,
+      "capa_segundos": 3,
+      "titulo": "Fiorina comemora as vendas e provoca Giuseppe 👀",
+      "pergunta": "Será que a alegria vai durar?",
+      "legenda": "Fiorina comemora as vendas e provoca Giuseppe. Será que a alegria vai durar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1358.04,
+      "fim": 1378.34,
+      "capa_segundos": 3,
+      "titulo": "Giuseppe confronta Fiorina por causa de uma dívida",
+      "pergunta": "Por que ela escondeu essa conta?",
+      "legenda": "Giuseppe confronta Fiorina por causa de uma dívida. Por que ela escondeu essa conta?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#giuseppe",
+        "#fiorina",
+        "#divida"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1381.38,
+      "fim": 1406.58,
+      "capa_segundos": 3,
+      "titulo": "Fiorina admite que não tinha dinheiro para pagar 👀",
+      "pergunta": "O movimento da sorveteria será suficiente?",
+      "legenda": "Fiorina admite que não tinha dinheiro para pagar. O movimento da sorveteria será suficiente?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#fiorina"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1406.58,
+      "fim": 1424.55,
+      "capa_segundos": 3,
+      "titulo": "Fiorina foge da conversa sobre as contas",
+      "pergunta": "Ela deveria enfrentar o problema?",
+      "legenda": "Fiorina foge da conversa sobre as contas. Ela deveria enfrentar o problema?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#fiorina",
+        "#giuseppe",
+        "#discussao"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1433.3,
+      "fim": 1462.78,
+      "capa_segundos": 3,
+      "titulo": "A banda percebe que o ensaio não está dando certo 👀",
+      "pergunta": "Como eles vão recuperar o ritmo?",
+      "legenda": "A banda percebe que o ensaio não está dando certo. Como eles vão recuperar o ritmo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#banda"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1475.08,
+      "fim": 1491.16,
+      "capa_segundos": 3,
+      "titulo": "Nair pergunta por Helena e Manuela",
+      "pergunta": "Quem vai substituir Helena?",
+      "legenda": "Nair pergunta por Helena e Manuela. Quem vai substituir Helena?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#nair",
+        "#banda",
+        "#helena"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1492.32,
+      "fim": 1519.8,
+      "capa_segundos": 3,
+      "titulo": "Nair sugere Omar como novo integrante da banda 👀",
+      "pergunta": "Você acha que Omar deveria entrar?",
+      "legenda": "Nair sugere Omar como novo integrante da banda. Você acha que Omar deveria entrar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#nair"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1528.8,
+      "fim": 1550.56,
+      "capa_segundos": 3,
+      "titulo": "Mateus questiona a ideia de convidar Omar",
+      "pergunta": "Omar vai causar problemas no grupo?",
+      "legenda": "Mateus questiona a ideia de convidar Omar. Omar vai causar problemas no grupo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#mateus",
+        "#omar",
+        "#banda"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1563.19,
+      "fim": 1589.0,
+      "capa_segundos": 3,
+      "titulo": "O entregador se prepara para visitar a casa dos Junqueira 👀",
+      "pergunta": "O que ele pretende fazer lá?",
+      "legenda": "O entregador se prepara para visitar a casa dos Junqueira. O que ele pretende fazer lá?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1599.71,
+      "fim": 1621.38,
+      "capa_segundos": 3,
+      "titulo": "O entregador pede para usar o banheiro",
+      "pergunta": "Será que ele tem outro motivo para entrar?",
+      "legenda": "O entregador pede para usar o banheiro. Será que ele tem outro motivo para entrar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#joaquim",
+        "#entrega",
+        "#misterio"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1653.12,
+      "fim": 1676.29,
+      "capa_segundos": 3,
+      "titulo": "Letícia espia uma declaração de amor para Bira 👀",
+      "pergunta": "Ela vai admitir que está com ciúmes?",
+      "legenda": "Letícia espia uma declaração de amor para Bira. Ela vai admitir que está com ciúmes?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#leticia"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1702.58,
+      "fim": 1722.7,
+      "capa_segundos": 3,
+      "titulo": "O plano para provocar ciúmes em Letícia começa a funcionar",
+      "pergunta": "Será que Letícia está apaixonada?",
+      "legenda": "O plano para provocar ciúmes em Letícia começa a funcionar. Será que Letícia está apaixonada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#bira",
+        "#leticia",
+        "#armacao"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1723.32,
+      "fim": 1758.78,
+      "capa_segundos": 3,
+      "titulo": "Bira quer convidar Letícia para sair mas recebe um alerta 👀",
+      "pergunta": "Ele deveria parar com o jogo?",
+      "legenda": "Bira quer convidar Letícia para sair mas recebe um alerta. Ele deveria parar com o jogo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#bira"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1763.59,
+      "fim": 1784.69,
+      "capa_segundos": 3,
+      "titulo": "Manuela é apressada durante sua tarefa",
+      "pergunta": "Ela vai conseguir descansar?",
+      "legenda": "Manuela é apressada durante sua tarefa. Ela vai conseguir descansar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#manuela",
+        "#castigo",
+        "#pressao"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1805.79,
+      "fim": 1828.64,
+      "capa_segundos": 3,
+      "titulo": "Ofélio teme que o plano seja descoberto 👀",
+      "pergunta": "O risco vale a pena?",
+      "legenda": "Ofélio teme que o plano seja descoberto. O risco vale a pena?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#ofelio"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1845.94,
+      "fim": 1865.42,
+      "capa_segundos": 3,
+      "titulo": "Manuela se assusta com a chegada de Joaquim",
+      "pergunta": "Será que Regina vai descobrir a visita?",
+      "legenda": "Manuela se assusta com a chegada de Joaquim. Será que Regina vai descobrir a visita?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#manuela",
+        "#joaquim",
+        "#perigo"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1869.61,
+      "fim": 1891.47,
+      "capa_segundos": 3,
+      "titulo": "Joaquim promete ficar com Manuela 👀",
+      "pergunta": "O que você achou desse reencontro?",
+      "legenda": "Joaquim promete ficar com Manuela. O que você achou desse reencontro?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#joaquim"
+      ]
+    },
+    "cena_41": {
+      "inicio": 2110.48,
+      "fim": 2136.08,
+      "capa_segundos": 3,
+      "titulo": "Omar recebe um convite inesperado para entrar na banda",
+      "pergunta": "Por que Sabrina ficou chateada?",
+      "legenda": "Omar recebe um convite inesperado para entrar na banda. Por que Sabrina ficou chateada?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#omar",
+        "#banda",
+        "#mateus"
+      ]
+    },
+    "cena_42": {
+      "inicio": 2139.96,
+      "fim": 2157.3,
+      "capa_segundos": 3,
+      "titulo": "Os amigos tentam convencer Omar a aceitar o convite 👀",
+      "pergunta": "Ele vai aceitar tocar com o grupo?",
+      "legenda": "Os amigos tentam convencer Omar a aceitar o convite. Ele vai aceitar tocar com o grupo?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#omar"
+      ]
+    },
+    "cena_43": {
+      "inicio": 2161.54,
+      "fim": 2178.14,
+      "capa_segundos": 3,
+      "titulo": "O pai de Omar exige que ele aceite o convite",
+      "pergunta": "Omar entrou por vontade própria?",
+      "legenda": "O pai de Omar exige que ele aceite o convite. Omar entrou por vontade própria?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#omar",
+        "#banda",
+        "#familia"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2262.98,
+      "fim": 2306.52,
+      "capa_segundos": 3,
+      "titulo": "A serenata para Lurdinha provoca comentários 👀",
+      "pergunta": "Por que ela mandou o cantor descer do palco?",
+      "legenda": "A serenata para Lurdinha provoca comentários. Por que ela mandou o cantor descer do palco?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#lurdinha"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2308.56,
+      "fim": 2343.53,
+      "capa_segundos": 3,
+      "titulo": "Helena fica envergonhada e recebe um convite",
+      "pergunta": "Ela vai aceitar cantar?",
+      "legenda": "Helena fica envergonhada e recebe um convite. Ela vai aceitar cantar?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#helena",
+        "#rebeca",
+        "#festa"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2476.89,
+      "fim": 2496.55,
+      "capa_segundos": 3,
+      "titulo": "Joaquim conta como Meire acabou na delegacia 👀",
+      "pergunta": "Meire merecia essa lição?",
+      "legenda": "Joaquim conta como Meire acabou na delegacia. Meire merecia essa lição?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#novela",
+        "#ftv",
+        "#meire"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2500.03,
+      "fim": 2516.1,
+      "capa_segundos": 3,
+      "titulo": "Joaquim precisa ir embora e Manuela agradece a visita",
+      "pergunta": "Quando eles vão se encontrar novamente?",
+      "legenda": "Joaquim precisa ir embora e Manuela agradece a visita. Quando eles vão se encontrar novamente?",
+      "hashtags": [
+        "#cumplicesdeumresgate",
+        "#joaquim",
+        "#manuela",
+        "#despedida"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 125.64,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 156.76,
+      "fim": 197.14,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 228.44,
+      "fim": 229.12,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 252.22,
+      "fim": 278.02,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 297.88,
+      "fim": 301.34,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 324.46,
+      "fim": 325.12,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 346.48,
+      "fim": 347.16,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 377.28,
+      "fim": 379.42,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 409.18,
+      "fim": 412.44,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 437.4,
+      "fim": 437.9,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 469.64,
+      "fim": 486.74,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 509.42,
+      "fim": 527.27,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 555.39,
+      "fim": 618.68,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 641.74,
+      "fim": 642.2,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 681.68,
+      "fim": 696.08,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 726.6,
+      "fim": 727.24,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 760.46,
+      "fim": 797.46,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 835.06,
+      "fim": 837.22,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 874.38,
+      "fim": 947.88,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 966.11,
+      "fim": 1036.72,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1067.3,
+      "fim": 1117.44,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1139.98,
+      "fim": 1155.24,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1170.6,
+      "fim": 1171.04,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1186.38,
+      "fim": 1337.5,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1357.1,
+      "fim": 1358.04,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1378.34,
+      "fim": 1381.38,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1424.55,
+      "fim": 1433.3,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1462.78,
+      "fim": 1475.08,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1491.16,
+      "fim": 1492.32,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1519.8,
+      "fim": 1528.8,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1550.56,
+      "fim": 1563.19,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1589.0,
+      "fim": 1599.71,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1621.38,
+      "fim": 1653.12,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1676.29,
+      "fim": 1702.58,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1722.7,
+      "fim": 1723.32,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1758.78,
+      "fim": 1763.59,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1784.69,
+      "fim": 1805.79,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1828.64,
+      "fim": 1845.94,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1865.42,
+      "fim": 1869.61,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 1891.47,
+      "fim": 2110.48,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2136.08,
+      "fim": 2139.96,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2157.3,
+      "fim": 2161.54,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2178.14,
+      "fim": 2262.98,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2306.52,
+      "fim": 2308.56,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2343.53,
+      "fim": 2476.89,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2496.55,
+      "fim": 2500.03,
+      "motivo": "Abertura, intervalo de música ou trecho não selecionado para o corte narrativo, conforme transcrição."
+    },
+    {
+      "inicio": 2516.1,
+      "fim": 2704.368,
+      "motivo": "Trechos finais não selecionados, incluindo apresentação musical e encerramento."
+    }
+  ]
+}
