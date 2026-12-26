@@ -1,0 +1,833 @@
+{
+  "capitulo": 145,
+  "execucao": "51949063101",
+  "duracao": 2580.885,
+  "cenas": {
+    "cena_01": {
+      "inicio": 0,
+      "fim": 44.21,
+      "capa_segundos": 3.08,
+      "titulo": "A banda aparece no Domingo Legal 🎤",
+      "pergunta": "Como foi a participação da banda?",
+      "legenda": "A banda aparece no Domingo Legal 🎤 — Como foi a participação da banda?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_02": {
+      "inicio": 44.21,
+      "fim": 101.56,
+      "capa_segundos": 3,
+      "titulo": "Continuação da abertura do capítulo",
+      "pergunta": "O que você espera deste capítulo?",
+      "legenda": "Continuação da abertura do capítulo — O que você espera deste capítulo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#capitulo145",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_03": {
+      "inicio": 101.56,
+      "fim": 158.92,
+      "capa_segundos": 3,
+      "titulo": "O capítulo continua 👀",
+      "pergunta": "Qual personagem você mais gosta de acompanhar?",
+      "legenda": "O capítulo continua 👀 — Qual personagem você mais gosta de acompanhar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#capitulo145",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_04": {
+      "inicio": 158.92,
+      "fim": 203.32,
+      "capa_segundos": 3,
+      "titulo": "A admiração por Patrícia chama a atenção",
+      "pergunta": "Quem também ficaria empolgado nesse encontro?",
+      "legenda": "A admiração por Patrícia chama a atenção — Quem também ficaria empolgado nesse encontro?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#patricia",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_05": {
+      "inicio": 203.32,
+      "fim": 236.75,
+      "capa_segundos": 2.96,
+      "titulo": "Priscila insiste em tirar selfies com Patrícia 📸",
+      "pergunta": "Você também pediria outra foto?",
+      "legenda": "Priscila insiste em tirar selfies com Patrícia 📸 — Você também pediria outra foto?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#priscila",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_06": {
+      "inicio": 236.75,
+      "fim": 263.57,
+      "capa_segundos": 3.05,
+      "titulo": "Priscila finalmente consegue a foto que queria",
+      "pergunta": "Será que os amigos tiveram paciência demais?",
+      "legenda": "Priscila finalmente consegue a foto que queria — Será que os amigos tiveram paciência demais?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#priscila",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_07": {
+      "inicio": 263.57,
+      "fim": 296.81,
+      "capa_segundos": 3.38,
+      "titulo": "Rebeca se desculpa com Otávio pelo comportamento de Manu 😔",
+      "pergunta": "Será que ela vai entender o que está acontecendo?",
+      "legenda": "Rebeca se desculpa com Otávio pelo comportamento de Manu 😔 — Será que ela vai entender o que está acontecendo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#rebeca",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_08": {
+      "inicio": 296.81,
+      "fim": 326.84,
+      "capa_segundos": 3.05,
+      "titulo": "Otávio aconselha Rebeca a ter paciência com Manu",
+      "pergunta": "O passado explica essa mudança de comportamento?",
+      "legenda": "Otávio aconselha Rebeca a ter paciência com Manu — O passado explica essa mudança de comportamento?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#rebeca",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_09": {
+      "inicio": 326.84,
+      "fim": 376.96,
+      "capa_segundos": 1.62,
+      "titulo": "Fiorina desabafa sobre Giuseppe com o padre 😡",
+      "pergunta": "Será que o padre consegue acalmá-la?",
+      "legenda": "Fiorina desabafa sobre Giuseppe com o padre 😡 — Será que o padre consegue acalmá-la?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_10": {
+      "inicio": 376.96,
+      "fim": 420.41,
+      "capa_segundos": 3.03,
+      "titulo": "Fiorina teme que Giuseppe feche a sorveteria",
+      "pergunta": "Ele deveria dar mais uma chance ao negócio?",
+      "legenda": "Fiorina teme que Giuseppe feche a sorveteria — Ele deveria dar mais uma chance ao negócio?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_11": {
+      "inicio": 420.41,
+      "fim": 468.68,
+      "capa_segundos": 4.53,
+      "titulo": "Ensaio confirmado e Fiorina insiste na sorveteria 🍦",
+      "pergunta": "Será que ela conseguirá defender o que ama?",
+      "legenda": "Ensaio confirmado e Fiorina insiste na sorveteria 🍦 — Será que ela conseguirá defender o que ama?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_12": {
+      "inicio": 468.68,
+      "fim": 517.93,
+      "capa_segundos": 2.94,
+      "titulo": "Fiorina tenta convencer o padre a intervir",
+      "pergunta": "O padre deveria se envolver nessa situação?",
+      "legenda": "Fiorina tenta convencer o padre a intervir — O padre deveria se envolver nessa situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_13": {
+      "inicio": 517.93,
+      "fim": 559.08,
+      "capa_segundos": 3.05,
+      "titulo": "Uma conversa sobre saudade e mudanças 💕",
+      "pergunta": "Será que essa amizade pode virar algo mais?",
+      "legenda": "Uma conversa sobre saudade e mudanças 💕 — Será que essa amizade pode virar algo mais?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#amizade",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_14": {
+      "inicio": 559.08,
+      "fim": 601.74,
+      "capa_segundos": 3.05,
+      "titulo": "A semelhança entre a cantora e a menina surpreende",
+      "pergunta": "Será que alguém vai descobrir o segredo?",
+      "legenda": "A semelhança entre a cantora e a menina surpreende — Será que alguém vai descobrir o segredo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#segredo",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_15": {
+      "inicio": 601.74,
+      "fim": 646.85,
+      "capa_segundos": 1.43,
+      "titulo": "Os fãs cercam o prédio da banda 😱",
+      "pergunta": "Como os integrantes vão conseguir entrar?",
+      "legenda": "Os fãs cercam o prédio da banda 😱 — Como os integrantes vão conseguir entrar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_16": {
+      "inicio": 646.85,
+      "fim": 693.49,
+      "capa_segundos": 3,
+      "titulo": "A participação na TV levanta suspeitas sobre o sequestro",
+      "pergunta": "Será que finalmente descobriram a ligação entre as meninas?",
+      "legenda": "A participação na TV levanta suspeitas sobre o sequestro — Será que finalmente descobriram a ligação entre as meninas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#segredo",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_17": {
+      "inicio": 693.49,
+      "fim": 738.88,
+      "capa_segundos": 2.37,
+      "titulo": "O segredo das gêmeas precisa ser protegido 🤫",
+      "pergunta": "Você conseguiria guardar uma informação tão importante?",
+      "legenda": "O segredo das gêmeas precisa ser protegido 🤫 — Você conseguiria guardar uma informação tão importante?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#gemeas",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_18": {
+      "inicio": 738.88,
+      "fim": 791.86,
+      "capa_segundos": 6.97,
+      "titulo": "A banda quer atender os fãs apesar do perigo",
+      "pergunta": "Você daria autógrafos nessa situação?",
+      "legenda": "A banda quer atender os fãs apesar do perigo — Você daria autógrafos nessa situação?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_19": {
+      "inicio": 791.86,
+      "fim": 835.4,
+      "capa_segundos": 3,
+      "titulo": "Priscila recebe elogios da avó, mas sente falta da mãe 😢",
+      "pergunta": "Por que a opinião da mãe importa tanto para ela?",
+      "legenda": "Priscila recebe elogios da avó, mas sente falta da mãe 😢 — Por que a opinião da mãe importa tanto para ela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#priscila",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_20": {
+      "inicio": 835.4,
+      "fim": 887.03,
+      "capa_segundos": 3.04,
+      "titulo": "Priscila fica decepcionada e a apresentação recebe críticas",
+      "pergunta": "Essas cobranças são justas?",
+      "legenda": "Priscila fica decepcionada e a apresentação recebe críticas — Essas cobranças são justas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#priscila",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_21": {
+      "inicio": 887.03,
+      "fim": 931.31,
+      "capa_segundos": 5.13,
+      "titulo": "Giuseppe fica preocupado com as contas da gelateria 🍦",
+      "pergunta": "Será que o negócio ainda pode ser salvo?",
+      "legenda": "Giuseppe fica preocupado com as contas da gelateria 🍦 — Será que o negócio ainda pode ser salvo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#giuseppe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_22": {
+      "inicio": 931.31,
+      "fim": 969.84,
+      "capa_segundos": 2.83,
+      "titulo": "Giuseppe não acredita na recuperação da sorveteria",
+      "pergunta": "Você tentaria uma estratégia diferente?",
+      "legenda": "Giuseppe não acredita na recuperação da sorveteria — Você tentaria uma estratégia diferente?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#giuseppe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_23": {
+      "inicio": 969.84,
+      "fim": 1010.03,
+      "capa_segundos": 2.07,
+      "titulo": "O ensaio da banda continua 🎶",
+      "pergunta": "Você gosta de acompanhar os ensaios?",
+      "legenda": "O ensaio da banda continua 🎶 — Você gosta de acompanhar os ensaios?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1010.03,
+      "fim": 1054.17,
+      "capa_segundos": 3,
+      "titulo": "A banda reunida deixa Dóris feliz",
+      "pergunta": "Qual integrante você mais gosta de ver cantar?",
+      "legenda": "A banda reunida deixa Dóris feliz — Qual integrante você mais gosta de ver cantar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#doris",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1054.17,
+      "fim": 1106.77,
+      "capa_segundos": 3.09,
+      "titulo": "Teó desabafa sobre as brigas dos pais 😢",
+      "pergunta": "Como os amigos poderiam ajudá-lo?",
+      "legenda": "Teó desabafa sobre as brigas dos pais 😢 — Como os amigos poderiam ajudá-lo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#teo",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1106.77,
+      "fim": 1154.28,
+      "capa_segundos": 2.75,
+      "titulo": "Os amigos planejam tocar para salvar a sorveteria",
+      "pergunta": "Você acha que essa ideia vai funcionar?",
+      "legenda": "Os amigos planejam tocar para salvar a sorveteria — Você acha que essa ideia vai funcionar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1154.28,
+      "fim": 1197.15,
+      "capa_segundos": 5.16,
+      "titulo": "Felipe celebra o sucesso na televisão 😂",
+      "pergunta": "Qual foi o momento mais divertido para você?",
+      "legenda": "Felipe celebra o sucesso na televisão 😂 — Qual foi o momento mais divertido para você?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#felipe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1197.15,
+      "fim": 1238.78,
+      "capa_segundos": 3.0,
+      "titulo": "Dona Meire chega querendo conversar com Flora",
+      "pergunta": "O que será que ela está planejando?",
+      "legenda": "Dona Meire chega querendo conversar com Flora — O que será que ela está planejando?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1238.78,
+      "fim": 1270.33,
+      "capa_segundos": 3.21,
+      "titulo": "Meire anuncia mudanças nas regras do condomínio 📜",
+      "pergunta": "Será que as novas regras são exageradas?",
+      "legenda": "Meire anuncia mudanças nas regras do condomínio 📜 — Será que as novas regras são exageradas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1270.33,
+      "fim": 1321.89,
+      "capa_segundos": 2.9,
+      "titulo": "A síndica ameaça multar a banda por causa dos fãs",
+      "pergunta": "Você concorda com essa multa?",
+      "legenda": "A síndica ameaça multar a banda por causa dos fãs — Você concorda com essa multa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#meire",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1321.89,
+      "fim": 1361.9,
+      "capa_segundos": 2.15,
+      "titulo": "Os amigos precisam encontrar um jeito de afastar os fãs 🤔",
+      "pergunta": "Que solução você daria para esse problema?",
+      "legenda": "Os amigos precisam encontrar um jeito de afastar os fãs 🤔 — Que solução você daria para esse problema?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1361.9,
+      "fim": 1404.93,
+      "capa_segundos": 4.71,
+      "titulo": "Uma conversa sobre orgulho e aceitar ajuda",
+      "pergunta": "Você tem dificuldade para pedir ajuda?",
+      "legenda": "Uma conversa sobre orgulho e aceitar ajuda — Você tem dificuldade para pedir ajuda?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#amizade",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1404.93,
+      "fim": 1447.92,
+      "capa_segundos": 3,
+      "titulo": "Flávia conversa com o tio sobre o pastor Augusto 💕",
+      "pergunta": "Será que ele vai apoiar esse relacionamento?",
+      "legenda": "Flávia conversa com o tio sobre o pastor Augusto 💕 — Será que ele vai apoiar esse relacionamento?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#flavia",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1447.92,
+      "fim": 1491.56,
+      "capa_segundos": 3.28,
+      "titulo": "O padre questiona Flávia sobre as diferenças religiosas",
+      "pergunta": "O amor pode superar essas diferenças?",
+      "legenda": "O padre questiona Flávia sobre as diferenças religiosas — O amor pode superar essas diferenças?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#flavia",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1491.56,
+      "fim": 1526.29,
+      "capa_segundos": 3.1,
+      "titulo": "Flávia precisa pensar no futuro do relacionamento",
+      "pergunta": "Você seguiria o coração ou a razão?",
+      "legenda": "Flávia precisa pensar no futuro do relacionamento — Você seguiria o coração ou a razão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#flavia",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1526.29,
+      "fim": 1567.24,
+      "capa_segundos": 3.45,
+      "titulo": "O padre alerta sobre as convicções do pastor",
+      "pergunta": "Será que Augusto estaria disposto a mudar?",
+      "legenda": "O padre alerta sobre as convicções do pastor — Será que Augusto estaria disposto a mudar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#augusto",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1567.24,
+      "fim": 1616.71,
+      "capa_segundos": 2.17,
+      "titulo": "Augusto pede orientação a Deus sobre Flávia 🙏",
+      "pergunta": "Será que ele vai assumir seus sentimentos?",
+      "legenda": "Augusto pede orientação a Deus sobre Flávia 🙏 — Será que ele vai assumir seus sentimentos?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#augusto",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1616.71,
+      "fim": 1661.72,
+      "capa_segundos": 6.17,
+      "titulo": "A aparição de Isabela na TV preocupa quem guarda o segredo",
+      "pergunta": "Será que a verdade vai aparecer na internet?",
+      "legenda": "A aparição de Isabela na TV preocupa quem guarda o segredo — Será que a verdade vai aparecer na internet?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#isabela",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1661.72,
+      "fim": 1691.69,
+      "capa_segundos": 2.68,
+      "titulo": "Navarro e Vargas terão de investigar o vilarejo 👀",
+      "pergunta": "Será que eles vão descobrir alguma coisa?",
+      "legenda": "Navarro e Vargas terão de investigar o vilarejo 👀 — Será que eles vão descobrir alguma coisa?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#segredo",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1691.69,
+      "fim": 1719.07,
+      "capa_segundos": 3,
+      "titulo": "A apresentação musical anima o capítulo",
+      "pergunta": "Qual música da banda você mais gosta?",
+      "legenda": "A apresentação musical anima o capítulo — Qual música da banda você mais gosta?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1719.07,
+      "fim": 1754.99,
+      "capa_segundos": 3.13,
+      "titulo": "A música da banda começa a atrair clientes 🎤",
+      "pergunta": "Será que o show vai salvar a sorveteria?",
+      "legenda": "A música da banda começa a atrair clientes 🎤 — Será que o show vai salvar a sorveteria?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1754.99,
+      "fim": 1803.49,
+      "capa_segundos": 2.92,
+      "titulo": "O sucesso da apresentação desperta vontade de montar outra banda",
+      "pergunta": "Será que essa ideia vai dar certo?",
+      "legenda": "O sucesso da apresentação desperta vontade de montar outra banda — Será que essa ideia vai dar certo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1803.49,
+      "fim": 1846.46,
+      "capa_segundos": 3.42,
+      "titulo": "Fiorina comemora o aumento do movimento 🍦",
+      "pergunta": "Será que agora ela consegue pagar as contas?",
+      "legenda": "Fiorina comemora o aumento do movimento 🍦 — Será que agora ela consegue pagar as contas?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_44": {
+      "inicio": 1846.46,
+      "fim": 1883.73,
+      "capa_segundos": 3.14,
+      "titulo": "Nico é flagrado e recebe novas tarefas",
+      "pergunta": "Será que ele estava mesmo só de passagem?",
+      "legenda": "Nico é flagrado e recebe novas tarefas — Será que ele estava mesmo só de passagem?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#nico",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_45": {
+      "inicio": 1883.73,
+      "fim": 1928.62,
+      "capa_segundos": 4.87,
+      "titulo": "Fiorina pede mais uma chance para a sorveteria 🥺",
+      "pergunta": "Giuseppe vai aceitar o pedido?",
+      "legenda": "Fiorina pede mais uma chance para a sorveteria 🥺 — Giuseppe vai aceitar o pedido?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_46": {
+      "inicio": 1928.62,
+      "fim": 1982.05,
+      "capa_segundos": 3.16,
+      "titulo": "Giuseppe explica por que a gelateria precisa dar lucro",
+      "pergunta": "Você concorda com os argumentos dele?",
+      "legenda": "Giuseppe explica por que a gelateria precisa dar lucro — Você concorda com os argumentos dele?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#giuseppe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_47": {
+      "inicio": 1982.05,
+      "fim": 2028.28,
+      "capa_segundos": 3.01,
+      "titulo": "Fiorina surpreende Giuseppe ao admitir que ele tem razão 😂",
+      "pergunta": "Será que os dois finalmente vão fazer as pazes?",
+      "legenda": "Fiorina surpreende Giuseppe ao admitir que ele tem razão 😂 — Será que os dois finalmente vão fazer as pazes?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2028.28,
+      "fim": 2080.73,
+      "capa_segundos": 4.26,
+      "titulo": "Fiorina promete controlar os gastos e pede apoio",
+      "pergunta": "Você acha que Giuseppe vai ajudá-la?",
+      "legenda": "Fiorina promete controlar os gastos e pede apoio — Você acha que Giuseppe vai ajudá-la?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#fiorina",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2080.73,
+      "fim": 2129.68,
+      "capa_segundos": 4.21,
+      "titulo": "A saudade aparece enquanto os amigos aguardam Felipe",
+      "pergunta": "Será que o plano dos amigos vai funcionar?",
+      "legenda": "A saudade aparece enquanto os amigos aguardam Felipe — Será que o plano dos amigos vai funcionar?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#felipe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2129.68,
+      "fim": 2175.95,
+      "capa_segundos": 3,
+      "titulo": "Felipe engana os fãs com um cartaz 😂",
+      "pergunta": "Você teria pensado nessa solução?",
+      "legenda": "Felipe engana os fãs com um cartaz 😂 — Você teria pensado nessa solução?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#felipe",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2175.95,
+      "fim": 2228.74,
+      "capa_segundos": 5.28,
+      "titulo": "Manuela recebe elogios, mas não consegue esquecer a mãe 😢",
+      "pergunta": "Será que Rebeca a viu na televisão?",
+      "legenda": "Manuela recebe elogios, mas não consegue esquecer a mãe 😢 — Será que Rebeca a viu na televisão?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2228.74,
+      "fim": 2271.92,
+      "capa_segundos": 2.77,
+      "titulo": "Manu teme que a mãe não perceba a troca das gêmeas",
+      "pergunta": "Você acha que Rebeca reconheceria a própria filha?",
+      "legenda": "Manu teme que a mãe não perceba a troca das gêmeas — Você acha que Rebeca reconheceria a própria filha?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2271.92,
+      "fim": 2310.7,
+      "capa_segundos": 3.0,
+      "titulo": "Manuela sonha em desmascarar Regina 🤫",
+      "pergunta": "Quando será que toda a verdade virá à tona?",
+      "legenda": "Manuela sonha em desmascarar Regina 🤫 — Quando será que toda a verdade virá à tona?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#manuela",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2310.7,
+      "fim": 2358.32,
+      "capa_segundos": 6.98,
+      "titulo": "Rebeca reencontra a enfermeira que ajudou no parto 😱",
+      "pergunta": "Será que Marta guarda algum segredo?",
+      "legenda": "Rebeca reencontra a enfermeira que ajudou no parto 😱 — Será que Marta guarda algum segredo?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#rebeca",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2358.32,
+      "fim": 2408.1,
+      "capa_segundos": 3.14,
+      "titulo": "Marta evita o convite de Rebeca para conhecer Manuela",
+      "pergunta": "Por que ela parece tão apressada?",
+      "legenda": "Marta evita o convite de Rebeca para conhecer Manuela — Por que ela parece tão apressada?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#marta",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2408.1,
+      "fim": 2446.75,
+      "capa_segundos": 3.39,
+      "titulo": "Rebeca estranha a reação de Marta 👀",
+      "pergunta": "Será que ela deveria investigar esse reencontro?",
+      "legenda": "Rebeca estranha a reação de Marta 👀 — Será que ela deveria investigar esse reencontro?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#rebeca",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2446.75,
+      "fim": 2481.64,
+      "capa_segundos": 2.64,
+      "titulo": "A montagem dos instrumentos vira motivo de cobrança",
+      "pergunta": "Será que todos estão preparados para o show?",
+      "legenda": "A montagem dos instrumentos vira motivo de cobrança — Será que todos estão preparados para o show?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#banda",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_58": {
+      "inicio": 2481.64,
+      "fim": 2522.18,
+      "capa_segundos": 3.86,
+      "titulo": "Omar e Sabrina preocupam os integrantes da banda 😳",
+      "pergunta": "O que os dois estão tentando fazer?",
+      "legenda": "Omar e Sabrina preocupam os integrantes da banda 😳 — O que os dois estão tentando fazer?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#omar",
+        "#novela",
+        "#Kwai"
+      ]
+    },
+    "cena_59": {
+      "inicio": 2522.18,
+      "fim": 2580.885,
+      "capa_segundos": 3,
+      "titulo": "Priscila quer saber se Safira gostou mais dela do que de Isabela",
+      "pergunta": "Por que Priscila se compara tanto com Isabela?",
+      "legenda": "Priscila quer saber se Safira gostou mais dela do que de Isabela — Por que Priscila se compara tanto com Isabela?",
+      "hashtags": [
+        "#CumplicesDeUmResgate",
+        "#priscila",
+        "#novela",
+        "#Kwai"
+      ]
+    }
+  }
+}
