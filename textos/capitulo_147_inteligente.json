@@ -1,0 +1,826 @@
+{
+  "capitulo": 147,
+  "execucao": "52166979828",
+  "duracao": 2450.922,
+  "trechos_omitidos": [
+    {
+      "inicio": 0,
+      "fim": 139.55,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 167,
+      "fim": 175.14,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 292.48,
+      "fim": 308.95,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 846.2,
+      "fim": 860.55,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 912.25,
+      "fim": 983.1,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1027.07,
+      "fim": 1034,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1326.46,
+      "fim": 1338.76,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1465.48,
+      "fim": 1473.6,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1648.98,
+      "fim": 1655.85,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1756.65,
+      "fim": 1779.28,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1828.04,
+      "fim": 1837.5,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1925.0,
+      "fim": 1940.61,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2000.11,
+      "fim": 2001.8,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2266.25,
+      "fim": 2282.1,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2448.43,
+      "fim": 2450.922,
+      "motivo": "Final sem palavras reconhecidas; conteúdo audiovisual não conferido."
+    }
+  ],
+  "cenas": {
+    "cena_01": {
+      "inicio": 139.55,
+      "fim": 167,
+      "capa_segundos": 7,
+      "titulo": "Os fãs acham que Joaquim e Isabela namoram 💕",
+      "pergunta": "Você também torce por Joela?",
+      "legenda": "Os fãs acham que Joaquim e Isabela namoram 💕 — Você também torce por Joela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joela",
+        "#JoaquimEIsabela"
+      ]
+    },
+    "cena_02": {
+      "inicio": 175.14,
+      "fim": 219.92,
+      "capa_segundos": 4,
+      "titulo": "As vendas da Splish despencam!",
+      "pergunta": "O que você faria para salvar a marca?",
+      "legenda": "As vendas da Splish despencam! — O que você faria para salvar a marca?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Splish",
+        "#QuedaNasVendas"
+      ]
+    },
+    "cena_03": {
+      "inicio": 219.92,
+      "fim": 257.08,
+      "capa_segundos": 9,
+      "titulo": "Uma banda pode salvar a campanha da Splish",
+      "pergunta": "Essa parceria daria certo?",
+      "legenda": "Uma banda pode salvar a campanha da Splish — Essa parceria daria certo?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Splish",
+        "#Banda"
+      ]
+    },
+    "cena_04": {
+      "inicio": 257.08,
+      "fim": 292.48,
+      "capa_segundos": 6,
+      "titulo": "Safira rejeita a banda na mesma hora 😳",
+      "pergunta": "Por que tanta resistência?",
+      "legenda": "Safira rejeita a banda na mesma hora 😳 — Por que tanta resistência?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#CampanhaPublicitaria"
+      ]
+    },
+    "cena_05": {
+      "inicio": 308.95,
+      "fim": 344.58,
+      "capa_segundos": 11,
+      "titulo": "Fiorina acorda e recebe um diagnóstico assustador",
+      "pergunta": "Como você reagiria a essa notícia?",
+      "legenda": "Fiorina acorda e recebe um diagnóstico assustador — Como você reagiria a essa notícia?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Derrame"
+      ]
+    },
+    "cena_06": {
+      "inicio": 344.58,
+      "fim": 382.92,
+      "capa_segundos": 30,
+      "titulo": "O médico explica como Fiorina pode recuperar o braço",
+      "pergunta": "Você acredita na recuperação dela?",
+      "legenda": "O médico explica como Fiorina pode recuperar o braço — Você acredita na recuperação dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Recuperacao"
+      ]
+    },
+    "cena_07": {
+      "inicio": 382.92,
+      "fim": 431.61,
+      "capa_segundos": 25,
+      "titulo": "Fiorina não aceita ficar longe de suas tarefas",
+      "pergunta": "Ela vai conseguir descansar?",
+      "legenda": "Fiorina não aceita ficar longe de suas tarefas — Ela vai conseguir descansar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Repouso"
+      ]
+    },
+    "cena_08": {
+      "inicio": 431.61,
+      "fim": 462.41,
+      "capa_segundos": 15,
+      "titulo": "Regina interrompe a conversa sobre o show",
+      "pergunta": "O que será que ela quer?",
+      "legenda": "Regina interrompe a conversa sobre o show — O que será que ela quer?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Gravadora"
+      ]
+    },
+    "cena_09": {
+      "inicio": 462.41,
+      "fim": 496.09,
+      "capa_segundos": 9,
+      "titulo": "Regina critica a postura de Isabela no palco",
+      "pergunta": "Você concorda com a cobrança?",
+      "legenda": "Regina critica a postura de Isabela no palco — Você concorda com a cobrança?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Isabela",
+        "#AulasDeDanca"
+      ]
+    },
+    "cena_10": {
+      "inicio": 496.09,
+      "fim": 525.71,
+      "capa_segundos": 13,
+      "titulo": "A gravadora impõe uma condição a Regina",
+      "pergunta": "Foi justo incluir Priscila nas aulas?",
+      "legenda": "A gravadora impõe uma condição a Regina — Foi justo incluir Priscila nas aulas?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Gravadora"
+      ]
+    },
+    "cena_11": {
+      "inicio": 525.71,
+      "fim": 569.63,
+      "capa_segundos": 20,
+      "titulo": "Bira quer sair com Letícia, mas os amigos discordam 😂",
+      "pergunta": "Ele deveria seguir esse conselho?",
+      "legenda": "Bira quer sair com Letícia, mas os amigos discordam 😂 — Ele deveria seguir esse conselho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Bira",
+        "#Leticia"
+      ]
+    },
+    "cena_12": {
+      "inicio": 569.63,
+      "fim": 626.25,
+      "capa_segundos": 32,
+      "titulo": "Fiorina desabafa sobre o medo de não se recuperar 😢",
+      "pergunta": "O que você diria para confortá-la?",
+      "legenda": "Fiorina desabafa sobre o medo de não se recuperar 😢 — O que você diria para confortá-la?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Desabafo"
+      ]
+    },
+    "cena_13": {
+      "inicio": 626.25,
+      "fim": 675.9,
+      "capa_segundos": 40,
+      "titulo": "Giuseppe pede que Fiorina aprenda a ser cuidada",
+      "pergunta": "Você se emocionou com esse carinho?",
+      "legenda": "Giuseppe pede que Fiorina aprenda a ser cuidada — Você se emocionou com esse carinho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Giuseppe",
+        "#Cuidado"
+      ]
+    },
+    "cena_14": {
+      "inicio": 675.9,
+      "fim": 732.78,
+      "capa_segundos": 45,
+      "titulo": "A dupla procura informações no vilarejo",
+      "pergunta": "O que eles estão tentando descobrir?",
+      "legenda": "A dupla procura informações no vilarejo — O que eles estão tentando descobrir?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#Investigacao"
+      ]
+    },
+    "cena_15": {
+      "inicio": 732.78,
+      "fim": 768.0,
+      "capa_segundos": 9,
+      "titulo": "Uma boa notícia sobre a saúde de Fiorina",
+      "pergunta": "Você ficou aliviado?",
+      "legenda": "Uma boa notícia sobre a saúde de Fiorina — Você ficou aliviado?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Sorveteria"
+      ]
+    },
+    "cena_16": {
+      "inicio": 768,
+      "fim": 808.45,
+      "capa_segundos": 32,
+      "titulo": "Téo fica sozinho na sorveteria e dois homens se aproximam",
+      "pergunta": "Você desconfiaria desses visitantes?",
+      "legenda": "Téo fica sozinho na sorveteria e dois homens se aproximam — Você desconfiaria desses visitantes?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Sorveteria"
+      ]
+    },
+    "cena_17": {
+      "inicio": 808.45,
+      "fim": 846.2,
+      "capa_segundos": 10,
+      "titulo": "Téo reage ao comentário dos clientes e mostra que sabe se virar",
+      "pergunta": "Você acha que os clientes foram respeitosos?",
+      "legenda": "Téo reage ao comentário dos clientes e mostra que sabe se virar — Você acha que os clientes foram respeitosos?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#DeficienciaVisual"
+      ]
+    },
+    "cena_18": {
+      "inicio": 860.55,
+      "fim": 912.25,
+      "capa_segundos": 23,
+      "titulo": "Letícia convida Bira e ele desiste de se fazer de difícil 😂",
+      "pergunta": "Bira fez a escolha certa?",
+      "legenda": "Letícia convida Bira e ele desiste de se fazer de difícil 😂 — Bira fez a escolha certa?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Bira",
+        "#Encontro"
+      ]
+    },
+    "cena_19": {
+      "inicio": 983.1,
+      "fim": 1027.07,
+      "capa_segundos": 11,
+      "titulo": "Bira confessa que aceitou o convite de Letícia",
+      "pergunta": "Você acha que ele deve esconder o que sente?",
+      "legenda": "Bira confessa que aceitou o convite de Letícia — Você acha que ele deve esconder o que sente?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Bira",
+        "#ConselhosAmorosos"
+      ]
+    },
+    "cena_20": {
+      "inicio": 1034,
+      "fim": 1067.89,
+      "capa_segundos": 8,
+      "titulo": "Téo impressiona os visitantes com sua autonomia",
+      "pergunta": "Você imaginava que ele conhecia tão bem o lugar?",
+      "legenda": "Téo impressiona os visitantes com sua autonomia — Você imaginava que ele conhecia tão bem o lugar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Autonomia"
+      ]
+    },
+    "cena_21": {
+      "inicio": 1067.89,
+      "fim": 1104.36,
+      "capa_segundos": 16,
+      "titulo": "Os visitantes fazem perguntas suspeitas sobre uma banda",
+      "pergunta": "Você desconfiaria dessas perguntas?",
+      "legenda": "Os visitantes fazem perguntas suspeitas sobre uma banda — Você desconfiaria dessas perguntas?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Investigacao"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1104.36,
+      "fim": 1155.41,
+      "capa_segundos": 17,
+      "titulo": "Téo percebe que recebeu a nota errada!",
+      "pergunta": "Você acha que foi mesmo um engano?",
+      "legenda": "Téo percebe que recebeu a nota errada! — Você acha que foi mesmo um engano?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Troco"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1155.41,
+      "fim": 1192.93,
+      "capa_segundos": 13,
+      "titulo": "Os homens discutem e avistam os amigos de Manuela",
+      "pergunta": "Será que as crianças vão desconfiar?",
+      "legenda": "Os homens discutem e avistam os amigos de Manuela — Será que as crianças vão desconfiar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Investigacao"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1192.93,
+      "fim": 1226.83,
+      "capa_segundos": 10,
+      "titulo": "Estranhos abordam as crianças e perguntam pela estrada",
+      "pergunta": "Você confiaria nesses visitantes?",
+      "legenda": "Estranhos abordam as crianças e perguntam pela estrada — Você confiaria nesses visitantes?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#EstradaPerigosa"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1226.83,
+      "fim": 1269.23,
+      "capa_segundos": 26,
+      "titulo": "Os visitantes tentam descobrir o que aconteceu com Manuela",
+      "pergunta": "As crianças deveriam contar alguma coisa?",
+      "legenda": "Os visitantes tentam descobrir o que aconteceu com Manuela — As crianças deveriam contar alguma coisa?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Segredo"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1269.23,
+      "fim": 1295.81,
+      "capa_segundos": 2,
+      "titulo": "As perguntas dos estranhos despertam desconfiança",
+      "pergunta": "Você também desconfiaria deles?",
+      "legenda": "As perguntas dos estranhos despertam desconfiança — Você também desconfiaria deles?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Suspeita",
+        "#Vilarejo"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1295.81,
+      "fim": 1326.46,
+      "capa_segundos": 20,
+      "titulo": "Pedro anuncia uma visita inesperada para Fiorina",
+      "pergunta": "Quem você acha que chegou?",
+      "legenda": "Pedro anuncia uma visita inesperada para Fiorina — Quem você acha que chegou?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Pedro",
+        "#Visita"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1338.76,
+      "fim": 1376.95,
+      "capa_segundos": 5,
+      "titulo": "Isabela é ameaçada pelos homens de Regina 😱",
+      "pergunta": "Como ela vai escapar dessa pressão?",
+      "legenda": "Isabela é ameaçada pelos homens de Regina 😱 — Como ela vai escapar dessa pressão?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Isabela",
+        "#Ameaca"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1376.95,
+      "fim": 1427.16,
+      "capa_segundos": 28,
+      "titulo": "Fiorina recebe flores e reage com desconfiança",
+      "pergunta": "Você acha que Nina foi sincera?",
+      "legenda": "Fiorina recebe flores e reage com desconfiança — Você acha que Nina foi sincera?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Nina"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1427.16,
+      "fim": 1465.48,
+      "capa_segundos": 16,
+      "titulo": "Nina admite que sentiu medo de perder Fiorina",
+      "pergunta": "Será que as duas vão fazer as pazes?",
+      "legenda": "Nina admite que sentiu medo de perder Fiorina — Será que as duas vão fazer as pazes?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Nina",
+        "#Reconciliacao"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1473.6,
+      "fim": 1496.19,
+      "capa_segundos": 12,
+      "titulo": "Um encontro termina com alívio e carinho",
+      "pergunta": "Você também ficou aliviado com esse momento?",
+      "legenda": "Um encontro termina com alívio e carinho — Você também ficou aliviado com esse momento?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Carinho",
+        "#Alivio"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1496.19,
+      "fim": 1530.47,
+      "capa_segundos": 23,
+      "titulo": "Téo pede ajuda e conta que Antonela desapareceu",
+      "pergunta": "Por que Antonela saiu tão de repente?",
+      "legenda": "Téo pede ajuda e conta que Antonela desapareceu — Por que Antonela saiu tão de repente?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Antonela"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1530.47,
+      "fim": 1562.25,
+      "capa_segundos": 24,
+      "titulo": "A ajuda na sorveteria surpreende Téo",
+      "pergunta": "Você gostou dessa parceria?",
+      "legenda": "A ajuda na sorveteria surpreende Téo — Você gostou dessa parceria?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Sorveteria"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1562.25,
+      "fim": 1600.3,
+      "capa_segundos": 17,
+      "titulo": "Téo revela a tentativa de enganá-lo com dinheiro",
+      "pergunta": "O que será que os homens escondem?",
+      "legenda": "Téo revela a tentativa de enganá-lo com dinheiro — O que será que os homens escondem?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Dinheiro"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1600.3,
+      "fim": 1648.98,
+      "capa_segundos": 26,
+      "titulo": "Os homens perdem a paciência com um garoto curioso",
+      "pergunta": "Você acha que eles estão escondendo algo?",
+      "legenda": "Os homens perdem a paciência com um garoto curioso — Você acha que eles estão escondendo algo?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Vilarejo",
+        "#Suspeita"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1655.85,
+      "fim": 1686.27,
+      "capa_segundos": 9,
+      "titulo": "Antonela tenta disfarçar o próprio susto",
+      "pergunta": "Você acreditaria na explicação dela?",
+      "legenda": "Antonela tenta disfarçar o próprio susto — Você acreditaria na explicação dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Antonela",
+        "#Desconfianca"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1686.27,
+      "fim": 1722.95,
+      "capa_segundos": 3,
+      "titulo": "Antonela é questionada por deixar Téo sozinho",
+      "pergunta": "Ela deveria ter avisado alguém?",
+      "legenda": "Antonela é questionada por deixar Téo sozinho — Ela deveria ter avisado alguém?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Antonela",
+        "#Teo"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1722.95,
+      "fim": 1756.65,
+      "capa_segundos": 16,
+      "titulo": "A dupla teme que seu segredo seja descoberto",
+      "pergunta": "Será que o garoto vai contar tudo?",
+      "legenda": "A dupla teme que seu segredo seja descoberto — Será que o garoto vai contar tudo?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Segredo",
+        "#Investigacao"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1779.28,
+      "fim": 1828.04,
+      "capa_segundos": 40,
+      "titulo": "Priscila decide criar um fã-clube com Joaquim 💕",
+      "pergunta": "Você prefere Joela ou Jocila?",
+      "legenda": "Priscila decide criar um fã-clube com Joaquim 💕 — Você prefere Joela ou Jocila?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Jocila"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1837.5,
+      "fim": 1879.26,
+      "capa_segundos": 29,
+      "titulo": "A banda descobre o fã-clube de Joaquim e Priscila",
+      "pergunta": "Como Joaquim vai reagir?",
+      "legenda": "A banda descobre o fã-clube de Joaquim e Priscila — Como Joaquim vai reagir?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Jocila"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1879.26,
+      "fim": 1925.0,
+      "capa_segundos": 2,
+      "titulo": "Joaquim se irrita e quer acabar com o fã-clube 😂",
+      "pergunta": "Por que Joela não o incomodou tanto?",
+      "legenda": "Joaquim se irrita e quer acabar com o fã-clube 😂 — Por que Joela não o incomodou tanto?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Joela"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1940.61,
+      "fim": 2000.11,
+      "capa_segundos": 24,
+      "titulo": "Manuela fala de Joaquim, mas recebe uma ordem inesperada",
+      "pergunta": "Será que ela vai conseguir se explicar?",
+      "legenda": "Manuela fala de Joaquim, mas recebe uma ordem inesperada — Será que ela vai conseguir se explicar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Joela"
+      ]
+    },
+    "cena_43": {
+      "inicio": 2001.8,
+      "fim": 2041.92,
+      "capa_segundos": 20,
+      "titulo": "Priscila comemora o fã-clube e recebe uma ligação de Regina",
+      "pergunta": "O que Regina está planejando?",
+      "legenda": "Priscila comemora o fã-clube e recebe uma ligação de Regina — O que Regina está planejando?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Regina"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2041.92,
+      "fim": 2079.4,
+      "capa_segundos": 29,
+      "titulo": "Priscila quer esconder as aulas de dança da mãe",
+      "pergunta": "Será que esse segredo vai durar?",
+      "legenda": "Priscila quer esconder as aulas de dança da mãe — Será que esse segredo vai durar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#AulasDeDanca"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2079.4,
+      "fim": 2095.37,
+      "capa_segundos": 7,
+      "titulo": "O sobrinho de Meire encontra o CD da banda",
+      "pergunta": "O que será que ele vai fazer com o CD?",
+      "legenda": "O sobrinho de Meire encontra o CD da banda — O que será que ele vai fazer com o CD?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#CD",
+        "#Meire"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2095.37,
+      "fim": 2137.27,
+      "capa_segundos": 20,
+      "titulo": "Meire fica furiosa com Vicente",
+      "pergunta": "Você acha que ela tem razão?",
+      "legenda": "Meire fica furiosa com Vicente — Você acha que ela tem razão?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#Vicente"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2137.27,
+      "fim": 2189.05,
+      "capa_segundos": 8,
+      "titulo": "Meire suspeita de Vicente e reclama do sobrinho",
+      "pergunta": "Até onde vai essa desconfiança?",
+      "legenda": "Meire suspeita de Vicente e reclama do sobrinho — Até onde vai essa desconfiança?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#Suspeita"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2189.05,
+      "fim": 2214.45,
+      "capa_segundos": 6,
+      "titulo": "A banda desconfia da visita do sobrinho de Meire",
+      "pergunta": "Você acha que ele foi enviado pela tia?",
+      "legenda": "A banda desconfia da visita do sobrinho de Meire — Você acha que ele foi enviado pela tia?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#Desconfianca"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2214.45,
+      "fim": 2266.25,
+      "capa_segundos": 17,
+      "titulo": "O fã pede ajuda e a banda decide autografar o CD",
+      "pergunta": "Você daria uma chance a ele?",
+      "legenda": "O fã pede ajuda e a banda decide autografar o CD — Você daria uma chance a ele?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Autografos",
+        "#FaDaBanda"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2282.1,
+      "fim": 2318.25,
+      "capa_segundos": 8,
+      "titulo": "O CD autografado vira um presente especial",
+      "pergunta": "Será que o presente vai dar certo?",
+      "legenda": "O CD autografado vira um presente especial — Será que o presente vai dar certo?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#CDautografado",
+        "#Presente"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2318.25,
+      "fim": 2348.55,
+      "capa_segundos": 22,
+      "titulo": "Meire percebe que o CD desapareceu 😳",
+      "pergunta": "Será que ela vai descobrir a verdade?",
+      "legenda": "Meire percebe que o CD desapareceu 😳 — Será que ela vai descobrir a verdade?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#CdDesaparecido"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2348.55,
+      "fim": 2388.93,
+      "capa_segundos": 33,
+      "titulo": "Meire encontra o CD e percebe os autógrafos",
+      "pergunta": "Como ele vai explicar isso?",
+      "legenda": "Meire encontra o CD e percebe os autógrafos — Como ele vai explicar isso?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#Autografos"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2388.93,
+      "fim": 2448.43,
+      "capa_segundos": 13,
+      "titulo": "O sobrinho confessa ser fã e Meire entra em choque 😂",
+      "pergunta": "Você esperava essa reação?",
+      "legenda": "O sobrinho confessa ser fã e Meire entra em choque 😂 — Você esperava essa reação?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Meire",
+        "#Confissao"
+      ]
+    }
+  }
+}
