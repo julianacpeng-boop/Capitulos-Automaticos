@@ -1,0 +1,1042 @@
+{
+  "capitulo": 154,
+  "execucao": "53208708185",
+  "duracao": 2489.42,
+  "cenas": {
+    "cena_01": {
+      "inicio": 179.24,
+      "fim": 207.71,
+      "capa_segundos": 10.39,
+      "titulo": "A emoção do show termina em brincadeira e despedida",
+      "pergunta": "Você também ficaria emocionado?",
+      "legenda": "A emoção do show termina em brincadeira e despedida — Você também ficaria emocionado?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Emocao",
+        "#Show"
+      ]
+    },
+    "cena_02": {
+      "inicio": 217.16,
+      "fim": 251.38,
+      "capa_segundos": 8.61,
+      "titulo": "Isabela decide esconder a declaração de Joaquim 😳",
+      "pergunta": "Você acha justo esconder esse segredo?",
+      "legenda": "Isabela decide esconder a declaração de Joaquim 😳 — Você acha justo esconder esse segredo?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Isabela",
+        "#Ciumes"
+      ]
+    },
+    "cena_03": {
+      "inicio": 267.06,
+      "fim": 294.05,
+      "capa_segundos": 3.93,
+      "titulo": "Priscila estranha a presença da mãe no jantar 😮",
+      "pergunta": "Será que Safira vai ficar até o fim?",
+      "legenda": "Priscila estranha a presença da mãe no jantar 😮 — Será que Safira vai ficar até o fim?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#JantarEmFamilia"
+      ]
+    },
+    "cena_04": {
+      "inicio": 295.64,
+      "fim": 321.43,
+      "capa_segundos": 18.59,
+      "titulo": "Priscila descobre que tem gostos parecidos com a mãe",
+      "pergunta": "Será que as duas vão se aproximar?",
+      "legenda": "Priscila descobre que tem gostos parecidos com a mãe — Será que as duas vão se aproximar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#MaeEFilha"
+      ]
+    },
+    "cena_05": {
+      "inicio": 321.48,
+      "fim": 345.15,
+      "capa_segundos": 7.09,
+      "titulo": "Safira não quer saber de falar sobre trabalho",
+      "pergunta": "Você também evita falar de trabalho à mesa?",
+      "legenda": "Safira não quer saber de falar sobre trabalho — Você também evita falar de trabalho à mesa?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Familia"
+      ]
+    },
+    "cena_06": {
+      "inicio": 347.36,
+      "fim": 381.53,
+      "capa_segundos": 4.25,
+      "titulo": "Safira decide ir embora antes do jantar 😬",
+      "pergunta": "Você ficaria magoado com essa atitude?",
+      "legenda": "Safira decide ir embora antes do jantar 😬 — Você ficaria magoado com essa atitude?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Jantar"
+      ]
+    },
+    "cena_07": {
+      "inicio": 387.19,
+      "fim": 425.8,
+      "capa_segundos": 30.95,
+      "titulo": "Safira diz que a família feliz é apenas um teatro",
+      "pergunta": "Você concorda com Safira?",
+      "legenda": "Safira diz que a família feliz é apenas um teatro — Você concorda com Safira?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#ConflitoFamiliar",
+        "#Safira"
+      ]
+    },
+    "cena_08": {
+      "inicio": 425.8,
+      "fim": 479.8,
+      "capa_segundos": 36.28,
+      "titulo": "Aurora pede que Safira tente uma reconciliação ❤️",
+      "pergunta": "Será que ela vai conseguir perdoar o pai?",
+      "legenda": "Aurora pede que Safira tente uma reconciliação ❤️ — Será que ela vai conseguir perdoar o pai?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Aurora",
+        "#Reconciliacao"
+      ]
+    },
+    "cena_09": {
+      "inicio": 486.27,
+      "fim": 527.48,
+      "capa_segundos": 26.19,
+      "titulo": "Priscila comemora um dos melhores dias da sua vida 😮",
+      "pergunta": "Você acha que a mãe dela vai voltar?",
+      "legenda": "Priscila comemora um dos melhores dias da sua vida 😮 — Você acha que a mãe dela vai voltar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Alegria"
+      ]
+    },
+    "cena_10": {
+      "inicio": 529.69,
+      "fim": 557.25,
+      "capa_segundos": 19.87,
+      "titulo": "Fortunato reclama da saída de Safira",
+      "pergunta": "Você entende a mágoa dele?",
+      "legenda": "Fortunato reclama da saída de Safira — Você entende a mágoa dele?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fortunato",
+        "#Familia"
+      ]
+    },
+    "cena_11": {
+      "inicio": 565.91,
+      "fim": 608.15,
+      "capa_segundos": 5.34,
+      "titulo": "Manuela desabafa sobre a saudade do vilarejo",
+      "pergunta": "Qual reencontro você gostaria de ver?",
+      "legenda": "Manuela desabafa sobre a saudade do vilarejo — Qual reencontro você gostaria de ver?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Saudade"
+      ]
+    },
+    "cena_12": {
+      "inicio": 608.15,
+      "fim": 645.41,
+      "capa_segundos": 9.46,
+      "titulo": "Manuela teme ter colocado o segredo das gêmeas em risco 😱",
+      "pergunta": "Será que Téo vai desconfiar?",
+      "legenda": "Manuela teme ter colocado o segredo das gêmeas em risco 😱 — Será que Téo vai desconfiar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#SegredoDasGemeas"
+      ]
+    },
+    "cena_13": {
+      "inicio": 645.41,
+      "fim": 679.58,
+      "capa_segundos": 15.5,
+      "titulo": "Manuela prepara uma caminha quentinha para Tum Tum",
+      "pergunta": "Gostou desse gesto de carinho?",
+      "legenda": "Manuela prepara uma caminha quentinha para Tum Tum — Gostou desse gesto de carinho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#TumTum",
+        "#Carinho"
+      ]
+    },
+    "cena_14": {
+      "inicio": 696.25,
+      "fim": 720.72,
+      "capa_segundos": 1.15,
+      "titulo": "Uma mãe emocionada agradece pela volta da filha",
+      "pergunta": "Esse momento tocou seu coração?",
+      "legenda": "Uma mãe emocionada agradece pela volta da filha — Esse momento tocou seu coração?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Gratidao",
+        "#MaeEFilha"
+      ]
+    },
+    "cena_15": {
+      "inicio": 725.24,
+      "fim": 759.85,
+      "capa_segundos": 13.41,
+      "titulo": "A família faz uma oração pela volta de Manuela 🙏",
+      "pergunta": "O que você achou dessa oração?",
+      "legenda": "A família faz uma oração pela volta de Manuela 🙏 — O que você achou dessa oração?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Oracao",
+        "#Manuela"
+      ]
+    },
+    "cena_16": {
+      "inicio": 781.62,
+      "fim": 804.37,
+      "capa_segundos": 15.45,
+      "titulo": "Regina acorda Manuela com uma ameaça assustadora",
+      "pergunta": "Até onde Regina é capaz de ir?",
+      "legenda": "Regina acorda Manuela com uma ameaça assustadora — Até onde Regina é capaz de ir?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Ameaca"
+      ]
+    },
+    "cena_17": {
+      "inicio": 807.86,
+      "fim": 828.69,
+      "capa_segundos": 4.35,
+      "titulo": "Regina instala uma grade para impedir a fuga 😱",
+      "pergunta": "Como Manuela vai escapar agora?",
+      "legenda": "Regina instala uma grade para impedir a fuga 😱 — Como Manuela vai escapar agora?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Prisioneira"
+      ]
+    },
+    "cena_18": {
+      "inicio": 906.54,
+      "fim": 922.04,
+      "capa_segundos": 5.73,
+      "titulo": "Manteiguinha reconhece a impostora 👀",
+      "pergunta": "Será que Téo vai entender o aviso?",
+      "legenda": "Manteiguinha reconhece a impostora 👀 — Será que Téo vai entender o aviso?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manteiguinha",
+        "#Impostora"
+      ]
+    },
+    "cena_19": {
+      "inicio": 925.01,
+      "fim": 951.3,
+      "capa_segundos": 12.95,
+      "titulo": "Téo tenta animar a falsa Manu com abraços",
+      "pergunta": "Você acha que ele percebeu algo estranho?",
+      "legenda": "Téo tenta animar a falsa Manu com abraços — Você acha que ele percebeu algo estranho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Abraco"
+      ]
+    },
+    "cena_20": {
+      "inicio": 951.45,
+      "fim": 988.89,
+      "capa_segundos": 13.17,
+      "titulo": "Téo percebe o perfume diferente e recebe uma desculpa",
+      "pergunta": "Você acreditaria nessa explicação?",
+      "legenda": "Téo percebe o perfume diferente e recebe uma desculpa — Você acreditaria nessa explicação?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Disfarce"
+      ]
+    },
+    "cena_21": {
+      "inicio": 989.01,
+      "fim": 1030.11,
+      "capa_segundos": 33.31,
+      "titulo": "Os amigos descobrem que Omar virou coroinha 😂",
+      "pergunta": "Você imaginava Omar nessa função?",
+      "legenda": "Os amigos descobrem que Omar virou coroinha 😂 — Você imaginava Omar nessa função?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#Coroinha"
+      ]
+    },
+    "cena_22": {
+      "inicio": 1030.19,
+      "fim": 1050.64,
+      "capa_segundos": 8.65,
+      "titulo": "A turma discute se pode visitar outra igreja",
+      "pergunta": "O que você acha da decisão deles?",
+      "legenda": "A turma discute se pode visitar outra igreja — O que você acha da decisão deles?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Amizade",
+        "#Igreja"
+      ]
+    },
+    "cena_23": {
+      "inicio": 1060.21,
+      "fim": 1111.32,
+      "capa_segundos": 11.56,
+      "titulo": "Omar estranha a batina e recebe instruções do padre",
+      "pergunta": "Será que ele vai se adaptar?",
+      "legenda": "Omar estranha a batina e recebe instruções do padre — Será que ele vai se adaptar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#PadreLutero"
+      ]
+    },
+    "cena_24": {
+      "inicio": 1122.89,
+      "fim": 1158.22,
+      "capa_segundos": 8.07,
+      "titulo": "Sabrina surpreende Omar vestida de coroinha 😂",
+      "pergunta": "Será que ela vai convencê-lo a se divertir?",
+      "legenda": "Sabrina surpreende Omar vestida de coroinha 😂 — Será que ela vai convencê-lo a se divertir?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Sabrina",
+        "#Omar"
+      ]
+    },
+    "cena_25": {
+      "inicio": 1182.14,
+      "fim": 1216.35,
+      "capa_segundos": 25.25,
+      "titulo": "Lurdinha recebe flores de um admirador misterioso",
+      "pergunta": "Quem você acha que enviou as flores?",
+      "legenda": "Lurdinha recebe flores de um admirador misterioso — Quem você acha que enviou as flores?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Lurdinha",
+        "#Flores"
+      ]
+    },
+    "cena_26": {
+      "inicio": 1216.35,
+      "fim": 1259.51,
+      "capa_segundos": 24.48,
+      "titulo": "Fred tenta se desculpar pelo vídeo enviado por engano",
+      "pergunta": "Você perdoaria Fred?",
+      "legenda": "Fred tenta se desculpar pelo vídeo enviado por engano — Você perdoaria Fred?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fred",
+        "#PedidoDeDesculpas"
+      ]
+    },
+    "cena_27": {
+      "inicio": 1259.92,
+      "fim": 1292.48,
+      "capa_segundos": 7.27,
+      "titulo": "Lurdinha rejeita as flores e exige respeito 😮",
+      "pergunta": "Você acha que ela está certa?",
+      "legenda": "Lurdinha rejeita as flores e exige respeito 😮 — Você acha que ela está certa?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Lurdinha",
+        "#Rejeicao"
+      ]
+    },
+    "cena_28": {
+      "inicio": 1293.94,
+      "fim": 1327.07,
+      "capa_segundos": 25.69,
+      "titulo": "Safira é questionada sobre os elogios a Thomas 😏",
+      "pergunta": "Será que existe algo além do trabalho?",
+      "legenda": "Safira é questionada sobre os elogios a Thomas 😏 — Será que existe algo além do trabalho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Thomas"
+      ]
+    },
+    "cena_29": {
+      "inicio": 1327.22,
+      "fim": 1370.89,
+      "capa_segundos": 22.15,
+      "titulo": "Safira defende um aumento para Thomas",
+      "pergunta": "Você acha justo promover sem aumentar o salário?",
+      "legenda": "Safira defende um aumento para Thomas — Você acha justo promover sem aumentar o salário?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Thomas",
+        "#AumentoSalarial"
+      ]
+    },
+    "cena_30": {
+      "inicio": 1379.06,
+      "fim": 1398.36,
+      "capa_segundos": 12.0,
+      "titulo": "A turma comenta a diferença entre Manuela e Isabela 👀",
+      "pergunta": "Você percebe a diferença entre as gêmeas?",
+      "legenda": "A turma comenta a diferença entre Manuela e Isabela 👀 — Você percebe a diferença entre as gêmeas?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Gemeas",
+        "#Sandro"
+      ]
+    },
+    "cena_31": {
+      "inicio": 1400.19,
+      "fim": 1424.68,
+      "capa_segundos": 6.03,
+      "titulo": "Priscila confronta Manuela pelo que aconteceu no show",
+      "pergunta": "Como Manu vai explicar a confusão?",
+      "legenda": "Priscila confronta Manuela pelo que aconteceu no show — Como Manu vai explicar a confusão?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Priscila",
+        "#Confusao"
+      ]
+    },
+    "cena_32": {
+      "inicio": 1426.77,
+      "fim": 1450.78,
+      "capa_segundos": 16.61,
+      "titulo": "André incentiva Joaquim a se declarar novamente ❤️",
+      "pergunta": "Você seguiria o conselho de André?",
+      "legenda": "André incentiva Joaquim a se declarar novamente ❤️ — Você seguiria o conselho de André?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Declaracao"
+      ]
+    },
+    "cena_33": {
+      "inicio": 1452.01,
+      "fim": 1496.87,
+      "capa_segundos": 37.56,
+      "titulo": "Joaquim fica dividido entre confessar o amor ou ficar calado 😮",
+      "pergunta": "Será que ele finalmente vai falar?",
+      "legenda": "Joaquim fica dividido entre confessar o amor ou ficar calado 😮 — Será que ele finalmente vai falar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Romance"
+      ]
+    },
+    "cena_34": {
+      "inicio": 1525.01,
+      "fim": 1574.21,
+      "capa_segundos": 34.16,
+      "titulo": "A missa celebra a recuperação de Fiorina 🙏",
+      "pergunta": "Você ficou feliz pela recuperação dela?",
+      "legenda": "A missa celebra a recuperação de Fiorina 🙏 — Você ficou feliz pela recuperação dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Missa"
+      ]
+    },
+    "cena_35": {
+      "inicio": 1579.92,
+      "fim": 1602.23,
+      "capa_segundos": 15.07,
+      "titulo": "Fiorina é assunto de conversa durante a missa",
+      "pergunta": "O que achou desse reencontro na igreja?",
+      "legenda": "Fiorina é assunto de conversa durante a missa — O que achou desse reencontro na igreja?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fiorina",
+        "#Vilarejo"
+      ]
+    },
+    "cena_36": {
+      "inicio": 1602.23,
+      "fim": 1637.15,
+      "capa_segundos": 16.44,
+      "titulo": "Manuela revela a Joaquim por que trocou de lugar com Isabela 👀",
+      "pergunta": "Você faria o mesmo para ajudar sua irmã?",
+      "legenda": "Manuela revela a Joaquim por que trocou de lugar com Isabela 👀 — Você faria o mesmo para ajudar sua irmã?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#TrocaDasGemeas"
+      ]
+    },
+    "cena_37": {
+      "inicio": 1637.96,
+      "fim": 1679.17,
+      "capa_segundos": 10.49,
+      "titulo": "Manuela conta como foi difícil rever a mãe de longe 😢",
+      "pergunta": "Você imagina a saudade que ela sente?",
+      "legenda": "Manuela conta como foi difícil rever a mãe de longe 😢 — Você imagina a saudade que ela sente?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#SaudadeDaMae"
+      ]
+    },
+    "cena_38": {
+      "inicio": 1679.26,
+      "fim": 1724.27,
+      "capa_segundos": 14.33,
+      "titulo": "Manuela conta a Joaquim que quase revelou o segredo a Téo",
+      "pergunta": "Será que Joaquim ficou com ciúmes?",
+      "legenda": "Manuela conta a Joaquim que quase revelou o segredo a Téo — Será que Joaquim ficou com ciúmes?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Joaquim",
+        "#Teo"
+      ]
+    },
+    "cena_39": {
+      "inicio": 1732.72,
+      "fim": 1766.48,
+      "capa_segundos": 26.56,
+      "titulo": "Téo surpreende ao saber de cor as falas da missa 😮",
+      "pergunta": "Você também ficou admirado?",
+      "legenda": "Téo surpreende ao saber de cor as falas da missa 😮 — Você também ficou admirado?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Teo",
+        "#Memoria"
+      ]
+    },
+    "cena_40": {
+      "inicio": 1842.17,
+      "fim": 1875.27,
+      "capa_segundos": 13.25,
+      "titulo": "Arthur prepara uma novidade para a banda",
+      "pergunta": "O que será que ele vai anunciar?",
+      "legenda": "Arthur prepara uma novidade para a banda — O que será que ele vai anunciar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Arthur",
+        "#Gravadora"
+      ]
+    },
+    "cena_41": {
+      "inicio": 1875.4,
+      "fim": 1918.93,
+      "capa_segundos": 25.15,
+      "titulo": "Regina é anunciada como assessora de imprensa da banda 😱",
+      "pergunta": "Você confia nas intenções dela?",
+      "legenda": "Regina é anunciada como assessora de imprensa da banda 😱 — Você confia nas intenções dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#AssessoriaDeImprensa"
+      ]
+    },
+    "cena_42": {
+      "inicio": 1918.93,
+      "fim": 1945.95,
+      "capa_segundos": 11.9,
+      "titulo": "A banda descobre que Regina vai cuidar da sua imagem 👀",
+      "pergunta": "Será que isso será bom para as crianças?",
+      "legenda": "A banda descobre que Regina vai cuidar da sua imagem 👀 — Será que isso será bom para as crianças?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Banda"
+      ]
+    },
+    "cena_43": {
+      "inicio": 1948.1,
+      "fim": 2003.22,
+      "capa_segundos": 18.51,
+      "titulo": "Regina ameaça vigiar Manuela até na gravadora",
+      "pergunta": "Qual será o verdadeiro plano de Regina?",
+      "legenda": "Regina ameaça vigiar Manuela até na gravadora — Qual será o verdadeiro plano de Regina?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Manuela"
+      ]
+    },
+    "cena_44": {
+      "inicio": 2003.22,
+      "fim": 2035.65,
+      "capa_segundos": 25.13,
+      "titulo": "Uma confusão interrompe a celebração na igreja",
+      "pergunta": "O que aconteceu com Omar?",
+      "legenda": "Uma confusão interrompe a celebração na igreja — O que aconteceu com Omar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#Missa"
+      ]
+    },
+    "cena_45": {
+      "inicio": 2038.4,
+      "fim": 2081.8,
+      "capa_segundos": 30.26,
+      "titulo": "Omar passa vergonha e promete nunca mais voltar à igreja 😮",
+      "pergunta": "Você entende a reação dele?",
+      "legenda": "Omar passa vergonha e promete nunca mais voltar à igreja 😮 — Você entende a reação dele?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#Vergonha"
+      ]
+    },
+    "cena_46": {
+      "inicio": 2081.8,
+      "fim": 2117.57,
+      "capa_segundos": 4.14,
+      "titulo": "Sabrina teme perder seu posto de coroinha",
+      "pergunta": "Será que o padre vai permitir que ela volte?",
+      "legenda": "Sabrina teme perder seu posto de coroinha — Será que o padre vai permitir que ela volte?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Sabrina",
+        "#Coroinha"
+      ]
+    },
+    "cena_47": {
+      "inicio": 2123.44,
+      "fim": 2142.93,
+      "capa_segundos": 6.33,
+      "titulo": "Omar culpa o pai pela vergonha que passou 😤",
+      "pergunta": "De quem você acha que foi a culpa?",
+      "legenda": "Omar culpa o pai pela vergonha que passou 😤 — De quem você acha que foi a culpa?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#Discussao"
+      ]
+    },
+    "cena_48": {
+      "inicio": 2142.93,
+      "fim": 2170.05,
+      "capa_segundos": 7.04,
+      "titulo": "O pai de Omar rebate a acusação do filho 👀",
+      "pergunta": "Você acha que ele foi duro demais?",
+      "legenda": "O pai de Omar rebate a acusação do filho 👀 — Você acha que ele foi duro demais?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Omar",
+        "#ConflitoFamiliar"
+      ]
+    },
+    "cena_49": {
+      "inicio": 2172.77,
+      "fim": 2229.25,
+      "capa_segundos": 48.52,
+      "titulo": "Aurora recebe um convite de viagem e surge um impasse",
+      "pergunta": "Com quem Priscila poderia ficar?",
+      "legenda": "Aurora recebe um convite de viagem e surge um impasse — Com quem Priscila poderia ficar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Aurora",
+        "#Viagem"
+      ]
+    },
+    "cena_50": {
+      "inicio": 2229.25,
+      "fim": 2250.23,
+      "capa_segundos": 3.86,
+      "titulo": "Aurora sugere deixar Priscila com Safira",
+      "pergunta": "Você acha que Fortunato vai aceitar?",
+      "legenda": "Aurora sugere deixar Priscila com Safira — Você acha que Fortunato vai aceitar?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Safira",
+        "#Priscila"
+      ]
+    },
+    "cena_51": {
+      "inicio": 2250.9,
+      "fim": 2277.23,
+      "capa_segundos": 19.13,
+      "titulo": "Fortunato teme que Safira não saiba cuidar da filha 😮",
+      "pergunta": "Você daria uma chance a Safira?",
+      "legenda": "Fortunato teme que Safira não saiba cuidar da filha 😮 — Você daria uma chance a Safira?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Fortunato",
+        "#Maternidade"
+      ]
+    },
+    "cena_52": {
+      "inicio": 2277.48,
+      "fim": 2300.79,
+      "capa_segundos": 14.51,
+      "titulo": "Aurora insiste que Safira ainda pode aprender a ser mãe",
+      "pergunta": "Você concorda com Aurora?",
+      "legenda": "Aurora insiste que Safira ainda pode aprender a ser mãe — Você concorda com Aurora?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Aurora",
+        "#SegundaChance"
+      ]
+    },
+    "cena_53": {
+      "inicio": 2300.79,
+      "fim": 2347.51,
+      "capa_segundos": 38.18,
+      "titulo": "A falsa Manu surpreende a família ao dizer que foi à igreja católica",
+      "pergunta": "Será que vão desconfiar dela?",
+      "legenda": "A falsa Manu surpreende a família ao dizer que foi à igreja católica — Será que vão desconfiar dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Manuela",
+        "#Igreja"
+      ]
+    },
+    "cena_54": {
+      "inicio": 2347.68,
+      "fim": 2372.35,
+      "capa_segundos": 4.57,
+      "titulo": "A família debate as diferenças entre as igrejas 👀",
+      "pergunta": "O que você achou da resposta dela?",
+      "legenda": "A família debate as diferenças entre as igrejas 👀 — O que você achou da resposta dela?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Familia",
+        "#Fe"
+      ]
+    },
+    "cena_55": {
+      "inicio": 2375.42,
+      "fim": 2419.23,
+      "capa_segundos": 27.51,
+      "titulo": "A falsa Manu se atrapalha ao explicar a visita à igreja",
+      "pergunta": "Você acha que a avó percebeu algo estranho?",
+      "legenda": "A falsa Manu se atrapalha ao explicar a visita à igreja — Você acha que a avó percebeu algo estranho?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Isabela",
+        "#Disfarce"
+      ]
+    },
+    "cena_56": {
+      "inicio": 2421.22,
+      "fim": 2455.35,
+      "capa_segundos": 24.37,
+      "titulo": "Regina recebe carta branca para trabalhar na gravadora",
+      "pergunta": "Será que ela vai abusar dessa liberdade?",
+      "legenda": "Regina recebe carta branca para trabalhar na gravadora — Será que ela vai abusar dessa liberdade?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Gravadora"
+      ]
+    },
+    "cena_57": {
+      "inicio": 2455.74,
+      "fim": 2483.31,
+      "capa_segundos": 15.01,
+      "titulo": "Regina questiona Geraldo sobre o que ele tem a esconder 😳",
+      "pergunta": "Qual segredo você acha que ele esconde?",
+      "legenda": "Regina questiona Geraldo sobre o que ele tem a esconder 😳 — Qual segredo você acha que ele esconde?",
+      "hashtags": [
+        "#Novela",
+        "#CumplicesDeUmResgate",
+        "#Regina",
+        "#Geraldo"
+      ]
+    }
+  },
+  "trechos_omitidos": [
+    {
+      "inicio": 0.0,
+      "fim": 179.24,
+      "motivo": "Provável trecho musical e/ou intervalo sem palavras reconhecidas; sem conferência audiovisual."
+    },
+    {
+      "inicio": 207.71,
+      "fim": 217.16,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 251.38,
+      "fim": 267.06,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 294.05,
+      "fim": 295.64,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 321.43,
+      "fim": 321.48,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 345.15,
+      "fim": 347.36,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 381.53,
+      "fim": 387.19,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 479.8,
+      "fim": 486.27,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 527.48,
+      "fim": 529.69,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 557.25,
+      "fim": 565.91,
+      "motivo": "Provável trecho musical e/ou intervalo sem palavras reconhecidas; sem conferência audiovisual."
+    },
+    {
+      "inicio": 679.58,
+      "fim": 696.25,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 720.72,
+      "fim": 725.24,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 759.85,
+      "fim": 781.62,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 804.37,
+      "fim": 807.86,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 828.69,
+      "fim": 906.54,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 922.04,
+      "fim": 925.01,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 951.3,
+      "fim": 951.45,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 988.89,
+      "fim": 989.01,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1030.11,
+      "fim": 1030.19,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1050.64,
+      "fim": 1060.21,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1111.32,
+      "fim": 1122.89,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1158.22,
+      "fim": 1182.14,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1259.51,
+      "fim": 1259.92,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1292.48,
+      "fim": 1293.94,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1327.07,
+      "fim": 1327.22,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1370.89,
+      "fim": 1379.06,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1398.36,
+      "fim": 1400.19,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1424.68,
+      "fim": 1426.77,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1450.78,
+      "fim": 1452.01,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1496.87,
+      "fim": 1525.01,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1574.21,
+      "fim": 1579.92,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1637.15,
+      "fim": 1637.96,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1679.17,
+      "fim": 1679.26,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1724.27,
+      "fim": 1732.72,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1766.48,
+      "fim": 1842.17,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1875.27,
+      "fim": 1875.4,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 1945.95,
+      "fim": 1948.1,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2035.65,
+      "fim": 2038.4,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2117.57,
+      "fim": 2123.44,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2170.05,
+      "fim": 2172.77,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2250.23,
+      "fim": 2250.9,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2277.23,
+      "fim": 2277.48,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2347.51,
+      "fim": 2347.68,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2372.35,
+      "fim": 2375.42,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2419.23,
+      "fim": 2421.22,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2455.35,
+      "fim": 2455.74,
+      "motivo": "Intervalo sem palavras reconhecidas na transcrição; conteúdo audiovisual não conferido."
+    },
+    {
+      "inicio": 2483.31,
+      "fim": 2489.42,
+      "motivo": "Intervalo final sem palavras reconhecidas; conteúdo audiovisual não conferido."
+    }
+  ]
+}
