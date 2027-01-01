@@ -4,3 +4,4 @@ Pillow>=10,<13
 emoji==2.16.0
 pilmoji==2.0.5
 requests>=2.31,<3
+av==16.0.1
